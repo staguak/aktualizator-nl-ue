@@ -49,8 +49,10 @@ test('BWB verification retains its official request headers without admitting ar
     assert.deepEqual(unchanged,{status:'NO_CHANGE',checked:1});
     for(const invalid of [
       {...request,requestedUrl:'https://publications.europa.eu/webapi/rdf/sparql'},
-      {...request,verificationRequest:{headers:{...headers,Authorization:'unapproved'}}}
-    ])await assert.rejects(verifyUnchangedSources([invalid],cache),/Unverifiable prior source request/);
+      {...request,verificationRequest:{headers:{...headers,Authorization:'unapproved'}}},
+      {...request,requestedUrl:'invalid-url'}
+    ])assert.deepEqual(await verifyUnchangedSources([request,invalid],cache,async()=>assert.fail('invalid evidence must not start requests')),
+      {status:'UNKNOWN',checked:0});
   }finally{fs.rmSync(cache,{recursive:true,force:true});}
 });
 
@@ -137,6 +139,11 @@ test('preflight verifies direct graphics and needs exact evidence for language f
     };
     assert.deepEqual(await publicPreflight(state,cache,range,revalidate),{status:'NO_CHANGE',checked:5});
     fs.unlinkSync(path.join(state,'preflight.json'));
+    write('prior/UE/1_fixture.sources.json',{entries:[{...eu,requestedUrl:'invalid-url'}]});
+    assert.deepEqual(await publicPreflight(state,cache,range,async()=>assert.fail('invalid evidence requires a full audit')),
+      {status:'UNKNOWN',checked:0});
+    assert.equal(fs.existsSync(path.join(state,'preflight.json')),false);
+    write('prior/UE/1_fixture.sources.json',{entries:[eu]});
     const changed=await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl?new Response('changed'):revalidate(url,options));
     assert.equal(changed?.status,'CHANGED');
     const redirected=await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl

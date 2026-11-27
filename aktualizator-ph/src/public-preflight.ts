@@ -16,11 +16,12 @@ type Result={status:'NO_CHANGE'|'CHANGED'|'UNKNOWN';checked:number};
 interface ObservedRequest {requestedUrl:string;sha256:string;kind:string;verificationRequest?:{headers:Record<string,string>}|null}
 class SourceChanged extends Error {}
 
-function requestIdentity(entry:ObservedRequest):string{
+function requestIdentity(entry:ObservedRequest):string|undefined{
+  if(!URL.canParse(entry.requestedUrl))return;
   const url=new URL(entry.requestedUrl),headers=entry.verificationRequest?.headers;
   if(url.protocol!=='https:'||!hosts.includes(url.hostname)||url.username||url.password||url.port||
     !headers||!Object.keys(headers).length||!sourceVerificationHeadersAllowed(url,headers)||
-    !/^[a-f0-9]{64}$/.test(entry.sha256))throw new Error('Unverifiable prior source request.');
+    !/^[a-f0-9]{64}$/.test(entry.sha256))return;
   return JSON.stringify([url.href,Object.entries(headers).sort(([a],[b])=>a.localeCompare(b,'en'))]);
 }
 
@@ -39,7 +40,9 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
   if(!requests.length)return {status:'UNKNOWN',checked:0};
   const unique=new Map<string,ObservedRequest>();
   for(const request of requests){
-    const key=requestIdentity(request),previous=unique.get(key);
+    const key=requestIdentity(request);
+    if(key===undefined)return {status:'UNKNOWN',checked:0};
+    const previous=unique.get(key);
     if(previous&&(previous.sha256!==request.sha256||previous.kind!==request.kind))return {status:'UNKNOWN',checked:0};
     unique.set(key,request);
   }

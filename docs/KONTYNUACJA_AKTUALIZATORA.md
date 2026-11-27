@@ -7,6 +7,7 @@
 - PPP Ostatnio odczytany produkcyjny `main` to `c1d52642047ca18de58f4bde3e855931e705bb40`, a `dane` to `824aca70944604b5499e47c0c27dcf0dd7bfe689`. Zmiany aplikacji były publikowane do roboczego PR.
 - PPP Pełne BASE i UPDATE przeszły niezależne audyty w osobnych próbach. Połączone pełne wyniki pozwoliły zapisać i odczytać jedną lokalną migawkę przy pustym `dane`. Osobno pełna migracja z istniejącego `dane` przeszła lokalny odczyt. Pełny przebieg obu faz na jednym SHA pozostaje otwarty.
 - PPP Preflight potrafi potwierdzić bezpośrednie grafiki z audytowanego indeksu odpowiedzią 304 przy zweryfikowanych bajtach w cache. Dla katalogu BWB SRU 2.0 potrafi porównać SHA-256 krótkiej odpowiedzi 200 przy braku walidatorów. Jedno zastępstwo językowe po udokumentowanym 404 może przejść preflight przy zgodności obu zachowanych oryginałów. Grafiki pochodne i przypadki bez pełnego dowodu wracają do pełnego audytu.
+- PPP Błędny adres lub niedozwolone nagłówki w dowodzie wcześniejszego żądania zwracają teraz `UNKNOWN` i przekazują przebieg do pełnego audytu. Sprawdzenie wstępne kończy się przed pierwszym żądaniem i bez zapisu `preflight.json`.
 
 ## Następne zadanie
 
