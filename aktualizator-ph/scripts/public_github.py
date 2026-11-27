@@ -612,7 +612,7 @@ def publish():
                 or proof['configurationSha256'] != request['configSha256']
                 or any(proof[key] != request[key] for key in ('previousSha', 'rangeTo', 'executionSha256'))):
             raise ValueError('No-change preflight identity mismatch')
-        record_no_change(request, f"Odpowiedzi 304 lub zgodność SHA-256 katalogów SRU potwierdziły {proof['checked']} urzędowych źródeł.")
+        record_no_change(request, f"Sprawdzono {proof['checked']} urzędowych żądań przez HTTP 304, zgodność SHA-256 katalogów SRU lub ponowne HTTP 404 dla źródła zastępowanej grafiki.")
         return
     update = {module: APP / directory for module, directory in corpus.OUTPUTS.items()}
     audit = corpus.verified_phase(update, STATE / 'build/verified.json', request['rangeTo'])

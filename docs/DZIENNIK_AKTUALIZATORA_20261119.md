@@ -59,3 +59,10 @@
 - Odtworzono lokalną gałąź `work` z `cc33a70` do zapisanej rewizji PR #24 `b49f12d`. Dawny katalog w `/tmp` i skrypt wznowienia checkpointów były niedostępne. Pełny przebieg na tej rewizji wymaga nowego izolowanego uruchomienia lub odzyskania checkpointów.
 - Dodano warunkowy preflight bezpośrednich grafik z zatwierdzonego indeksu obrazu. Wspólna konstrukcja żądania zachowuje ten sam `Accept`, normalizację HTTPS oraz ograniczenie przekierowań do hosta obrazu. Warunek 304 wymaga lokalnego oryginału zgodnego z SHA-256. Nowy 200 oznacza konieczność dalszego sprawdzenia, brak dowodu kieruje do pełnego audytu. Grafiki zastępcze, pochodne i niedostępne nadal wymagają pełnego audytu.
 - Zaliczyło 47 testów ukierunkowanych na preflight i grafiki oraz kontrola typów. Regresja obejmuje odpowiedź 304, zmienioną grafikę, obce przekierowanie i grafikę zastępczą. Uaktualniono opis użytkowy w README.
+
+## Kolejne wznowienie · pełna BASE i grafiki zastępcze
+
+- PPP Na `7408a7d` uruchomiono pełne wejście BASE→UPDATE w izolacji, z zakresami BASE 1.01.2025 i UPDATE 27.11.2026. NL zweryfikował 23 akty. EU zatrzymała BASE na braku zweryfikowanego katalogu CELLAR, więc UPDATE się nie rozpoczął. Kod wyjścia 1. Zachowano log i pliki próby w `/workspace/scratch/akt-full-20261127-zAmvng`.
+- PPP BASE zapisuje teraz dowód diagnostyczny niepełnego katalogu CELLAR oraz podaje CELEX w błędzie. Rozpoznanie problemu nie zwalnia z audytu.
+- PPP Dodano preflight jednego udokumentowanego zastępstwa językowego po HTTP 404. Zapisano dokładne wstępne żądanie dokumentu zastępczego. Preflight wymaga powtórnego 404 pierwotnej grafiki, 304 dokumentu zastępczego i 304 grafiki zastępczej z poprawnymi lokalnymi hashami. Ponowna dostępność oryginału albo zmieniona grafika uruchamia pełną ścieżkę. Starsze dowody bez tych pól, kolejne próby językowe i grafiki pochodne trafiają do pełnego audytu.
+- PPP Zaliczyło 37 ukierunkowanych testów Node, 7 testów Python grafik, 10 testów Python publikacji i kontrola typów. Żywa próba pełnego no-op ze świeżo wytworzonym dowodem i migracja pozostają otwarte. Sama zmiana metadanych dowodowych nie jest powodem do zapisu produkcyjnego.

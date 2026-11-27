@@ -1,10 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {runPool} from './concurrency.js';
-import {fetchSourceFile,hasVerifiedSourceValidator,sourceVerificationHeadersAllowed} from './source-cache.js';
+import {fetchSourceFile,hasVerifiedSourceValidator,sourceVerificationHeadersAllowed,SourceHttpError} from './source-cache.js';
 import {sourceAuditMode} from './source-audit.js';
 import {officialImageRequest} from './official-image-source.js';
 import type {LegalImageIndex} from './legal-images.js';
+import {validImageDocumentRequest} from './image-retrieval.js';
 
 const hosts=['publications.europa.eu','eur-lex.europa.eu','repository.officiele-overheidspublicaties.nl','zoekservice.overheid.nl'];
 const sruHost='zoekservice.overheid.nl';
@@ -68,18 +69,57 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
   return {status:unknown?'UNKNOWN':changed?'CHANGED':'NO_CHANGE',checked};
 }
 
-function directImageRequests(index:LegalImageIndex):ObservedRequest[]|undefined{
+function imageRequests(index:LegalImageIndex){
   if(index.profile!=='legal-images-v2'||!Array.isArray(index.sources)||index.unavailableImages?.length)return;
   const requests:ObservedRequest[]=[];
+  const missing=new Set<string>();
   for(const source of index.sources){
-    if(source.resolution||source.derivation)return;
+    if(source.derivation)return;
     try{
-      const {url,headers,host}=officialImageRequest(source.requestUrl);
+      let selected=source.requestUrl;
+      if(source.resolution){
+        const {attempts,sourceRequest,language,sourceSha256}=source.resolution;
+        if(!sourceRequest||!validImageDocumentRequest(sourceRequest,language)||!/^[a-f0-9]{64}$/.test(sourceSha256)||
+          attempts.length!==2||attempts[0].url!==source.requestUrl||attempts[0].httpStatus!==404||
+          attempts[0].outcome!=='UNAVAILABLE'||attempts[0].reason!=='Source HTTP 404'||
+          attempts[1].outcome!=='AVAILABLE'||attempts[1].language!==language)return;
+        const original=officialImageRequest(source.requestUrl);
+        if(!hosts.includes(original.host))return;
+        missing.add(original.url);
+        selected=attempts[1].url;
+        requests.push({requestedUrl:sourceRequest.url,sha256:sourceSha256,kind:'CELLAR-XHTML',verificationRequest:{headers:sourceRequest.headers}});
+      }
+      const {url,headers,host}=officialImageRequest(selected);
       if(!hosts.includes(host)||!/^[a-f0-9]{64}$/.test(source.sha256))return;
       requests.push({requestedUrl:url,sha256:source.sha256,kind:'direct-image',verificationRequest:{headers}});
     }catch{return;}
   }
-  return requests;
+  return {requests,missing};
+}
+
+async function verifyMissingImages(missing:Set<string>,cache:string,fetcher:typeof fetch):Promise<Result>{
+  let checked=0,changed=false,unknown=false;
+  await runPool([...missing],4,async value=>{
+    if(changed||unknown)return;
+    const {url,headers,host}=officialImageRequest(value);
+    try{
+      await fetchSourceFile(url,headers,{cacheDir:cache,allowedHosts:[host],timeoutMs:15_000,
+        fetcher:async(url,options)=>{
+          const response=await fetcher(url,options);
+          if(response.status===200||response.status===304){
+            await response.body?.cancel();
+            throw new SourceChanged();
+          }
+          return response;
+        }});
+      unknown=true;
+    }catch(error){
+      if(error instanceof SourceHttpError&&error.status===404)checked++;
+      else if(error instanceof SourceChanged)changed=true;
+      else unknown=true;
+    }
+  });
+  return {status:unknown?'UNKNOWN':changed?'CHANGED':'NO_CHANGE',checked};
 }
 
 export async function publicPreflight(state:string,cache:string,range:{rangeFrom:string;rangeTo:string;observedOn:string},fetcher:typeof fetch=fetch){
@@ -94,14 +134,16 @@ export async function publicPreflight(state:string,cache:string,range:{rangeFrom
     previous.rangeFrom!==range.rangeFrom||previous.executionSha256!==request.executionSha256||
     previous.configurationSha256!==request.configSha256)return;
   const entries:ObservedRequest[]=[];
+  const missing=new Set<string>();
   for(const module of ['NL','UE']){
     const manifest=read(`prior/${module}/manifest.json`);
     if(manifest.imagePackage){
       // The prior publication's inventory verifies the index before preflight.
       // Embedded bytes are covered by the original document's source receipt.
-      const images=directImageRequests(read(`prior/${module}/IMAGE_INDEX.json`));
+      const images=imageRequests(read(`prior/${module}/IMAGE_INDEX.json`));
       if(!images)return;
-      entries.push(...images);
+      entries.push(...images.requests);
+      for(const url of images.missing)missing.add(url);
     }
     for(const act of manifest.acts){
       const name=act.sourceArchive?.name;
@@ -114,7 +156,13 @@ export async function publicPreflight(state:string,cache:string,range:{rangeFrom
       entries.push(...observed.filter(entry=>entry.verificationRequest));
     }
   }
+  if(entries.some(entry=>missing.has(entry.requestedUrl)))return {status:'UNKNOWN',checked:0};
   const result=await verifyUnchangedSources(entries,cache,fetcher);
+  if(result.status==='NO_CHANGE'){
+    const absent=await verifyMissingImages(missing,cache,fetcher);
+    result.status=absent.status;
+    result.checked+=absent.checked;
+  }
   if(result.status==='NO_CHANGE')fs.writeFileSync(path.join(state,'preflight.json'),JSON.stringify({
     ...result,previousSha:request.previousSha,rangeTo:range.rangeTo,executionSha256:request.executionSha256,
     configurationSha256:request.configSha256

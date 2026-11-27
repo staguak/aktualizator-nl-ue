@@ -13,6 +13,26 @@ from urllib.parse import urljoin, urlsplit, unquote
 
 START = '<!-- legal-structure-v1 body -->\n'
 END = '\n<!-- /legal-structure-v1 body -->'
+
+
+def verify_fallback_requests(source):
+    proof = source['resolution']
+    if 'sourceRequest' in proof:
+        request = proof['sourceRequest']
+        url = urlsplit(request['url'])
+        assert url.scheme == 'https' and url.hostname in {'publications.europa.eu', 'eur-lex.europa.eu'}
+        assert url.username is None and url.password is None and url.port is None and not url.fragment
+        headers = request['headers']
+        assert headers['Accept'] == 'application/xhtml+xml,text/html;q=0.9'
+        assert set(headers) <= {'Accept', 'Accept-Language'}
+        if 'Accept-Language' in headers:
+            assert headers['Accept-Language'] == {'EN': 'eng', 'PL': 'pol', 'NL': 'nld', 'FR': 'fra'}[proof['language']]
+    for i, attempt in enumerate(proof['attempts']):
+        if 'httpStatus' in attempt:
+            assert i == 0 and attempt['outcome'] == 'UNAVAILABLE' and attempt['url'] == source['requestUrl']
+            assert attempt['httpStatus'] == 404 and attempt['reason'] == 'Source HTTP 404'
+
+
 def image_source_key(source, profile):
     proof = source.get('resolution')
     if profile == 'legal-images-v2' and proof:
@@ -330,6 +350,7 @@ def audit_inline(directory, index, documents):
         source_targets.setdefault(key,[]).append(source)
         if index.get('profile')=='legal-images-v2' and source.get('resolution'):
             assert source['key'] == image_source_key(source, index['profile']), 'Image fallback key differs from official context'
+            verify_fallback_requests(source)
     canonical_files = {}
     for record in records:
         name = record['name']

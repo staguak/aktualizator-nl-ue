@@ -91,7 +91,10 @@ async function main(): Promise<void> {
     await runPool(config.acts,4,async act=>{
       const archive=new OfficialSources('EU',act.celex,{from:rangeFrom,to:rangeTo,observedOn});
       const documents=await discoverEuDocuments(act,archive);
-      if(documents.some(d=>d.role===EU_DISCOVERY_FALLBACK_ROLE))throw new Error('Baseline requires verified EU discovery.');
+      if(documents.some(d=>d.role===EU_DISCOVERY_FALLBACK_ROLE)){
+        archive.preserveDiagnostic('EU_DISCOVERY_FAILED');
+        throw new Error(`Baseline requires verified EU discovery for ${act.celex}.`);
+      }
       const selection=baselineEuAct(act,documents,rangeTo);
       if(selection.act){planned.push(selection.act);baseline.set(act.celex,{archive,documents});}
     });

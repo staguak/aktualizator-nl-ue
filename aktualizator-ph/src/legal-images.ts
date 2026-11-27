@@ -12,7 +12,7 @@ import {parseEuLegalStructure} from './eu-legal-structure.js';
 import {decodeEmbeddedImage} from './eu-assets.js';
 import type {EuImageLoader} from './eu-assets.js';
 import {hash} from './release-store.js';
-import {ImageUnavailableError,ImageValidationInfrastructureError,imageInfrastructureFailure} from './image-retrieval.js';
+import {ImageUnavailableError,ImageValidationInfrastructureError,imageInfrastructureFailure,validImageDocumentRequest} from './image-retrieval.js';
 import type {ImageResolution,ImageAttempt,SvgDerivation} from './image-retrieval.js';
 import {svgDerivative} from './svg-image-source.js';
 import type {ImageRendering} from './inline-legal-images.js';
@@ -175,6 +175,10 @@ export function validateLegalImagePackage(documents:LegalManifest[],read:(name:s
         !['publications.europa.eu','eur-lex.europa.eu'].includes(url.hostname)||!['EN','PL','NL','FR'].includes(p.language)||
         !Array.isArray(p.attempts)||p.attempts.at(-1)?.outcome!=='AVAILABLE'||p.attempts.at(-1)?.language!==p.language||
         p.attempts.slice(0,-1).some(a=>a.outcome!=='UNAVAILABLE')||new Set(p.attempts.map(a=>a.language)).size!==p.attempts.length)throw new Error('Invalid image language/source proof.');
+      if(p.sourceRequest!==undefined&&!validImageDocumentRequest(p.sourceRequest,p.language)||
+        p.attempts.some((attempt,i)=>attempt.httpStatus!==undefined&&
+          (i!==0||attempt.outcome!=='UNAVAILABLE'||attempt.url!==source.requestUrl||attempt.httpStatus!==404||attempt.reason!=='Source HTTP 404')))
+        throw new Error('Invalid image fallback verification request.');
     }
     sources.set(source.key,source);
   }

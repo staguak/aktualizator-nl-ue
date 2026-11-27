@@ -73,7 +73,7 @@ test('an official SRU catalog can prove unchanged bytes without an HTTP validato
   }finally{fs.rmSync(cache,{recursive:true,force:true});}
 });
 
-test('preflight revalidates direct graphics and defers language fallback to the full audit',async()=>{
+test('preflight verifies direct graphics and needs exact evidence for language fallback',async()=>{
   const state=fs.mkdtempSync(path.join(os.tmpdir(),'public-preflight-images-'));
   const cache=path.join(state,'cache');
   const write=(name:string,value:unknown)=>fs.writeFileSync(path.join(state,name),JSON.stringify(value));
@@ -114,5 +114,30 @@ test('preflight revalidates direct graphics and defers language fallback to the 
     write('prior/UE/IMAGE_INDEX.json',{...imageIndex,sources:[{...source,resolution:{language:'FR'}}]});
     assert.equal(await publicPreflight(state,cache,range,async()=>assert.fail('fallback must trigger the full audit')),undefined);
     assert.equal(fs.existsSync(path.join(state,'preflight.json')),false);
+
+    const alternate=await seed('direct-image','https://publications.europa.eu/fr/image.jpg','image/jpeg');
+    const documentUrl='https://publications.europa.eu/fr/document.html';
+    const headers={Accept:'application/xhtml+xml,text/html;q=0.9','Accept-Language':'fra'};
+    const document=await fetchSourceFile(documentUrl,headers,{cacheDir:cache,fetcher:async()=>new Response('translated XHTML',{headers:{ETag:'"prior"'}})});
+    const resolution={language:'FR',sourceSha256:document.sha256,sourceRequest:{url:documentUrl,headers},attempts:[
+      {url:source.requestUrl,outcome:'UNAVAILABLE',language:'EN',reason:'Source HTTP 404',httpStatus:404},
+      {url:alternate.requestedUrl,outcome:'AVAILABLE',language:'FR'}
+    ]};
+    write('prior/UE/IMAGE_INDEX.json',{...imageIndex,sources:[{...source,sha256:alternate.sha256,resolution}]});
+    const fallback:typeof fetch=async(url,options)=>{
+      if(url===imageUrl)return new Response(null,{status:404});
+      if(url===documentUrl)assert.equal(new Headers(options?.headers).get('accept-language'),'fra');
+      return revalidate(url,options);
+    };
+    assert.deepEqual(await publicPreflight(state,cache,range,fallback),{status:'NO_CHANGE',checked:7});
+    fs.unlinkSync(path.join(state,'preflight.json'));
+    assert.equal((await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl
+      ?new Response('now available'):fallback(url,options)))?.status,'CHANGED');
+    assert.equal((await publicPreflight(state,cache,range,async(url,options)=>url===alternate.requestedUrl
+      ?new Response('updated French image'):fallback(url,options)))?.status,'CHANGED');
+    assert.equal((await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl
+      ?new Response(null,{status:503}):fallback(url,options)))?.status,'UNKNOWN');
+    fs.unlinkSync(sourceBlob(cache,document.sha256!));
+    assert.equal((await publicPreflight(state,cache,range,async()=>assert.fail('missing fallback document proof must block requests')))?.status,'UNKNOWN');
   }finally{fs.rmSync(state,{recursive:true,force:true});}
 });
