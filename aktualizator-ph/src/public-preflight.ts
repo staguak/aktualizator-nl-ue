@@ -10,6 +10,8 @@ import {validImageDocumentRequest} from './image-retrieval.js';
 const hosts=['publications.europa.eu','eur-lex.europa.eu','repository.officiele-overheidspublicaties.nl','zoekservice.overheid.nl'];
 const sruHost='zoekservice.overheid.nl';
 const maxSruCatalogBytes=4_000_000;
+const maxCellarCatalogBytes=16_000_000;
+const cellarCatalogKinds=new Set(['CELLAR-SPARQL','CELLAR-WEMI-index','CELLAR-WEMI-empty-index','CELLAR-case-catalog']);
 type Result={status:'NO_CHANGE'|'CHANGED'|'UNKNOWN';checked:number};
 interface ObservedRequest {requestedUrl:string;sha256:string;kind:string;verificationRequest?:{headers:Record<string,string>}|null}
 class SourceChanged extends Error {}
@@ -22,11 +24,15 @@ function requestIdentity(entry:ObservedRequest):string{
   return JSON.stringify([url.href,Object.entries(headers).sort(([a],[b])=>a.localeCompare(b,'en'))]);
 }
 
-function isSruCatalog(entry:ObservedRequest):boolean{
+function catalogByteLimit(entry:ObservedRequest):number|undefined{
   const url=new URL(entry.requestedUrl);
-  return entry.kind==='SRU-2.0'&&url.hostname===sruHost&&url.pathname==='/sru/Search'&&
+  if(entry.kind==='SRU-2.0'&&url.hostname===sruHost&&url.pathname==='/sru/Search'&&
     url.searchParams.get('operation')==='searchRetrieve'&&url.searchParams.get('version')==='2.0'&&
-    url.searchParams.get('x-connection')==='BWB';
+    url.searchParams.get('x-connection')==='BWB')return maxSruCatalogBytes;
+  if(cellarCatalogKinds.has(entry.kind)&&url.hostname==='publications.europa.eu'&&url.pathname==='/webapi/rdf/sparql'&&
+    url.searchParams.getAll('query').length===1&&url.searchParams.get('query')?.trim()&&
+    url.searchParams.getAll('format').length===1&&url.searchParams.get('format')==='application/sparql-results+json')
+    return maxCellarCatalogBytes;
 }
 
 export async function verifyUnchangedSources(requests:ObservedRequest[],cache:string,fetcher:typeof fetch=fetch):Promise<Result>{
@@ -37,27 +43,26 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
     if(previous&&(previous.sha256!==request.sha256||previous.kind!==request.kind))return {status:'UNKNOWN',checked:0};
     unique.set(key,request);
   }
-  const entries=[...unique.values()].map(entry=>({entry,catalog:isSruCatalog(entry)}));
-  if(entries.some(({entry,catalog})=>!catalog&&!hasVerifiedSourceValidator(cache,entry.requestedUrl,entry.verificationRequest!.headers,entry.sha256)))
+  const entries=[...unique.values()].map(entry=>({entry,catalogLimit:catalogByteLimit(entry)}));
+  if(entries.some(({entry,catalogLimit})=>!catalogLimit&&!hasVerifiedSourceValidator(cache,entry.requestedUrl,entry.verificationRequest!.headers,entry.sha256)))
     return {status:'UNKNOWN',checked:0};
   let checked=0,changed=false,unknown=false;
-  await runPool(entries,4,async({entry,catalog})=>{
+  await runPool(entries,4,async({entry,catalogLimit})=>{
     if(changed||unknown)return;
     try{
-      const allowedHosts=entry.kind==='direct-image'?[new URL(entry.requestedUrl).hostname]:catalog?[sruHost]:hosts;
+      const allowedHosts=catalogLimit||entry.kind==='direct-image'?[new URL(entry.requestedUrl).hostname]:hosts;
       const source=await fetchSourceFile(entry.requestedUrl,entry.verificationRequest!.headers,{
-        cacheDir:cache,allowedHosts,timeoutMs:15_000,
-        ...catalog?{maxBytes:maxSruCatalogBytes}:{},
+        cacheDir:cache,allowedHosts,timeoutMs:15_000,maxBytes:catalogLimit,
         fetcher:async(url,options)=>{
           const response=await fetcher(url,options);
-          if(response.status===200&&!catalog){
+          if(response.status===200&&!catalogLimit){
             await response.body?.cancel();
             throw new SourceChanged();
           }
           return response;
         }
       });
-      const downloadedCatalog=catalog&&source.observation?.status===200;
+      const downloadedCatalog=catalogLimit!==undefined&&source.observation?.status===200;
       if(downloadedCatalog&&source.sha256!==entry.sha256)changed=true;
       else if(source.sha256!==entry.sha256||!downloadedCatalog&&source.observation?.status!==304)unknown=true;
       else checked++;

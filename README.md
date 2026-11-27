@@ -32,6 +32,8 @@ Zawiera stan roboczego PR, następne zadanie i sposób sprawdzenia wyniku.
 Publiczne żądanie uruchamia zatwierdzony zakres z `main`. Aktualizator sprawdza
 źródła oraz porównuje ustalenia prawne z poprzednią bazą. Wynik `NO_CHANGE`
 pozostawia ten sam commit `dane` i udostępnia w Actions artefakt `wait.md`.
+Katalogi urzędowe BWB i CELLAR mogą potwierdzić brak zmiany przez zgodność
+SHA-256 krótkiej odpowiedzi HTTP 200, także gdy urząd nie podaje walidatora HTTP.
 Sprawdzenie wstępne może potwierdzić bezpośrednie grafiki za pomocą zweryfikowanej
 kopii i odpowiedzi HTTP 304. Przy jednym udokumentowanym zastępstwie językowym
 dodatkowo sprawdza pierwotne HTTP 404, zastępczy dokument i samą grafikę. Grafiki

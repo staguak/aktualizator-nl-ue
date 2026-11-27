@@ -73,6 +73,34 @@ test('an official SRU catalog can prove unchanged bytes without an HTTP validato
   }finally{fs.rmSync(cache,{recursive:true,force:true});}
 });
 
+test('official CELLAR metadata can prove unchanged bytes without downloading unvalidated documents',async()=>{
+  const cache=fs.mkdtempSync(path.join(os.tmpdir(),'public-preflight-cellar-'));
+  const body=JSON.stringify({results:{bindings:[]}});
+  const format='application/sparql-results+json';
+  const request={requestedUrl:'https://publications.europa.eu/webapi/rdf/sparql?'+new URLSearchParams({query:'SELECT * WHERE {}',format}),
+    kind:'CELLAR-SPARQL',sha256:createHash('sha256').update(body).digest('hex'),verificationRequest:{headers:{Accept:format}}};
+  const fresh=async(_url:Parameters<typeof fetch>[0],options?:RequestInit)=>{
+    assert.equal(new Headers(options?.headers).get('if-none-match'),null);
+    return new Response(body);
+  };
+  try{
+    for(const kind of ['CELLAR-SPARQL','CELLAR-WEMI-index','CELLAR-WEMI-empty-index','CELLAR-case-catalog']){
+      assert.deepEqual(await verifyUnchangedSources([{...request,kind}],cache,fresh),{status:'NO_CHANGE',checked:1});
+    }
+    assert.equal((await verifyUnchangedSources([request],cache,async()=>new Response(body+' '))).status,'CHANGED');
+    for(const response of [
+      new Response(null,{status:503}),
+      new Response(body,{headers:{'Content-Length':'16000001'}}),
+      new Response(null,{status:302,headers:{Location:'https://eur-lex.europa.eu/other'}})
+    ])assert.equal((await verifyUnchangedSources([request],cache,async()=>response)).status,'UNKNOWN');
+    for(const ineligible of [
+      {...request,requestedUrl:request.requestedUrl.replace('/webapi/rdf/sparql','/resource/celex/32003L0088')},
+      {...request,kind:'CELLAR-XHTML'},
+    ])assert.deepEqual(await verifyUnchangedSources([ineligible],cache,async()=>assert.fail('unverified bodies require a full audit')),
+      {status:'UNKNOWN',checked:0});
+  }finally{fs.rmSync(cache,{recursive:true,force:true});}
+});
+
 test('preflight verifies direct graphics and needs exact evidence for language fallback',async()=>{
   const state=fs.mkdtempSync(path.join(os.tmpdir(),'public-preflight-images-'));
   const cache=path.join(state,'cache');
@@ -86,7 +114,9 @@ test('preflight verifies direct graphics and needs exact evidence for language f
       return {kind,requestedUrl,sha256:body.sha256!,verificationRequest:{headers}};
     };
     const nl=await Promise.all(['SRU-2.0','BWB-WTI','BWB-Toestand'].map(kind=>seed(kind,'https://zoekservice.overheid.nl/'+kind,'application/xml')));
-    const eu=await seed('CELLAR-SPARQL','https://publications.europa.eu/sparql','application/sparql-results+json');
+    const format='application/sparql-results+json',catalogBody='{"results":{"bindings":[]}}';
+    const eu={kind:'CELLAR-SPARQL',requestedUrl:'https://publications.europa.eu/webapi/rdf/sparql?'+new URLSearchParams({query:'SELECT * WHERE {}',format}),
+      sha256:createHash('sha256').update(catalogBody).digest('hex'),verificationRequest:{headers:{Accept:format}}};
     const image=await seed('direct-image',imageUrl,'image/jpeg');
     const source={requestUrl:imageUrl.replace('https:','http:'),sha256:image.sha256};
     const imageIndex={profile:'legal-images-v2',sources:[source]};
@@ -100,6 +130,7 @@ test('preflight verifies direct graphics and needs exact evidence for language f
     write('request.json',{previousSha:'prior',priorDirectory:'prior',executionSha256:'code',configSha256:'config'});
     write('previous-publication.json',{profile:'public-nl-eu-corpus-v2',...range,executionSha256:'code',configurationSha256:'config'});
     const revalidate:typeof fetch=async(url,options)=>{
+      if(url===eu.requestedUrl)return new Response(catalogBody);
       assert.equal(new Headers(options?.headers).get('if-none-match'),'"prior"');
       if(url===imageUrl)assert.equal(new Headers(options?.headers).get('accept'),'image/jpeg');
       return new Response(null,{status:304});
