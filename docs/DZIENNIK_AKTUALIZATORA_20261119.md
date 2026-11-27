@@ -95,3 +95,9 @@
 ## 27.11.2026 · Krótka poprawka sprawdzenia wstępnego
 
 - PPP Błędny adres lub niedozwolone nagłówki w historycznym dowodzie żądania zwracają `UNKNOWN` i umożliwiają pełny audyt. Regresja obejmuje wadliwy dowód obok poprawnych wpisów, zero żądań sieciowych i brak `preflight.json`. Zaliczyło 5 testów wstępnej weryfikacji oraz kontrola typów. Przebieg BASE→UPDATE pozostawiono w zapisanym punkcie.
+
+## 27.11.2026 · Długi przebieg BASE→UPDATE
+
+- PPP Główne wejście na `5f7d5a0` zapisało zamrożoną fazę BASE. Oba moduły mają COMPLETE i łącznie 3 105 plików. Po tym kroku ten sam proces rozpoczął UPDATE dla zakresu kończącego się 27.11.2026. Log zapisano w `/workspace/scratch/akt-indexed-full-20261127-JuXawt/block3.log`.
+- PPP W renderowaniu grafik wykorzystano jedno drzewo HTML zamiast dwóch. Zachowano recepty i porównanie końcowych bajtów wszystkich plików. Przy identycznej treści pliku pomijany jest ponowny zapis. Porównanie 362 rzeczywistych plików UPDATE, w tym wszystkich 56 z poprawkami graficznymi, potwierdziło identyczny Markdown i recepty odtworzenia. Jeden pomiar renderowania dał 5 650→1 810 ms dla próbki NL oraz 10 413→4 632 ms dla próbki UE. Zmiana dotyczy renderowania, więc pomiar nie określa czasu całego aktualizatora.
+- PPP Dodano logi rozpoczęcia finalizacji grafik osobno dla NL i UE, sprawdzenia pary oraz niezależnego audytu. Rejestr błędów wskazuje aktualny etap, aby odróżnić awarię modułu od późniejszego etapu.

@@ -26,8 +26,10 @@ export async function finalizePackageImages(dir:string,acts:ExpectedAct[],loader
   const names=[...new Set(documents.flatMap(d=>d.parts.map(p=>p.file)))].sort();
   result.index.rendering={profile:'inline-base64-v1',offsetEncoding:'utf16-code-units',patchScope:'full-markdown',legalOffsetScope:'restored-canonical-body',files:[]};
   for(const name of names){
-    const view=renderBase64Markdown(name,before.text(name),result.index,n=>result.assets.get(n)!);
-    rendered.set(name,Buffer.from(view.text));result.index.rendering.files.push(view.recipe);
+    const canonical=before.text(name);
+    const view=renderBase64Markdown(name,canonical,result.index,n=>result.assets.get(n)!);
+    if(view.text!==canonical)rendered.set(name,Buffer.from(view.text));
+    result.index.rendering.files.push(view.recipe);
   }
   for(const [name,bytes]of rendered)if(restoreCanonicalMarkdown(name,bytes.toString('utf8'),result.index)!==before.text(name))throw new Error('Inline graphics changed canonical legal text.');
   const indexBytes=Buffer.from(stableJson(result.index));

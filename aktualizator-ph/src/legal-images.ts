@@ -51,8 +51,8 @@ export function verifyNativeImage(bytes:Uint8Array):NativeImage{
     codecCache.set(sha256,native);return native;
   }finally{fs.rmSync(temp,{recursive:true,force:true});}
 }
-export function legalImageReferences(body:string):Reference[]{
-  const $=load(body,{sourceCodeLocationInfo:true},false),result:Omit<Reference,'index'>[]=[];
+export function legalImageReferences(body:string,$=load(body,{sourceCodeLocationInfo:true},false)):Reference[]{
+  const result:Omit<Reference,'index'>[]=[];
   $('*').filter((_i,node)=>'tagName' in node&&['img','image','feimage','use','svg'].includes(node.tagName.toLowerCase())).each((_i,node)=>{
     if(!('tagName' in node))return;
     const loc=(node as any).sourceCodeLocation;if(!loc)throw new Error('Image lacks an exact source location.');

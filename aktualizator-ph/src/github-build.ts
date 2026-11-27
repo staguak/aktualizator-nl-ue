@@ -44,15 +44,22 @@ async function main(){
     setErrorPhase('MODULE_BUILD');
     await buildModules(['src/main.ts','src/eu-main.ts'],phaseEnv);
     stage='OUTPUT_VALIDATION';
+    setErrorPhase(stage);
     const targets=(['NL','EU'] as const).map(jurisdiction=>{
       const config=phase==='BASE'?path.join(work,jurisdiction.toLowerCase()+'-base-scope.json'):
         configFile(root,jurisdiction==='NL'?'zakres.json':'zakres-ue.json');
       return {jurisdiction,dir:path.join(work,jurisdiction==='NL'?'output':'output-ue'),
         acts:JSON.parse(fs.readFileSync(config,'utf8')).acts};
     });
-    for(const target of targets)await finalizePackageImages(target.dir,target.acts);
+    for(const target of targets){
+      console.log(JSON.stringify({phase,step:'FINALIZE_IMAGES',jurisdiction:target.jurisdiction,status:'STARTED'}));
+      await finalizePackageImages(target.dir,target.acts);
+    }
+    console.log(JSON.stringify({phase,step:stage,status:'STARTED'}));
     const snapshot=validatedPublicationBytes(targets);
     stage='INDEPENDENT_AUDIT';
+    setErrorPhase('SOURCE_CHECK');
+    console.log(JSON.stringify({phase,step:stage,status:'STARTED'}));
     const check=spawnSync(process.env.LAW_XML_PYTHON??'python3',['scripts/verify_official_output.py'],
       {cwd:root,encoding:'utf8',timeout:300_000,maxBuffer:1_000_000,env:phaseEnv,stdio:['ignore','pipe','pipe']});
     if(check.error||check.status!==0)throw independentAuditError(check.stderr,(check.error as NodeJS.ErrnoException)?.code==='ETIMEDOUT');
@@ -64,6 +71,7 @@ async function main(){
       throw new PublicBuildError('OUTPUT_INCOMPLETE');
     }
     stage='FREEZE';
+    setErrorPhase('FINALIZATION');
     const files=[...snapshot].flatMap(([module,values])=>[...values].map(([name,bytes])=>({
       name:`${module==='EU'?'UE':'NL'}/${name}`,bytes:bytes.length,sha256:hash(bytes)}))).sort((a,b)=>a.name.localeCompare(b.name,'en'));
     fs.writeFileSync(path.join(work,'verified.json'),JSON.stringify({audit,files},null,2)+'\n');
