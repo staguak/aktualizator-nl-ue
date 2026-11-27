@@ -24,12 +24,17 @@ function resource(value:unknown):string{
     !/^\/resource\/cellar\/[0-9a-f-]{36}(?:\.\d+)*$/i.test(url.pathname))throw new Error('Invalid official case resource.');
   url.protocol='https:';return url.href;
 }
-export function euCaseQuery(seeds:string[]):string{
+export function euCaseQuery(seeds:string[],legacy=false):string{
   if(!seeds.length)throw new Error('Missing case discovery seeds.');
   seeds.forEach(checkCelex);
+  const ids=seeds.map(s=>JSON.stringify(s));
+  const seedQuery=legacy
+    ? `?seed cdm:resource_legal_id_celex ?seedId . FILTER(str(?seedId) IN (${ids.join(',')}))`
+    : `VALUES ?seedId { ${ids.map(id=>id+'^^xsd:string').join(' ')} }
+ ?seed cdm:resource_legal_id_celex ?seedId .`;
   return `PREFIX cdm: <${CDM}>
-SELECT DISTINCT ?seedId ?case ?caseId ?work ?id ?date ?ecli ?language WHERE {
- ?seed cdm:resource_legal_id_celex ?seedId . FILTER(str(?seedId) IN (${seeds.map(s=>JSON.stringify(s)).join(',')}))
+${legacy?'':'PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n'}SELECT DISTINCT ?seedId ?case ?caseId ?work ?id ?date ?ecli ?language WHERE {
+ ${seedQuery}
  ?seed (cdm:work_part_of_dossier|^cdm:dossier_contains_work) ?initial .
  ?initial a cdm:case_court .
  ?initial ((^cdm:work_part_of_dossier|cdm:dossier_contains_work)/(cdm:work_part_of_dossier|^cdm:dossier_contains_work))* ?case .
@@ -126,8 +131,10 @@ export function assertEuCaseSource(act:{caseCatalog?:EuCaseCatalog},index:any,it
   const entries=index.entries.filter((entry:any)=>entry.kind==='CELLAR-case-catalog');
   if(entries.length!==1)throw new Error('Missing original EU case discovery response.');
   const entry=entries[0],url=new URL(entry.requestedUrl);
+  const query=url.searchParams.get('query'),seedsInCatalog=act.caseCatalog.seeds;
+  // Exact replay also accepts official archives created before the indexed lookup.
   if(url.origin!=='https://publications.europa.eu'||url.pathname!=='/webapi/rdf/sparql'||
-    url.searchParams.get('query')!==euCaseQuery(act.caseCatalog.seeds))throw new Error('EU case catalog is not bound to its original query.');
+    (query!==euCaseQuery(seedsInCatalog)&&query!==euCaseQuery(seedsInCatalog,true)))throw new Error('EU case catalog is not bound to its original query.');
   const seeds=act.caseCatalog.seeds.map(celex=>({celex,metadata:{},include:'full-document',role:'case-catalog-replay'}));
   const actual=parseEuCaseResponse(seeds,to,new TextDecoder('utf-8',{fatal:true}).decode(items[entry.name])).catalog;
   if(!isDeepStrictEqual(actual,act.caseCatalog))throw new Error('EU case catalog differs from its original response.');

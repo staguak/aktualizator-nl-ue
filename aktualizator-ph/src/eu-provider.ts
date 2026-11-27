@@ -66,17 +66,29 @@ async function request(url: string, headers: Record<string, string>): Promise<So
 export async function discoverEuDocuments(act: EuAct, archive?: OfficialSources, fetcher:typeof request=request): Promise<EuDocument[]> {
   checkCelex(act.celex);
   const extras = act.attachedDocuments.map((d) => { checkCelex(d.celex); return d.celex; });
-  const ids = [act.celex, ...extras].map((id) => JSON.stringify(id)).join(',');
-  const family = act.celex.startsWith('3') ? ` || STRSTARTS(str(?id), "0${act.celex.slice(1)}-")` : '';
-  const relationFilter = RELATIONS.map((p) => `cdm:${p}`).join(',');
+  const literal=(id:string)=>{checkCelex(id);return `${JSON.stringify(id)}^^xsd:string`;};
+  const base=literal(act.celex);
+  const ids=[...new Set([act.celex,...act.requiredVersions,...extras])].map(literal).join(' ');
+  // Bind the Work before projecting metadata. The lexical prefix check now
+  // runs on the official consolidation links, not the global CELEX catalog.
+  const family=act.celex.startsWith('3')?`
+    UNION {
+      ?base cdm:resource_legal_id_celex ${base} .
+      ?w (cdm:act_consolidated_based_on_resource_legal|cdm:act_consolidated_consolidates_resource_legal) ?base ; cdm:resource_legal_id_celex ?id .
+      FILTER(STRSTARTS(str(?id), "0${act.celex.slice(1)}-"))
+    }`:'';
+  const relations=RELATIONS.map(p=>`cdm:${p}`).join(' ');
   const query = `PREFIX cdm: <${CDM}>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 SELECT DISTINCT ?id ?p ?v ?relation ?w WHERE {
-  { ?w cdm:resource_legal_id_celex ?id . FILTER(str(?id) IN (${ids})${family}) }
-  UNION {
-    ?base cdm:resource_legal_id_celex ?baseId . FILTER(str(?baseId) = "${act.celex}")
-    ?w ?relation ?base ; cdm:resource_legal_id_celex ?id .
-    FILTER(?relation IN (${relationFilter}))
-  }
+  { SELECT DISTINCT ?w ?id ?relation WHERE {
+    { VALUES ?id { ${ids} } ?w cdm:resource_legal_id_celex ?id . }${family}
+    UNION {
+      ?base cdm:resource_legal_id_celex ${base} .
+      VALUES ?relation { ${relations} }
+      ?w ?relation ?base ; cdm:resource_legal_id_celex ?id .
+    }
+  } }
   { ?w ?p ?v .
   FILTER(STRSTARTS(str(?p), "${CDM}") &&
     (regex(str(?p), "date|in-force|ecli|version|information_miscellaneous|consolidat|amend|modif|correct|repeal|annul|address|territor|applicab|period")
@@ -197,8 +209,9 @@ export async function fetchEuRepresentations(celex:string,language:EuLanguage='E
   checkCelex(celex);
   const code=languageCode(language);
   const query=`PREFIX cdm: <${CDM}>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 SELECT DISTINCT ?work ?expression ?language ?manifestation ?format ?item WHERE {
-  ?work cdm:resource_legal_id_celex ?id . FILTER(str(?id) = ${JSON.stringify(celex)})
+  ?work cdm:resource_legal_id_celex ${JSON.stringify(celex)}^^xsd:string .
   ?expression cdm:expression_belongs_to_work ?work ; cdm:expression_uses_language ?language .
   FILTER(?language = <http://publications.europa.eu/resource/authority/language/${code}>)
   ?manifestation cdm:manifestation_manifests_expression ?expression ; cdm:manifestation_type ?format .

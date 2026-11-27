@@ -60,6 +60,11 @@ test('a configured EU operative-part hit becomes a full document while retaining
     include:'full-document',requiredVersions:['32022L2041'],retrievalScope:'full-act-and-case',
     attachedDocuments:[{celex:'62023CJ0019',include:'operative-part'}]};
   const result=await discoverEuDocuments(scope,undefined,async url=>{
+    const query=new URL(url).searchParams.get('query')!;
+    assert.match(query,/VALUES \?id \{ "32022L2041"\^\^xsd:string "62023CJ0019"\^\^xsd:string \}/);
+    assert.match(query,/act_consolidated_based_on_resource_legal\|cdm:act_consolidated_consolidates_resource_legal/);
+    assert.match(query,/VALUES \?relation \{[^}]*resource_legal_corrects_resource_legal/);
+    assert.doesNotMatch(query,/FILTER\(str\(\?id\) IN|FILTER\(str\(\?baseId\)/);
     const text=JSON.stringify({results:{bindings:[{id:{value:scope.celex},
       p:{value:'http://publications.europa.eu/ontology/cdm#work_date_document'},v:{value:'2022-10-19'}}]}});
     return {bytes:Buffer.from(text),text,url,contentType:'application/sparql-results+json'};
