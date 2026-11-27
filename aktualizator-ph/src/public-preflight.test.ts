@@ -7,7 +7,7 @@ import test from 'node:test';
 import {fetchSourceFile,sourceBlob} from './source-cache.js';
 import {publicPreflight,verifyUnchangedSources} from './public-preflight.js';
 
-test('preflight requires a verified prior blob and handles 304, changed response and remote failure',async()=>{
+test('preflight requires a verified prior blob and falls back for an unverified full response or remote failure',async()=>{
   const cache=fs.mkdtempSync(path.join(os.tmpdir(),'public-preflight-'));
   const url='https://publications.europa.eu/webapi/rdf/sparql?query=fixture';
   const headers={Accept:'application/sparql-results+json'};
@@ -21,7 +21,10 @@ test('preflight requires a verified prior blob and handles 304, changed response
       return new Response(null,{status:304});
     });
     assert.deepEqual(unchanged,{status:'NO_CHANGE',checked:1});
-    assert.equal((await verifyUnchangedSources([request],cache,async()=>new Response('new content'))).status,'CHANGED');
+    for(const response of ['official fixture','new content']){
+      assert.deepEqual(await verifyUnchangedSources([request],cache,async()=>new Response(response,{headers:{ETag:'"verified"'}})),
+        {status:'UNKNOWN',checked:0});
+    }
     assert.equal((await verifyUnchangedSources([request],cache,async()=>new Response(null,{status:503}))).status,'UNKNOWN');
     fs.writeFileSync(sourceBlob(cache,body.sha256!),Buffer.from('changed'));
     let contacted=false;
@@ -145,7 +148,7 @@ test('preflight verifies direct graphics and needs exact evidence for language f
     assert.equal(fs.existsSync(path.join(state,'preflight.json')),false);
     write('prior/UE/1_fixture.sources.json',{entries:[eu]});
     const changed=await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl?new Response('changed'):revalidate(url,options));
-    assert.equal(changed?.status,'CHANGED');
+    assert.equal(changed?.status,'UNKNOWN');
     const redirected=await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl
       ?new Response(null,{status:302,headers:{Location:'https://eur-lex.europa.eu/image.jpg'}}):revalidate(url,options));
     assert.equal(redirected?.status,'UNKNOWN');
@@ -172,7 +175,7 @@ test('preflight verifies direct graphics and needs exact evidence for language f
     assert.equal((await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl
       ?new Response('now available'):fallback(url,options)))?.status,'CHANGED');
     assert.equal((await publicPreflight(state,cache,range,async(url,options)=>url===alternate.requestedUrl
-      ?new Response('updated French image'):fallback(url,options)))?.status,'CHANGED');
+      ?new Response('updated French image'):fallback(url,options)))?.status,'UNKNOWN');
     assert.equal((await publicPreflight(state,cache,range,async(url,options)=>url===imageUrl
       ?new Response(null,{status:503}):fallback(url,options)))?.status,'UNKNOWN');
     fs.unlinkSync(sourceBlob(cache,document.sha256!));

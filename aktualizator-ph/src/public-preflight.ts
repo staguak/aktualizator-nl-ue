@@ -60,7 +60,7 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
           const response=await fetcher(url,options);
           if(response.status===200&&!catalogLimit){
             await response.body?.cancel();
-            throw new SourceChanged();
+            throw new Error('Conditional request returned a full source body.');
           }
           return response;
         }
@@ -69,10 +69,7 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
       if(downloadedCatalog&&source.sha256!==entry.sha256)changed=true;
       else if(source.sha256!==entry.sha256||!downloadedCatalog&&source.observation?.status!==304)unknown=true;
       else checked++;
-    }catch(error){
-      if(error instanceof SourceChanged)changed=true;
-      else unknown=true;
-    }
+    }catch{unknown=true;}
   });
   return {status:unknown?'UNKNOWN':changed?'CHANGED':'NO_CHANGE',checked};
 }
