@@ -182,6 +182,11 @@ test('preflight verifies direct graphics and needs exact evidence for language f
     };
     assert.deepEqual(await publicPreflight(state,cache,range,revalidate),{status:'NO_CHANGE',checked:5});
     fs.unlinkSync(path.join(state,'preflight.json'));
+    const nextDay='2026-11-20';
+    for(const later of [{...range,observedOn:nextDay},{...range,observedOn:nextDay,rangeTo:nextDay}]){
+      assert.equal(await publicPreflight(state,cache,later,async()=>assert.fail('a calendar change requires a full audit')),undefined);
+      assert.equal(fs.existsSync(path.join(state,'preflight.json')),false);
+    }
     write('prior/UE/1_fixture.sources.json',{entries:[{...eu,requestedUrl:'invalid-url'}]});
     assert.deepEqual(await publicPreflight(state,cache,range,async()=>assert.fail('invalid evidence requires a full audit')),
       {status:'UNKNOWN',checked:0});

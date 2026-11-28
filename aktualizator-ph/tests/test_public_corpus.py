@@ -126,6 +126,28 @@ class FileBasedPublicationTests(unittest.TestCase):
         self.assertEqual(corpus.dated_transitions(facts, date(2026, 11, 18), date(2026, 11, 19)), 1)
         self.assertEqual(corpus.dated_transitions(facts, date(2026, 11, 19), date(2026, 11, 20)), 0)
 
+    def test_wti_source_identity_churn_does_not_count_as_a_legal_change(self):
+        with tempfile.TemporaryDirectory() as temp:
+            paths = {name: Path(temp) / name for name in ('old', 'new')}
+            event = {'locator': '/details[1]', 'date': {'value': FROM},
+                     'fields': [{'locator': 'betreft[1]/text()', 'value': 'Aanhangig'}]}
+            for name, folder in paths.items():
+                dump(folder / 'manifest.json', {'rangeTo': TO, 'acts': [
+                    {'bwbId': 'BWBR0005290', 'sourceArchive': {'name': '01_fixture.sources.json'}}
+                ]})
+                dump(folder / '01_fixture.sources.json', {'entries': [
+                    {'kind': 'BWB-WTI', 'metadata': {'wtiHistory': {'events': [
+                        dict(event, technicalId='technical-wti-' + name)
+                    ]}}}
+                ]})
+            self.assertEqual(corpus.compare({'NL': paths['old']}, {'NL': paths['new']}), {'NL': 0})
+            path = paths['new'] / '01_fixture.sources.json'
+            catalog = corpus.json_file(path)
+            updated = catalog['entries'][0]['metadata']['wtiHistory']['events'][0]
+            updated['fields'][0]['value'] = 'Ingetrokken'
+            dump(path, catalog)
+            self.assertEqual(corpus.compare({'NL': paths['old']}, {'NL': paths['new']}), {'NL': 1})
+
     def test_changed_integral_image_counts_even_when_text_and_date_are_unchanged(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

@@ -172,7 +172,13 @@ def legal_facts(directory, module):
                 }
             for entry in catalog.get('entries', []):
                 if entry['kind'] == 'BWB-WTI' and entry.get('metadata', {}).get('wtiHistory'):
-                    facts[f'{act["bwbId"]}/WTI'] = {'dates': {'events': entry['metadata']['wtiHistory']['events']}}
+                    events = entry['metadata']['wtiHistory']['events']
+                    # Every technical identifier depends on the source file hash.
+                    legal_events = [
+                        {key: value for key, value in event.items() if key != 'technicalId'}
+                        if isinstance(event, dict) else event for event in events
+                    ]
+                    facts[f'{act["bwbId"]}/WTI'] = {'dates': {'events': legal_events}}
             continue
         for doc in act.get('documents', []):
             status = doc.get('applicability', {})

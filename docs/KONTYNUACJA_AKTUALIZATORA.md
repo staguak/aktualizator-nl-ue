@@ -8,6 +8,8 @@
 - PPP Pełne BASE i UPDATE uzyskały COMPLETE dla NL i UE w tej samej lokalnej operacji `202611272055` i na tym samym SHA `5f7d5a0`. Główny proces zapisał oba wykazy i zakończył się kodem 0. BASE obejmuje 3 105 plików, a UPDATE 7 059.
 - PPP Preflight potrafi potwierdzić bezpośrednie grafiki z audytowanego indeksu odpowiedzią 304 przy zweryfikowanych bajtach w cache. Dla katalogu BWB SRU 2.0 potrafi porównać SHA-256 krótkiej odpowiedzi 200 przy braku walidatorów. Jedno zastępstwo językowe po udokumentowanym 404 może przejść preflight przy zgodności obu zachowanych oryginałów. Grafiki pochodne i przypadki bez pełnego dowodu wracają do pełnego audytu.
 - PPP Błędny adres lub niedozwolone nagłówki w dowodzie wcześniejszego żądania zwracają teraz `UNKNOWN` i przekazują przebieg do pełnego audytu. Sprawdzenie wstępne kończy się przed pierwszym żądaniem i bez zapisu `preflight.json`.
+- PPP `7d67724` obsługuje potwierdzone ponowienie warunkowe XHTML CELLAR. Żądanie po powtarzającym słaby ETag HTTP 200 wymaga odpowiedzi 304 z odpowiadającym silnym ETag i tą samą datą. Na urzędowej próbce potwierdzono 728 unikatowych żądań źródłowych UE z zapisanej migawki.
+- PPP Porównanie publikacyjne WTI pomija zmianę `technicalId`, który zależy od sumy pliku źródłowego. Próba na zapisanych wynikach zachowała wykrycie zmiany oficjalnych pól w `BWBR0001937` i pominęła cztery zmiany wyłącznie techniczne.
 
 ## Następne zadanie
 
@@ -25,8 +27,8 @@ PPP Na zamrożonych wynikach `5f7d5a0` zapisano i odczytano dwie lokalne migawki
 
 ## Po tych zadaniach
 
-- Dokończyć szybkie sprawdzanie grafik pochodnych, granicy dnia i pełny `NO_CHANGE` na świeżych urzędowych odpowiedziach. Przy dowiedzionym braku zmian sprawdzić identyczny HEAD i wyłączność `wait.md`.
-- PPP Odpowiedzi 200 zatwierdzonych katalogów CELLAR mogą potwierdzić zgodność SHA-256. Dla `32000L0043R(01)` w NL ścieżka UPDATE wybrała źródło WEMI z ETag i Last-Modified. Żywa próba na lokalnej migawce potwierdziła 265 żądań, po czym inne źródło XHTML, `32003L0088` w EN, zwróciło 200 mimo obu zgodnych walidatorów. Osobne pobranie diagnostyczne dało identyczny SHA-256. Poprawka klasyfikuje taką odpowiedź jako `UNKNOWN` i kieruje do pełnego audytu. Pełny szybki `NO_CHANGE` wymaga dalszej weryfikacji.
+- Dokończyć szybkie sprawdzanie grafik pochodnych i pełny `NO_CHANGE` na świeżych urzędowych odpowiedziach. Przy dowiedzionym braku zmian sprawdzić identyczny HEAD i wyłączność `wait.md`. PPP Regresja granicy dnia sprawdza przejście do pełnego audytu bez dowodu `NO_CHANGE`.
+- PPP Odpowiedzi 200 zatwierdzonych katalogów CELLAR mogą potwierdzić zgodność SHA-256. Dla XHTML `32003L0088` w EN problem z odpowiedzią 200 rozwiązano ponowieniem z silnym ETag, a przypadki bez zgodnego 304 nadal kierują do pełnego audytu. W świeżej próbie na migawce poprzedniego dnia BWB zwrócił nowe walidatory manifestu i WTI `BWBR0005290`. Do odbioru pełnego szybkiego `NO_CHANGE` potrzebna jest kompletna migawka z aktualnego dnia i zgodne urzędowe odpowiedzi obu modułów.
 - Zweryfikować pełną matrycę terytorialną i przypadki dat z [§3–4 specyfikacji](SPECYFIKACJA_AKTUALIZATORA_NL_UE.md). `APPLICABILITY_UNKNOWN` zachowuje dokument i pozostaje odrębną miarą jakości.
 - Domknąć porównanie 75 historycznych wyjątków językowych, zimny start, kompatybilność odbiorców i kontrolowany odbiór CI. Do migracji produkcyjnej mogą być potrzebne odrębne decyzje ze specyfikacji.
 
