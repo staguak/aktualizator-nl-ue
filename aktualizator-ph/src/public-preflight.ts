@@ -3,6 +3,7 @@ import path from 'node:path';
 import {runPool} from './concurrency.js';
 import {fetchSourceFile,hasVerifiedSourceValidator,sourceVerificationHeadersAllowed,SourceHttpError} from './source-cache.js';
 import {sourceAuditMode} from './source-audit.js';
+import {operationMetrics} from './operation-metrics.js';
 import {officialImageRequest} from './official-image-source.js';
 import type {LegalImageIndex} from './legal-images.js';
 import {validImageDocumentRequest} from './image-retrieval.js';
@@ -36,6 +37,24 @@ function catalogByteLimit(entry:ObservedRequest):number|undefined{
     return maxCellarCatalogBytes;
 }
 
+async function retryCellarXhtml(fetcher:typeof fetch,url:Parameters<typeof fetch>[0],options:RequestInit|undefined,
+  response:Response):Promise<Response|undefined>{
+  if(typeof url!=='string')return;
+  const target=new URL(url);
+  if(target.origin!=='https://publications.europa.eu'||!target.pathname.startsWith('/resource/cellar/'))return;
+  const headers=new Headers(options?.headers),weakTag=headers.get('if-none-match'),date=headers.get('if-modified-since');
+  if(!weakTag||!/^W\/"Con-\d{17}"$/.test(weakTag)||!date||!Number.isFinite(Date.parse(date))||
+    response.headers.get('etag')!==weakTag||response.headers.get('last-modified')!==date)return;
+  // CELLAR can return a weak tag with 200 but honors the same tag without
+  // the weak prefix. Require the strong tag and the original date on 304.
+  const strongTag=weakTag.slice(2);
+  headers.set('If-None-Match',strongTag);
+  operationMetrics.add('sourceRequests');
+  const retried=await fetcher(url,{...options,headers});
+  if(retried.status===304&&retried.headers.get('etag')===strongTag&&retried.headers.get('last-modified')===date)return retried;
+  await retried.body?.cancel();
+}
+
 export async function verifyUnchangedSources(requests:ObservedRequest[],cache:string,fetcher:typeof fetch=fetch):Promise<Result>{
   if(!requests.length)return {status:'UNKNOWN',checked:0};
   const unique=new Map<string,ObservedRequest>();
@@ -60,6 +79,10 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
           const response=await fetcher(url,options);
           if(response.status===200&&!catalogLimit){
             await response.body?.cancel();
+            if(entry.kind==='CELLAR-XHTML'){
+              const retried=await retryCellarXhtml(fetcher,url,options,response);
+              if(retried)return retried;
+            }
             throw new Error('Conditional request returned a full source body.');
           }
           return response;

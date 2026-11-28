@@ -33,6 +33,46 @@ test('preflight requires a verified prior blob and falls back for an unverified 
   }finally{fs.rmSync(cache,{recursive:true,force:true});}
 });
 
+test('CELLAR XHTML can retry a weak tag only with the same strong tag and date on 304',async()=>{
+  const cache=fs.mkdtempSync(path.join(os.tmpdir(),'public-preflight-cellar-tag-'));
+  const url='https://publications.europa.eu/resource/cellar/050dd964-4f94-4c61-ab50-89217a0d90e2.0004.01/DOC_1';
+  const headers={Accept:'application/xhtml+xml,text/html;q=0.9','Accept-Language':'eng'};
+  const strong='"Con-20190718183626000"',weak='W/'+strong,date='Thu, 18 Jul 2019 16:36:26 GMT';
+  try{
+    const body=await fetchSourceFile(url,headers,{cacheDir:cache,fetcher:async()=>new Response('source',{
+      headers:{ETag:weak,'Last-Modified':date}
+    })});
+    const request={requestedUrl:url,kind:'CELLAR-XHTML',sha256:body.sha256!,verificationRequest:{headers}};
+    for(const trial of [
+      {first:weak,second:strong,date,expected:'NO_CHANGE',calls:2},
+      {first:weak,second:weak,date,expected:'UNKNOWN',calls:2},
+      {first:weak,second:'"Con-20190718183626001"',date,expected:'UNKNOWN',calls:2},
+      {first:weak,second:strong,date:'Fri, 19 Jul 2019 16:36:26 GMT',expected:'UNKNOWN',calls:2},
+      {first:strong,second:strong,date,expected:'UNKNOWN',calls:1}
+    ]){
+      let calls=0,cancelled=false;
+      const result=await verifyUnchangedSources([request],cache,async(input,options)=>{
+        const sent=new Headers(options?.headers);
+        assert.equal(input,url);
+        assert.equal(sent.get('accept-language'),'eng');
+        assert.equal(sent.get('if-modified-since'),date);
+        if(++calls===1){
+          assert.equal(sent.get('if-none-match'),weak);
+          return new Response(new ReadableStream({cancel(){cancelled=true;}}),
+            {headers:{ETag:trial.first,'Last-Modified':date}});
+        }
+        assert(cancelled);
+        assert.equal(sent.get('if-none-match'),strong);
+        assert.equal(options?.redirect,'manual');
+        return new Response(null,{status:304,headers:{ETag:trial.second,'Last-Modified':trial.date}});
+      });
+      assert.deepEqual(result,{status:trial.expected,checked:trial.expected==='NO_CHANGE'?1:0});
+      assert.equal(calls,trial.calls);
+      assert(cancelled);
+    }
+  }finally{fs.rmSync(cache,{recursive:true,force:true});}
+});
+
 test('BWB verification retains its official request headers without admitting arbitrary headers',async()=>{
   const cache=fs.mkdtempSync(path.join(os.tmpdir(),'public-preflight-bwb-'));
   const url='https://zoekservice.overheid.nl/sru/Search?version=2.0';
