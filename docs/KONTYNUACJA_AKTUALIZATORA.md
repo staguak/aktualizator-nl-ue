@@ -13,7 +13,9 @@
 
 ## Następne zadanie
 
-Do odbioru aktualnej rewizji uruchom pełny BASE→UPDATE na bieżącym SHA kodu. W nowej próbie zapisz osobno czas etapów i zużycie pamięci. Potem dokończ urzędową weryfikację pełnego szybkiego `NO_CHANGE` według zadań poniżej.
+Dokończ rozgrzaną próbę `202611281957` na `c0cb0ed`. Niezależny audyt BASE obejmujący grafiki zwrócił COMPLETE dla 23 aktów NL i 63 pozycji UE. Stan głównej walidacji i punkt przerwania podano w ostatnim wpisie dziennika.
+
+Jeśli zachowany katalog jest dostępny, uruchom `bash /workspace/scratch/akt-accept-20261128-e4IUWx/resume.sh` w przyznanym bloku pracy i zapisz wyjście przez `tee`. Skrypt chroni rewizję, zakres i identyfikator operacji. Kolejny świeży przebieg uruchom na bieżącym SHA kodu z osobnym zapisem czasu etapów i pamięci. Do pełnego szybkiego `NO_CHANGE` wykorzystaj następnie zweryfikowaną migawkę z właściwego dnia.
 
 PPP Na zamrożonych wynikach `5f7d5a0` zapisano i odczytano dwie lokalne migawki. Puste `dane` przyjęło jeden commit `46f6849` z 7 112 wpisami w wykazie plików. Kopia istniejącego `dane` przyjęła jeden commit `c055a0a` z 7 480 wpisami. Zachowano rozmiary obu folderów i zweryfikowano bajty historycznych plików Markdown. Szczegóły są w dzienniku.
 
