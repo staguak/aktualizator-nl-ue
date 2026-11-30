@@ -1,6 +1,6 @@
 # Publiczny aktualizator prawa — skonsolidowana specyfikacja i plan dla Codex
 
-**Wersja dokumentu:** 19.11.2026 (Europe/Warsaw, GMT+1). **Status:** wymagania projektu i historyczny raport prac. Aktualny punkt startu i kolejność zadań są w [instrukcji wznowienia](KONTYNUACJA_AKTUALIZATORA.md).
+**Wersja dokumentu:** 28.11.2026 (Europe/Warsaw, GMT+1). **Status:** specyfikacja z aktualizacją według ostatniego zapisanego stanu roboczego PR #24. Bieżące zadania podaje [instrukcja wznowienia](KONTYNUACJA_AKTUALIZATORA.md).
 **Repozytorium:** https://github.com/staguak/aktualizator-nl-ue. **Bazowy commit `main` odczytany 19.11:** `cc33a70f928ee4e4077649aebc59ed94576ec105`. **`dane` odczytane 19.11:** `824aca70944604b5499e47c0c27dcf0dd7bfe689` — 404 bloby, 91 666 714 bajtów sumy rozmiarów plików Git (to nie rozmiar spakowanego repozytorium). To historyczny punkt odniesienia. Stan zapisany po pracach podano w §11.
 **Zakres bieżącego wdrożenia:** wyłącznie publiczne moduły NL i UE; inne moduły tylko jako przyszły interfejs, bez ich wdrażania teraz; bez modyfikowania prywatnego repozytorium i bez samodzielnego włączania harmonogramu. **Cel dokumentu:** jednoznaczne wymagania, potwierdzone niezgodności, osobne hipotezy, kolejność napraw i kryteria odbioru.
 **Zasada interpretacji:** najnowsze wyraźne dyspozycje użytkownika zastępują sprzeczne warianty z poprzednich planów. Propozycje techniczne i nierozstrzygnięte konflikty oznaczono jawnie. Zielony GitHub Actions/Sonar nie dowodzi kompletności prawa.
@@ -291,14 +291,62 @@ PPP Utrwalono mapę kodu do dalszej pracy. `src/github-build.ts` i `src/public-b
 3. Domknąć kompletność dat i terytorium, porównanie 75 historycznych wyjątków, odbiór konsumentów oraz zimny start. Sprawdzić ponowienia i awarie ze zmianą konfiguracji zgodnie z §6–9.
 4. Przed scaleniem powiązać końcowe wyniki Actions, SonarCloud i audyt źródeł z tym samym SHA. Osobno rozstrzygnąć i zatwierdzić ewentualną produkcyjną publikację lub migrację. Przy ustalaniu stanu nie przenosić historycznych wyników na inne rewizje.
 
-### Ostatnia zmiana PR #24
+### Wcześniejsza zmiana PR #24
 
 PPP Rewizja `8b8ad37d701c16a782c542de03dec672db89e8d4` dodaje preflight bezpośrednich grafik na podstawie audytowanego indeksu. Żądanie zachowuje taki sam nagłówek Accept i ten sam host co główny downloader. Odpowiedź 304 jest dowodem tylko przy sprawdzonych bajtach oryginału. Zmieniona odpowiedź, obce przekierowanie lub brak dowodu kierują do pełnej ścieżki. Zaliczyło 47 testów ukierunkowanych, pełny zestaw 446 testów Node i kontrola typów. GitHub Actions oraz SonarCloud zaliczyły na tym samym SHA. Uaktualniono README oraz dziennik. [PR #24](https://github.com/staguak/aktualizator-nl-ue/pull/24) · [GitHub Actions](https://github.com/staguak/aktualizator-nl-ue/actions/runs/44912942541) · [SonarCloud](https://sonarcloud.io/dashboard?id=staguak_aktualizator-nl-ue&pullRequest=24)
 
 Do wykonania pozostają dowód dla grafik zastępczych i pochodnych, pełny no-op na urzędowych źródłach oraz pełny przebieg BASE→UPDATE. Przy grafice zastępczej odtworzyć kolejność prób i oryginalne żądanie dokumentu w wybranym języku.
+
+### Kolejny blok prac
+
+PPP Na rewizji `cb5fdf5` dodano preflight dla jednego udokumentowanego zastępstwa językowego. Sprawdza pierwotne 404 oraz zgodność dokumentu i grafiki zastępczej po dwóch odpowiedziach 304. Dodano też trwałą diagnostykę odrzuconego katalogu UE w BASE. Testy aplikacji i SonarCloud zaliczyły. [PR #24](https://github.com/staguak/aktualizator-nl-ue/pull/24) · [GitHub Actions](https://github.com/staguak/aktualizator-nl-ue/actions/runs/46056387130)
+
+PPP Dwie pełne próby ruszyły od nowa. NL zweryfikował 23 akty. UE zatrzymała obie próby przed UPDATE z powodu nieudanych zapytań katalogowych CELLAR. Indeksowany prototyp odpowiedział dla 65/65 pozycji, z medianą 487 ms. Zawierał wszystkie 98 wystąpień dokumentów z poprzednio opublikowanego manifestu UE. Wynik integracji opisano poniżej. [Instrukcja wznowienia](https://github.com/staguak/aktualizator-nl-ue/blob/codex/verification-public-updater-20261119/docs/KONTYNUACJA_AKTUALIZATORA.md)
+
+### 27.11.2026 · Naprawa CELLAR
+
+PPP W `5f7d5a0` wdrożono indeksowane wyszukiwanie po CELEX w katalogu prawa, reprezentacjach językowych WEMI i katalogu spraw. Konsolidacje pobierane są po urzędowych relacjach CDM. Starsze oryginały odpowiedzi dla spraw zachowują ważność. Katalog odpowiedział dla 65/65 pozycji UE z medianą 530 ms. W urzędowych odpowiedziach znaleziono wszystkie 98 wystąpień z opublikowanego manifestu i wszystkie 70 dokumentów przypiętych w konfiguracji. [Kod poprawki](https://github.com/staguak/aktualizator-nl-ue/commit/5f7d5a042fad1b249b81d447eacb62d13ea31c8d)
+
+PPP Katalog trzech spraw zwrócił dokładnie 304 wiersze z poprzedniego zapytania, w 871 ms wobec 10 704 ms w próbie porównawczej. Zaliczyło 446 testów Node, 164 testy Python, kontrola typów, GitHub Actions i SonarCloud. [GitHub Actions](https://github.com/staguak/aktualizator-nl-ue/actions/runs/46059800762) · [SonarCloud](https://sonarcloud.io/dashboard?id=staguak_aktualizator-nl-ue&pullRequest=24)
+
+PPP Publiczny tryb przyrostowy zachował świeży dowód zastępstwa graficznego dla `01992L0058-20190726`. Zweryfikowano dwa warunkowe HTTP 304 dla grafiki i dokumentu XHTML w FR oraz ponowne 404 pierwotnej grafiki EN. Jedno urzędowe zastępstwo obejmuje 62 wystąpienia grafiki. Pełny `NO_CHANGE` całej bazy pozostaje do sprawdzenia.
+
+PPP Rewizja `5a43645` weryfikuje niezmienność urzędowych katalogów CELLAR przez SHA-256 odpowiedzi HTTP 200 do 16 MB, także bez ETag i Last-Modified. Próba preflight w izolacji na źródłach urzędowych potwierdziła katalog aktu, indeks WEMI i katalog spraw. Zaliczyło 16 ukierunkowanych testów Node, 90 testów Python, kontrola typów, GitHub Actions i SonarCloud. [GitHub Actions](https://github.com/staguak/aktualizator-nl-ue/actions/runs/46063609577)
+
+Do pełnego szybkiego `NO_CHANGE` pozostaje dowód niezmienności urzędowego XHTML `32000L0043R(01)` z EUR-Lex. Sprawdzona wersja nie udostępnia walidatorów HTTP. Alternatywny zasób wskazany przez WEMI zwrócił oba walidatory, ale wynik normalizacji Markdown różni się od zweryfikowanego XHTML.
+
+PPP Drobna poprawka preflight kieruje do pełnego audytu, gdy zachowany dowód żądania ma błędny adres lub niedozwolone nagłówki. Weryfikacja kończy się jako `UNKNOWN` przed wysłaniem żądań i bez zapisu `preflight.json`.
 
 ## 12. Przerwany przebieg
 
 O 15:56:15 czasu warszawskiego limit czasu zatrzymał pełny BASE→UPDATE na `b49f12d` w fazie BASE. Checkpointy zachowały 23/23 aktów NL i 58/63 pozycji UE. Do dokończenia pozostają pięć pozycji UE, audyt tej BASE i UPDATE. Tożsamość lokalnej operacji to `202611191547`.
 
 Po przywróceniu środowiska dawne checkpointy w katalogu tymczasowym nie były dostępne. Ich ostatnie zapisane liczniki mają wartość historyczną.
+
+Nowsza pełna próba na `cb5fdf5` zakończyła się błędem katalogów CELLAR w BASE UE. UPDATE się nie rozpoczął, a oba uruchomienia zakończono.
+
+PPP Próba `202611272055` na poprawionym `5f7d5a0` przeszła cztery wcześniejsze blokady i została zatrzymana na koniec bloku o 21:03 czasu warszawskiego. Zachowano 23/23 aktów NL i 52/63 pozycji UE w BASE. Pozostało 11 pozycji UE, finalizacja i audyt BASE oraz UPDATE. [Punkt wznowienia](https://github.com/staguak/aktualizator-nl-ue/blob/codex/verification-public-updater-20261119/docs/KONTYNUACJA_AKTUALIZATORA.md)
+
+PPP Po wznowieniu zapisano wszystkie 63 pozycje UE i grafiki obu modułów. Osobny audyt BASE dał PASS dla 23 aktów NL i 63 pozycji UE oraz 3 105 plików, bez nierozstrzygniętych źródeł i niedostępnych grafik.
+
+Przebieg zatrzymano o 21:34 czasu warszawskiego przed zapisaniem `base/verified.json`. Główny proces był na końcowej walidacji UE. Do dokończenia pozostają zamrożenie BASE, UPDATE i próbna publikacja do lokalnego Git. [Punkt wznowienia](https://github.com/staguak/aktualizator-nl-ue/blob/codex/verification-public-updater-20261119/docs/KONTYNUACJA_AKTUALIZATORA.md)
+
+## 13. Pełny przebieg i odczyt logów po 40 minutach
+
+PPP Przebieg na `5f7d5a0` zakończył się z kodem 0 po około 45 minutach. Program zapisał główne potwierdzenia obu faz na tej samej rewizji. BASE ma 3 105 plików i 23 akty NL oraz 63 pozycje UE. UPDATE ma 7 059 plików i 23 akty NL oraz 65 pozycji UE. Oba audyty wskazały COMPLETE dla dwóch modułów, 0 nierozstrzygniętych źródeł i 0 niedostępnych grafik.
+
+PPP Kontrola logów odbyła się dokładnie po 40 minutach. Główny proces był wtedy na końcowej walidacji UPDATE i log nie zawierał błędu przerywającego pracę. Potwierdzono nadmiarowe parsowanie HTML w rendererze grafik i dodano komunikaty etapów. Porównanie 362 rzeczywistych plików dało identyczny Markdown i recepty grafiki. Zmiana pamięci w `4f8aa52` zachowała wszystkie 3 105 rekordów BASE. [GitHub Actions](https://github.com/staguak/aktualizator-nl-ue/actions/runs/46070748973)
+
+PPP Obie lokalne publikacje przeszły zapis i odczyt na zamrożonych wynikach. Próba z pustym `dane` dała `46f6849` i 7 112 wpisów z zachowanymi wersjami BASE. Próba z kopią istniejącego `dane` dała `c055a0a` i 7 480 wpisów z zachowanymi 307 historycznymi plikami Markdown. Oba foldery przeszły bramkę rozmiaru. Powtórki na tych samych danych dały `NO_CHANGE`, `wait.md` i identyczne SHA. Pełny szybki `NO_CHANGE` na świeżych odpowiedziach pozostaje osobnym zadaniem.
+
+PPP Nowa walidacja potwierdziła zgodność wszystkich 7 059 rozmiarów i SHA-256 z zamrożonego UPDATE. Żywe sprawdzenie na lokalnej migawce potwierdziło 265 źródeł, po czym CELLAR zwrócił 200 mimo wysłanych walidatorów. Osobna próba potwierdziła, że dokument EN `32003L0088` jest bajtowo identyczny. Aktualizator klasyfikuje teraz taką odpowiedź bez dowodu jako `UNKNOWN` i przechodzi do pełnego audytu.
+
+## 14. Odbiór rewizji i preflight 28.11.2026
+
+PPP Zidentyfikowano wyjątek CELLAR i obsłużono go w `7d67724`. Po powtórzonej odpowiedzi 200 ze słabym ETag ponowienie potwierdza źródło wyłącznie przez zgodne 304 z silnym ETag i Last-Modified. Urzędowe sprawdzenie potwierdziło 728 unikatowych żądań źródłowych UE. Osobno potwierdzono 55 żądań dla grafik i dokumentu zastępczego, a pierwotna grafika ponownie zwróciła 404.
+
+PPP Na całej migawce z poprzedniego dnia BWB zmienił walidatory. W czterech aktach zmiana WTI dotyczyła tylko identyfikatorów technicznych pochodzących z sumy pliku. Poprawione porównanie wykryło jedną różnicę oficjalnych pól zamiast zgłaszać pięć aktów do publikacji. Dodano regresję granicy dnia. Szybki `NO_CHANGE` całej bazy pozostaje do potwierdzenia na migawce z aktualnego dnia.
+
+PPP Izolowany odbiór `c0cb0ed` używał zakresu 1.01.2025–27.11.2026 oraz cache wyników źródłowych. Niezależny audyt BASE dał COMPLETE dla 23 aktów NL, 63 pozycji UE i 3 105 plików, z zerem nierozstrzygniętych źródeł i niedostępnych grafik.
+
+Próbę zatrzymano o 20:11:43 UTC podczas walidacji pary BASE. Zachowano pełne checkpointy NL i UE. Został zapis `base/verified.json` oraz faza UPDATE. [Instrukcja wznowienia](https://github.com/staguak/aktualizator-nl-ue/blob/codex/verification-public-updater-20261119/docs/KONTYNUACJA_AKTUALIZATORA.md)
