@@ -55,6 +55,13 @@ def pair(app, date, label, proof):
 
 
 class FileBasedPublicationTests(unittest.TestCase):
+    def test_prior_inventory_order_and_checksum(self):
+        history = dict(name='NL/history/a.md', bytes=1, sha256='a' * 64)
+        index = dict(name='NL/history.json', bytes=2, sha256='b' * 64)
+        public.verify_prior_inventory([index, history], [history, index])
+        with self.assertRaisesRegex(ValueError, 'Prior corpus changed'):
+            public.verify_prior_inventory([index, {**history, 'sha256': 'c' * 64}], [history, index])
+
     def test_two_phase_publication_noop_and_failed_attempt_leave_one_valid_ref(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

@@ -589,6 +589,14 @@ def record_no_change(request, proof):
     print('NO_CHANGE')
 
 
+def verify_prior_inventory(actual, published):
+    recorded = [row for row in published if row['name'].startswith(('NL/', 'UE/'))]
+    def by_name(row):
+        return row['name']
+    if sorted(actual, key=by_name) != sorted(recorded, key=by_name):
+        raise ValueError('Prior corpus changed after preparation')
+
+
 def publish():
     stage('VERIFY_LEASE')
     receipt = read_control('admission.json')
@@ -645,10 +653,7 @@ def publish():
         previous_rows = [row for module, directory in prior.items()
                          for row in corpus.hashes(corpus.files_at(directory, module + '/'))]
         if previous['profile'] != INDEX_PROFILE:
-            if sorted(previous_rows, key=lambda row: row['name']) != [
-                row for row in previous['files'] if row['name'].startswith(('NL/', 'UE/'))
-            ]:
-                raise ValueError('Prior corpus changed after preparation')
+            verify_prior_inventory(previous_rows, previous['files'])
         previous_sizes = corpus.folder_sizes(previous_rows)
         print(json.dumps({'folderBytesBefore': previous_sizes, 'folderBytesAfter': candidate_sizes}, sort_keys=True))
         corpus.require_monotonic(previous_sizes, candidate_sizes)
