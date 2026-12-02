@@ -16,6 +16,17 @@ spec.loader.exec_module(audit)
 
 
 class OfficialAudit(unittest.TestCase):
+    def test_addressee_cannot_establish_unit_applicability(self):
+        scope = dict(status='APPLICABILITY_UNKNOWN', checkedScope=['NL'], addressedTo=[], sourceEvidence=[],
+                     legalEffectScope='UNDETERMINED', unitApplicability='APPLICABILITY_UNKNOWN')
+        document = dict(celex='32024L0001', language='EN', applicability=scope)
+        def verify():
+            audit.verify_eu_catalog_evidence({'documents': [document]}, {'entries': []}, None, ['EN', 'FR', 'NL'])
+        verify()
+        scope['unitApplicability'] = 'APPLICABILITY_CONFIRMED'
+        with self.assertRaisesRegex(ValueError, 'unit applicability'):
+            verify()
+
     def fixture(self, directory, language='PL'):
         celex = '32024R0001'
         codes = {'EN': 'ENG', 'PL': 'POL', 'NL': 'NLD', 'FR': 'FRA'}

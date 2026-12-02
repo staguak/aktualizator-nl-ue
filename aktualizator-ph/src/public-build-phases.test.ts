@@ -47,6 +47,12 @@ test('CELLAR addressees distinguish a Dutch decision from a foreign addressee wi
     'https://publications.europa.eu/webapi/rdf/sparql','a'.repeat(64))!;
   assert.equal(assessPublicEuDocument('32026D1108',['NL'],[row('RO')]).status,'APPLICABILITY_UNKNOWN');
   assert.equal(assessPublicEuDocument('32025D2591',['NL'],[row('PL'),row('RO')]).status,'APPLICABILITY_UNKNOWN');
+  const directive=assessPublicEuDocument('32024L0001',['NL'],[row('NL')]);
+  assert.equal(directive.status,'APPLICABILITY_CONFIRMED');
+  assert.equal(directive.unitApplicability,'APPLICABILITY_UNKNOWN');
+  assert.equal(assessPublicEuDocument('32024L0001',[],[row('NL')]).status,'APPLICABILITY_UNKNOWN');
+  assert.equal(assessPublicEuDocument('32024L0001',['NL'],[row('RO')]).status,'APPLICABILITY_UNKNOWN');
+  assert.equal(assessPublicEuDocument('02024L0001-20260101',['NL'],[row('NL')]).status,'APPLICABILITY_UNKNOWN');
   const included=assessPublicEuDocument('32025D2591',['NL'],[row('RO'),row('NL')]);
   assert.equal(included.status,'APPLICABILITY_CONFIRMED');
   assert.equal(included.unitApplicability,'APPLICABILITY_UNKNOWN');

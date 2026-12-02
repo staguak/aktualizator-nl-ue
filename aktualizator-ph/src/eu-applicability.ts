@@ -33,11 +33,11 @@ export function territorialObservation(predicate:string,value:string,sourceUrl:s
   return {predicate,value,sourceUrl,sourceSha256,...work?{work}:{}};
 }
 
-/** An express Dutch addressee of a decision establishes scope for that
+/** An express Dutch addressee of a directive or decision establishes scope for that
  * addressee (art. 288 TFEU). Other addressees alone cannot establish exclusion. */
 export function assessPublicEuDocument(celex:string,targets:readonly string[],observations:readonly TerritorialObservation[]=[]){
   const candidates=observations.filter(row=>NL_ADDRESSEES.has(row.value.replace(/^http:/,'https:')));
-  const confirmed=targets.includes('NL')&&/^3\d{4}D\d{4}$/.test(celex)&&candidates.length>0;
+  const confirmed=targets.includes('NL')&&/^3\d{4}[LD]\d{4}$/.test(celex)&&candidates.length>0;
   if(confirmed){
     const evidence=candidates[0];
     return {...territorialApplicability(targets,{

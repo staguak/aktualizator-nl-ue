@@ -180,13 +180,16 @@ def verify_eu_catalog_evidence(act, index, source, preference):
             raise ValueError('EU addressee differs from original query')
         dutch = [row for row in observed if re.fullmatch(
             r'https?://publications\.europa\.eu/resource/authority/(?:country/NLD|fd_050/NL)', row['value'])]
-        confirmed = dutch and target_countries and re.fullmatch(r'3\d{4}D\d{4}', document['celex'])
+        confirmed = dutch and target_countries and re.fullmatch(r'3\d{4}[LD]\d{4}', document['celex'])
+        expected_scope = 'EXPRESS_NL_ADDRESSEE' if confirmed else 'UNDETERMINED'
+        if applicability.get('legalEffectScope') != expected_scope or applicability.get('unitApplicability') != 'APPLICABILITY_UNKNOWN':
+            raise ValueError('Unverified legal effect or unit applicability')
         if confirmed:
             evidence = dutch[0]
             if applicability.get('status') != 'APPLICABILITY_CONFIRMED' or applicability.get('sourceEvidence') != [
                 {'scope': 'COUNTRIES', 'countries': ['NL'], 'source': evidence['sourceUrl'], 'locator': evidence['predicate']}
             ]:
-                raise ValueError('Unverified decision addressee')
+                raise ValueError('Unverified act addressee')
         elif applicability.get('status') != 'APPLICABILITY_UNKNOWN' or applicability.get('sourceEvidence') != []:
             raise ValueError('Unverified territorial applicability claim')
 
