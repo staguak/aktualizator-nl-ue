@@ -1,11 +1,12 @@
 import {officialImage} from './official-image-source.js';
 import {fetchEuText} from './eu-provider.js';
 import type {EuSource} from './eu-provider.js';
-import {EU_LANGUAGE_ORDER} from './eu-language.js';
+import {euLanguageOrder} from './eu-language.js';
 import type {EuLanguage} from './eu-language.js';
 import {decodeEmbeddedImage} from './eu-assets.js';
 import type {EuImageLoader} from './eu-assets.js';
-import {ImageUnavailableError,imageInfrastructureFailure} from './image-retrieval.js';
+import {ImageUnavailableError,imageInfrastructureFailure,validImageDocumentRequest} from './image-retrieval.js';
+import {SourceHttpError} from './source-cache.js';
 import type {ImageAttempt} from './image-retrieval.js';
 import {XmlValidationInfrastructureError} from './xml-validation.js';
 import {legalImageReferences} from './legal-images.js';
@@ -28,9 +29,15 @@ export function createOfficialImageResolver(options:{load?:EuImageLoader;documen
   return async(url,context)=>{
     const attempts:ImageAttempt[]=[];
     const initial=context?.document.language??'NL';
-    try{const result=decodeEmbeddedImage(url)??await load(url);return await prepareSvgImage(result,url,context?.document.sourceUrl??url,load);}
-    catch(error){if(error instanceof XmlValidationInfrastructureError||imageInfrastructureFailure(error))throw error;attempts.push({language:initial,url,outcome:'UNAVAILABLE',reason:reason(error)});}
-    if(context?.document.corpus==='EU')for(const language of EU_LANGUAGE_ORDER.filter(l=>l!==initial)){
+    let missingOriginal=false;
+    try{
+      const result=decodeEmbeddedImage(url)??await load(url).catch(error=>{
+        missingOriginal=error instanceof SourceHttpError&&error.status===404;
+        throw error;
+      });
+      return await prepareSvgImage(result,url,context?.document.sourceUrl??url,load);
+    }catch(error){if(error instanceof XmlValidationInfrastructureError||imageInfrastructureFailure(error))throw error;attempts.push({language:initial,url,outcome:'UNAVAILABLE',reason:reason(error),...missingOriginal?{httpStatus:404 as const}:{}});}
+    if(context?.document.corpus==='EU')for(const language of euLanguageOrder().filter(l=>l!==initial)){
       let attemptedUrl='https://publications.europa.eu/resource/celex/'+encodeURIComponent(context.document.documentId);
       try{
         const key=JSON.stringify([context.document.documentId,language]);
@@ -67,14 +74,18 @@ export function createOfficialImageResolver(options:{load?:EuImageLoader;documen
         }));
         if(matches.length!==1)throw new Error('No unambiguous corresponding graphic in the official translation.');
         const {unit,src}=matches[0];
-        const original=source.nativeSources?.find(n=>n.kind==='CELLAR-XHTML')?.source.bytes??Buffer.from(source.html);
+        const native=source.nativeSources?.find(n=>n.kind==='CELLAR-XHTML');
+        const original=native?.source.bytes??Buffer.from(source.html);
         if(createHash('sha256').update(original).digest('hex')!==draft.sourceSha256)throw new Error('Fallback source checksum differs.');
+        const hint=native?.source.cacheHint;
+        const request=hint&&hint.url===native?.requestedUrl?{url:hint.url,headers:hint.headers}:undefined;
         const embedded=decodeEmbeddedImage(src),target=embedded?source.sourceUrl:new URL(src,source.sourceUrl).href;
+        const sourceRequest=!embedded&&request&&validImageDocumentRequest(request,language)?request:undefined;
         attemptedUrl=target;
         const response=await prepareSvgImage(embedded??await load(target),target,source.sourceUrl,load);
         verifyNativeImage(response.bytes);
         attempts.push({language,url:target,outcome:'AVAILABLE'});
-        return {bytes:response.bytes,contentType:response.contentType,url:response.url,...response.derivation?{derivation:response.derivation}:{},resolution:{language,documentId:draft.documentId,version:draft.version,sourceUrl:source.sourceUrl,sourceSha256:draft.sourceSha256,sourceLocator:unit.sourceLocator,sourceDocumentBase64:Buffer.from(original).toString('base64'),attempts}};
+        return {bytes:response.bytes,contentType:response.contentType,url:response.url,...response.derivation?{derivation:response.derivation}:{},resolution:{language,documentId:draft.documentId,version:draft.version,sourceUrl:source.sourceUrl,sourceSha256:draft.sourceSha256,sourceLocator:unit.sourceLocator,sourceDocumentBase64:Buffer.from(original).toString('base64'),attempts,...sourceRequest?{sourceRequest}:{}}};
       }catch(error){if(error instanceof XmlValidationInfrastructureError||imageInfrastructureFailure(error))throw error;attempts.push({language,url:attemptedUrl,outcome:'UNAVAILABLE',reason:reason(error)});}
     }
     (options.log??console.warn)(`GRAPHIC_UNAVAILABLE ${context?.document.documentId??'NL'}: ${attempts.map(a=>a.language).join(' -> ')}; processing continues.`);

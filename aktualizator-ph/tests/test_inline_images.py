@@ -13,6 +13,28 @@ PNG = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4
 
 
 class InlineImages(unittest.TestCase):
+    def test_fallback_revalidation_uses_official_language_request_and_initial_404(self):
+        original = 'https://publications.europa.eu/en/image.jpg'
+        source = {'requestUrl': original, 'resolution': {
+            'language': 'FR', 'sourceRequest': {'url': 'https://eur-lex.europa.eu/fr/act', 'headers': {
+                'Accept': 'application/xhtml+xml,text/html;q=0.9', 'Accept-Language': 'fra'}},
+            'attempts': [{'url': original, 'outcome': 'UNAVAILABLE', 'httpStatus': 404, 'reason': 'Source HTTP 404'}]}}
+        inline.verify_fallback_requests(source)
+        unexpected = copy.deepcopy(source)
+        unexpected['resolution']['sourceRequest']['headers']['Accept-Language'] = 'eng'
+        with self.assertRaises(AssertionError):
+            inline.verify_fallback_requests(unexpected)
+        source['resolution']['attempts'][0]['url'] = 'https://publications.europa.eu/en/different.jpg'
+        with self.assertRaises(AssertionError):
+            inline.verify_fallback_requests(source)
+
+    def test_contextual_image_source_key(self):
+        source = {'requestUrl': 'https://publications.europa.eu/resource/celex/01992L0058-20190726.ENG.xhtml.r1.jpg',
+                  'resolution': {'documentId': '01992L0058-20190726', 'version': '01992L0058-20190726',
+                                 'language': 'FR', 'sourceUrl': 'https://eur-lex.europa.eu/',
+                                 'sourceSha256': '3'*64, 'sourceLocator': 'img[1]'}}
+        self.assertNotEqual(inline.image_source_key(source, 'legal-images-v2'), inline.image_source_key(source, 'legal-images-v1'))
+
     def fixture(self, directory):
         url = 'https://publications.europa.eu/image.png'
         body = '<p>A🧾 legal text.</p><img alt="Exact drawing" src="'+url+'">'

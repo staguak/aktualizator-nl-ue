@@ -19,10 +19,11 @@ const uri=(n:number)=>`http://publications.europa.eu/resource/cellar/00000000-00
 const cdm='http://publications.europa.eu/ontology/cdm#';
 const seed:EuDocument={celex:'62023CJ0019',include:'full-document',selectionInclude:'operative-part',role:'required-corpus-judgment',metadata:{work_date_document:['2025-11-11']}};
 const graph=`@prefix cdm: <${cdm}> .
+ @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
  <${uri(1)}> a cdm:case_court; cdm:dossier_identifier "C-19/23" .
  <${uri(2)}> a cdm:case_court; cdm:dossier_identifier "C-20/23" .
  <${uri(3)}> a cdm:case_court; cdm:dossier_identifier "C-19/24" .
- <${uri(11)}> cdm:resource_legal_id_celex "62023CJ0019"; cdm:work_date_document "2025-11-11";
+ <${uri(11)}> cdm:resource_legal_id_celex "62023CJ0019"^^xsd:string; cdm:work_date_document "2025-11-11";
    cdm:work_part_of_dossier <${uri(1)}>, <${uri(2)}>; cdm:work_cites_work <${uri(14)}> .
  <${uri(12)}> cdm:resource_legal_id_celex "62023CC0019"; cdm:work_date_document "2025-01-14"; cdm:work_part_of_dossier <${uri(1)}> .
  <${uri(13)}> cdm:resource_legal_id_celex "62023CO0020"; cdm:work_date_document "2025-01-15" .
@@ -75,6 +76,11 @@ test('case discovery preserves its original response inside the official archive
   assert.equal(index.entries[0].name,'case-discovery.json');
   assert.equal(index.entries[0].kind,'CELLAR-case-catalog');
   assertEuCaseSource({caseCatalog:expanded!.catalog},index,items,'2026-11-13');
+  const legacyIndex=structuredClone(index),legacyUrl=new URL(index.entries[0].requestedUrl);
+  legacyUrl.searchParams.set('query',euCaseQuery([seed.celex],true));
+  legacyIndex.entries[0].requestedUrl=legacyUrl.href;
+  const legacySource=await graphFetcher()(legacyUrl.href,{});
+  assertEuCaseSource({caseCatalog:expanded!.catalog},legacyIndex,{...items,'case-discovery.json':legacySource.bytes},'2026-11-13');
   const changed=structuredClone(expanded!.catalog);
   changed.members.filter(m=>m.celex==='62023CC0019').forEach(m=>{m.status='NO_SUPPORTED_LANGUAGE';});
   assert.throws(()=>assertEuCaseSource({caseCatalog:changed},index,items,'2026-11-13'),/differs from its original/);

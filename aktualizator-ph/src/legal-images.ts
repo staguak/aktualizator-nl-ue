@@ -12,7 +12,7 @@ import {parseEuLegalStructure} from './eu-legal-structure.js';
 import {decodeEmbeddedImage} from './eu-assets.js';
 import type {EuImageLoader} from './eu-assets.js';
 import {hash} from './release-store.js';
-import {ImageUnavailableError,ImageValidationInfrastructureError,imageInfrastructureFailure} from './image-retrieval.js';
+import {ImageUnavailableError,ImageValidationInfrastructureError,imageInfrastructureFailure,validImageDocumentRequest} from './image-retrieval.js';
 import type {ImageResolution,ImageAttempt,SvgDerivation} from './image-retrieval.js';
 import {svgDerivative} from './svg-image-source.js';
 import type {ImageRendering} from './inline-legal-images.js';
@@ -51,8 +51,8 @@ export function verifyNativeImage(bytes:Uint8Array):NativeImage{
     codecCache.set(sha256,native);return native;
   }finally{fs.rmSync(temp,{recursive:true,force:true});}
 }
-export function legalImageReferences(body:string):Reference[]{
-  const $=load(body,{sourceCodeLocationInfo:true},false),result:Omit<Reference,'index'>[]=[];
+export function legalImageReferences(body:string,$=load(body,{sourceCodeLocationInfo:true},false)):Reference[]{
+  const result:Omit<Reference,'index'>[]=[];
   $('*').filter((_i,node)=>'tagName' in node&&['img','image','feimage','use','svg'].includes(node.tagName.toLowerCase())).each((_i,node)=>{
     if(!('tagName' in node))return;
     const loc=(node as any).sourceCodeLocation;if(!loc)throw new Error('Image lacks an exact source location.');
@@ -175,6 +175,10 @@ export function validateLegalImagePackage(documents:LegalManifest[],read:(name:s
         !['publications.europa.eu','eur-lex.europa.eu'].includes(url.hostname)||!['EN','PL','NL','FR'].includes(p.language)||
         !Array.isArray(p.attempts)||p.attempts.at(-1)?.outcome!=='AVAILABLE'||p.attempts.at(-1)?.language!==p.language||
         p.attempts.slice(0,-1).some(a=>a.outcome!=='UNAVAILABLE')||new Set(p.attempts.map(a=>a.language)).size!==p.attempts.length)throw new Error('Invalid image language/source proof.');
+      if(p.sourceRequest!==undefined&&!validImageDocumentRequest(p.sourceRequest,p.language)||
+        p.attempts.some((attempt,i)=>attempt.httpStatus!==undefined&&
+          (i!==0||attempt.outcome!=='UNAVAILABLE'||attempt.url!==source.requestUrl||attempt.httpStatus!==404||attempt.reason!=='Source HTTP 404')))
+        throw new Error('Invalid image fallback verification request.');
     }
     sources.set(source.key,source);
   }

@@ -35,7 +35,7 @@ function minimal(text:string,edit:Edit):Edit|undefined{
  * remain recoverable exactly; no text, legal order or table geometry is cut. */
 export function renderBase64Markdown(name:string,canonical:string,index:LegalImageIndex,readAsset:(name:string)=>Uint8Array):{text:string;recipe:RenderedGraphicFile}{
   const body=extractLegalBody(canonical),base=canonical.indexOf(LEGAL_START)+LEGAL_START.length+1;
-  const refs=legalImageReferences(body),$=load(body,{sourceCodeLocationInfo:true},false),edits:Edit[]=[];
+  const $=load(body,{sourceCodeLocationInfo:true},false),refs=legalImageReferences(body,$),edits:Edit[]=[];
   const available=index.occurrences.filter(o=>o.markdownFile===name),omitted=(index.omittedDecorations??[]).filter(o=>o.markdownFile===name),gaps=(index.unavailableImages??[]).filter(o=>o.markdownFile===name);
   const assets=new Map(index.assets.map(a=>[a.name,a]));
   const decision=(ref:typeof refs[number]):{kind:'available';value:string}|{kind:'omitted'|'unavailable'}=>{

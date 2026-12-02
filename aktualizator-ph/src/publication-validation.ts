@@ -43,7 +43,7 @@ export function completeBuiltOutput(dir: string, expectedActs: ExpectedAct[], re
     const content = [...context.files.values()].filter(f => !CONTROL_FILES.includes(f.name));
     const result: ValidationResult = {status:'PASS',fileCount:context.files.size,contentFileCount:content.length,
       contentBytes:content.reduce((n,f)=>n+f.size,0),...context.sourceStructure?{sourceStructure:context.sourceStructure,sourceAvailability:context.sourceAvailability}:{},checks:['kompletność zestawu','UTF-8/LF','finalne MD5/size',
-        ...(context.manifest.officialSources?['oryginalne bajty ZIP','katalog i MD5 każdego źródła']:[]),
+        ...(context.manifest.officialSources?[process.env.LAW_PUBLIC_SOURCE_FILES==='1'?'oryginalne obiekty źródłowe SHA-256':'oryginalne bajty ZIP','katalog i MD5 każdego źródła']:[]),
         ...(jurisdiction==='NL' ? ['artykuły i wersje','stany źródłowe','treść prawna','przypisy','INDEX']
           : ['treść prawna i obrazy','metadane','części dokumentów','nawigacja','UE-REF bez łańcuchów','INDEX'])]};
     // Only REPORT changes after the full corpus check. Independently read and
@@ -63,17 +63,18 @@ export function completeBuiltOutput(dir: string, expectedActs: ExpectedAct[], re
 
 type SnapshotTarget={jurisdiction:'NL'|'EU';files:Map<string,Buffer>;acts:ExpectedAct[]};
 type PublicationTarget={jurisdiction:'NL'|'EU';acts:ExpectedAct[]}&({dir:string}|{files:Map<string,Buffer>});
-function validatePublicationContexts(targets:PublicationTarget[], options: {requireV2?: boolean;auditMode?:SourceAuditMode} = {}): Map<string,ValidationContext> {
-  if (targets.length !== 2 || new Set(targets.map((target) => target.jurisdiction)).size !== 2) {
+function validatePublicationTargets<T>(targets:PublicationTarget[], collect:(context:ValidationContext)=>T,
+  options: {requireV2?: boolean;singleModule?:boolean;auditMode?:SourceAuditMode} = {}): Map<'NL'|'EU',T> {
+  const expected=options.singleModule?1:2;
+  if (targets.length !== expected || new Set(targets.map((target) => target.jurisdiction)).size !== expected) {
     throw new Error('Both NL and EU corpora must be validated together.');
   }
   let range: string | undefined;
-  const outputs=new Map<string,ValidationContext>();
+  const outputs=new Map<'NL'|'EU',T>();
   for (const target of targets) {
     const context = 'files' in target?loadValidatedSnapshot(target.files,target.acts,options.auditMode):loadValidatedFiles(target.dir, target.acts,options.auditMode);
     if (options.requireV2 && (context.manifest.schemaVersion !== 2 || context.manifest.validationVersion !== 2)) throw new Error('Only final v2 corpora can be synchronized.');
     validateContext(context);
-    outputs.set(target.jurisdiction,context);
     const manifest = context.manifest;
     if (![1,2].includes(manifest.validationVersion) || manifest.jurisdiction !== target.jurisdiction ||
         !calendarDate(manifest.rangeFrom) || !calendarDate(manifest.rangeTo) ||
@@ -81,21 +82,25 @@ function validatePublicationContexts(targets:PublicationTarget[], options: {requ
     const current = `${manifest.rangeFrom}/${manifest.rangeTo}`;
     if (range && range !== current) throw new Error('NL and EU publication dates differ.');
     range = current;
+    // Keep the verified result, so the decoded text and source indexes of
+    // this module can be released before validating the next one.
+    outputs.set(target.jurisdiction,collect(context));
   }
   return outputs;
 }
 
 type PublicationTargets={jurisdiction:'NL'|'EU';dir:string;acts:ExpectedAct[]}[];
 export function validatePublicationSet(targets:PublicationTargets,options:{requireV2?:boolean}={}):Map<string,OutputFile[]>{
-  return new Map([...validatePublicationContexts(targets.map(({jurisdiction,dir,acts})=>({jurisdiction,dir,acts})),options)].map(([jurisdiction,context])=>[jurisdiction,verifiedFileMetadata(context)]));
+  return validatePublicationTargets(targets,verifiedFileMetadata,options);
 }
-export function validatedPublicationBytes(targets:PublicationTargets):Map<'NL'|'EU',Map<string,Buffer>>{
-  return new Map([...validatePublicationContexts(targets.map(({jurisdiction,dir,acts})=>({jurisdiction,dir,acts})),{requireV2:true,auditMode:sourceAuditMode()})].map(([jurisdiction,context])=>
-    [jurisdiction as 'NL'|'EU',new Map([...context.files].map(([name,file])=>[name,file.bytes]))]));
+function publicationBytes(context:ValidationContext):Map<string,Buffer>{
+  return new Map([...context.files].map(([name,file])=>[name,file.bytes]));
+}
+export function validatedPublicationBytes(targets:PublicationTargets,singleModule=false):Map<'NL'|'EU',Map<string,Buffer>>{
+  return validatePublicationTargets(targets,publicationBytes,{requireV2:true,singleModule,auditMode:sourceAuditMode()});
 }
 export function validatedPublicationSnapshot(targets:SnapshotTarget[]):Map<'NL'|'EU',Map<string,Buffer>>{
-  return new Map([...validatePublicationContexts(targets.map(({jurisdiction,files,acts})=>({jurisdiction,files,acts})),{requireV2:true,auditMode:sourceAuditMode()})].map(([jurisdiction,context])=>
-    [jurisdiction as 'NL'|'EU',new Map([...context.files].map(([name,file])=>[name,file.bytes]))]));
+  return validatePublicationTargets(targets,publicationBytes,{requireV2:true,auditMode:sourceAuditMode()});
 }
 
 export function verifyRemoteFiles(local: OutputFile[], remote: RemoteFile[], folderId: string): void {

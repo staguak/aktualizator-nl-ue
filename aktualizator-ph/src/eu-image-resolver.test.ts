@@ -15,6 +15,7 @@ import {buildLegalImagePackage,validateLegalImagePackage} from './legal-images.j
 import type {EuSource} from './eu-provider.js';
 import type {EuLanguage} from './eu-language.js';
 import {createHash} from 'node:crypto';
+import {SourceHttpError} from './source-cache.js';
 const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4z8AAAAMBAQDJ/pLvAAAAAElFTkSuQmCC','base64');
 const id='01992L0058-20190726';
 function fixture(language:EuLanguage='EN',documentId=id,embedded=false){
@@ -76,11 +77,18 @@ test('source cache corruption is not reported as four missing official graphics'
 test('a fallback XHTML BOM is preserved in original bytes and does not shift the verified legal image context',async()=>{
   const f=fixture(),polish=fixture('PL'),bytes=Buffer.concat([Buffer.from([0xef,0xbb,0xbf]),Buffer.from(polish.source.html)]);
   const sha=createHash('sha256').update(bytes).digest('hex');polish.source.parsed.legalDraft!.sourceSha256=sha;
-  polish.source.nativeSources=[{name:'original.xhtml',source:{bytes,url:polish.source.sourceUrl,contentType:'application/xhtml+xml'},requestedUrl:polish.source.sourceUrl,kind:'CELLAR-XHTML'}];
-  const resolver=createOfficialImageResolver({load:async url=>{if(url.includes('/EN/'))throw new Error('404');return {bytes:png,url,contentType:'image/png'};},document:async()=>polish.source});
+  const headers={Accept:'application/xhtml+xml,text/html;q=0.9','Accept-Language':'pol'};
+  const requestedUrl='https://publications.europa.eu/resource/celex/'+id;
+  polish.source.nativeSources=[{name:'original.xhtml',source:{bytes,url:polish.source.sourceUrl,contentType:'application/xhtml+xml',cacheHint:{url:requestedUrl,headers,etag:'"test"',lastModified:null}},requestedUrl,kind:'CELLAR-XHTML'}];
+  const resolver=createOfficialImageResolver({load:async url=>{if(url.includes('/EN/'))throw new SourceHttpError(404);return {bytes:png,url,contentType:'image/png'};},document:async()=>polish.source});
   const result=await buildLegalImagePackage([f.doc],n=>f.files.get(n)!,resolver);
   assert.equal(result.index.sources[0].resolution!.sourceSha256,sha);
   assert.deepEqual(Buffer.from(result.index.sources[0].resolution!.sourceDocumentBase64,'base64'),bytes);
+  assert.deepEqual(result.index.sources[0].resolution!.sourceRequest,{url:requestedUrl,headers});
+  assert.equal(result.index.sources[0].resolution!.attempts[0].httpStatus,404);
+  const changed=structuredClone(result.index);
+  changed.sources[0].resolution!.sourceRequest!.headers['Accept-Language']='fra';
+  assert.throws(()=>validateLegalImagePackage([f.doc],n=>f.files.get(n)!,changed,()=>png),/fallback verification request/);
 });
 
 
