@@ -198,7 +198,7 @@ def dated_transitions(facts, old_to, new_to):
             value = date.fromisoformat(text)
         except ValueError:
             return False
-        return old_to < value <= new_to
+        return value.isoformat() == text and old_to < value <= new_to
     legal_predicates = {'validFrom', 'validTo', 'inwerkingtredingsdatum', 'vervaldatum'}
     return sum(any(crossed(value) for key, values in {**fact['dates'], **fact.get('effectDates', {})}.items()
                    if key in legal_predicates or re.search('entry-into-force|start-of-validity|end-of-validity|application', key)

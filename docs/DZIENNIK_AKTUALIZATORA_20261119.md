@@ -124,3 +124,7 @@
 ## 2.12.2026 · Wyraźny adresat dyrektywy
 
 Reguła art. 288 TFUE obejmuje również dyrektywę, której urzędowy katalog wyraźnie wskazuje NL jako adresata. Zakres poszczególnych przepisów pozostaje nieustalony. Celowane testy jednostkowe objęły tryby UE i UE+NL, obcego adresata, konsolidację oraz odrzucenie nieudowodnionej stosowalności jednostki przez audytor.
+
+## 2.12.2026 · Granice dat wyboru i publikacji
+
+Selektor UE wymaga poprawnego dnia kalendarzowego, gdy wybór starszego aktu zależy wyłącznie od wejścia w życie. Niepełna lub niemożliwa data daje DATE_UNDETERMINED, o ile inna potwierdzona data nie rozstrzyga wyboru. Porównanie publikacyjne rozpoznaje przekroczenie daty dla zapisu YYYY-MM-DD. Zaliczyły celowane testy jednostkowe selektora i porównania publikacyjnego.

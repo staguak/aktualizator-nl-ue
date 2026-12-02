@@ -110,3 +110,17 @@ test('chunking keeps complete articles and final annex, even for a large source'
   assert.match(parsed.chunks[2], /BIJLAGE laatste tabel$/);
   assert.ok(parsed.chunks.every((c) => !c.endsWith('Artikel')));
 });
+
+test('older connected acts need a real calendar day when inclusion depends on entry into force', () => {
+  const selected = (effects:string[], issued='2010-03-01') => selectEuDocuments([
+    doc('02006L0054-20200101'), doc('32010L0001', {
+      work_date_document:[issued], 'resource_legal_date_entry-into-force':effects,
+    }),
+  ], act, '2025-01-01', '2025-12-31').some(d => d.celex === '32010L0001');
+  for (const invalid of ['2025-02-30', '2025-02']) {
+    assert.throws(() => selected([invalid]), /DATE_UNDETERMINED/);
+    assert.ok(selected([invalid, '2025-12-31']));
+    assert.ok(selected([invalid], '2025-01-01'));
+  }
+  assert.equal(selected(['2026-01-01']), false);
+});

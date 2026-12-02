@@ -55,6 +55,12 @@ def pair(app, date, label, proof):
 
 
 class FileBasedPublicationTests(unittest.TestCase):
+    def test_only_canonical_calendar_days_trigger_publication_transitions(self):
+        for text, expected in [('2026-11-19', 1), ('20261119', 0), ('2026-W47-4', 0), ('2026-11-31', 0)]:
+            with self.subTest(text=text):
+                facts = {'law': {'dates': {'resource_legal_date_application': [text]}}}
+                self.assertEqual(corpus.dated_transitions(facts, date(2026, 11, 18), date(2026, 11, 20)), expected)
+
     def test_prior_inventory_order_and_checksum(self):
         history = dict(name='NL/history/a.md', bytes=1, sha256='a' * 64)
         index = dict(name='NL/history.json', bytes=2, sha256='b' * 64)

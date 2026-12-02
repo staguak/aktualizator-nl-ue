@@ -1,3 +1,4 @@
+import {isCalendarDate} from './calendar.js';
 import {territorialObservation} from './eu-applicability.js';
 import type {TerritorialObservation} from './eu-applicability.js';
 import type { EuText } from './eu-parser.js';
@@ -187,8 +188,13 @@ export function selectEuDocuments(documents: EuDocument[], act: EuAct, from: str
     // Monitor connected changes in the fixed window and any later than the baseline.
     // Older underlying changes remain represented by the original/baseline full text.
     if (!versionDate) throw new Error(`DATE_UNDETERMINED: missing documentary date for connected EU source ${d.celex}`);
-    const futureEffect = (d.metadata['resource_legal_date_entry-into-force'] ?? []).some((value) => value >= from && value <= to);
-    return versionDate <= to && (versionDate >= from || futureEffect || !baseline || versionDate > date(baseline)!);
+    if (versionDate > to) return false;
+    if (versionDate >= from || !baseline || versionDate > date(baseline)!) return true;
+    const effects = d.metadata['resource_legal_date_entry-into-force'] ?? [];
+    if (effects.some(value => isCalendarDate(value) && value >= from && value <= to)) return true;
+    if (effects.some(value => !isCalendarDate(value)))
+      throw new Error(`DATE_UNDETERMINED: unresolved entry-into-force date for connected EU source ${d.celex}`);
+    return false;
   });
   return selected.sort((a,b) => a.celex.localeCompare(b.celex));
 }
