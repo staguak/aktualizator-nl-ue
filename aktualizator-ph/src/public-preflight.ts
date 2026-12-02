@@ -154,21 +154,21 @@ export async function publicPreflight(state:string,cache:string,range:{rangeFrom
   if(sourceAuditMode()!=='conditional'||!fs.existsSync(path.join(state,'request.json')))return;
   const read=(name:string)=>JSON.parse(fs.readFileSync(path.join(state,name),'utf8'));
   const request=read('request.json');
-  if(request.initialize||request.forceBuild||!request.previousSha||request.priorDirectory!=='prior')return;
+  if(request.initialize||request.forceBuild||!request.previousSha||!['prior','prior/AKTUALNE'].includes(request.priorDirectory))return;
   const previous=read('previous-publication.json');
   // Across a calendar boundary, a known legal date may change status even
   // when every network entity remains byte-identical.
-  if(previous.profile!=='public-nl-eu-corpus-v2'||previous.rangeTo!==range.rangeTo||range.rangeTo!==range.observedOn||
+  if(!['public-nl-eu-corpus-v2','public-nl-eu-layers-v1'].includes(previous.profile)||previous.rangeTo!==range.rangeTo||range.rangeTo!==range.observedOn||
     previous.rangeFrom!==range.rangeFrom||previous.executionSha256!==request.executionSha256||
     previous.configurationSha256!==request.configSha256)return;
   const entries:ObservedRequest[]=[];
   const missing=new Set<string>();
   for(const module of ['NL','UE']){
-    const manifest=read(`prior/${module}/manifest.json`);
+    const manifest=read(`${request.priorDirectory}/${module}/manifest.json`);
     if(manifest.imagePackage){
       // The prior publication's inventory verifies the index before preflight.
       // Embedded bytes are covered by the original document's source receipt.
-      const images=imageRequests(read(`prior/${module}/IMAGE_INDEX.json`));
+      const images=imageRequests(read(`${request.priorDirectory}/${module}/IMAGE_INDEX.json`));
       if(!images)return;
       entries.push(...images.requests);
       for(const url of images.missing)missing.add(url);
@@ -176,7 +176,7 @@ export async function publicPreflight(state:string,cache:string,range:{rangeFrom
     for(const act of manifest.acts){
       const name=act.sourceArchive?.name;
       if(typeof name!=='string'||!/^\d+_[A-Za-z0-9_.-]+\.sources\.json$/.test(name))return;
-      const catalog=read(`prior/${module}/${name}`);
+      const catalog=read(`${request.priorDirectory}/${module}/${name}`);
       const observed:ObservedRequest[]=catalog.entries;
       if(observed.some(entry=>entry.verificationRequest===null)||
         !(module==='NL'?['SRU-2.0','BWB-WTI','BWB-Toestand']:['CELLAR-SPARQL']).every(kind=>

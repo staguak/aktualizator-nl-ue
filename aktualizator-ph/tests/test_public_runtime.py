@@ -58,7 +58,8 @@ class RuntimeTests(unittest.TestCase):
     def test_prepare_selects_bootstrap_only_without_a_validated_base(self):
         for previous in [None,{'profile':public.PROFILE}]:
             with self.subTest(previous=previous),tempfile.TemporaryDirectory() as tmp:
-                root=Path(tmp);control=root/'control';control.mkdir();(control/'admission.json').write_text('{"accepted":true}')
+                root=Path(tmp);(root/'config').mkdir();(root/'config/aktualizator.json').write_text('{"rangeFrom":"2025-01-01"}')
+                control=root/'control';control.mkdir();(control/'admission.json').write_text('{"accepted":true}')
                 event=root/'event.json';event.write_text('{}')
                 env={'GITHUB_EVENT_PATH':str(event),'GITHUB_EVENT_NAME':'workflow_dispatch','GITHUB_REF':'refs/heads/main','GITHUB_SHA':REV,'GITHUB_REPOSITORY':'example/updater'}
                 def restore(remote,target):
@@ -72,12 +73,15 @@ class RuntimeTests(unittest.TestCase):
                     public.prepare()
                 resume.assert_not_called()
                 planned=json.loads((root/'state/request.json').read_bytes())
-                self.assertEqual(planned['initialize'], previous is None)
+                self.assertTrue(planned['initialize'])
+                self.assertEqual(planned['baseModules'], ['NL', 'UE'])
                 self.assertTrue(planned['build'])
 
     def test_full_audit_alone_bypasses_freshness_and_sets_unconditional_mode(self):
         with tempfile.TemporaryDirectory() as name:
             root = Path(name)
+            (root/'config').mkdir()
+            (root/'config/aktualizator.json').write_text('{"rangeFrom":"2025-01-01"}')
             event = root / 'event.json'
             event.write_text(json.dumps({'inputs': {'force': False, 'full_source_audit': True}}))
             now = datetime.now(timezone.utc)

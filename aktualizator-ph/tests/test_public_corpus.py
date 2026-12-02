@@ -2,6 +2,7 @@
 from datetime import date
 from pathlib import Path
 import hashlib
+import shutil
 import sys
 import tempfile
 import unittest
@@ -86,34 +87,55 @@ class FileBasedPublicationTests(unittest.TestCase):
                 patch.object(public, 'executable_digest', return_value=CONFIG), \
                 patch.object(public, 'authenticated_environment', return_value=None):
                 request = {'previousSha': '', 'revision': CODE, 'build': True, 'initialize': True,
+                           'baseModules': ['NL','UE'], 'rangeFrom': FROM,
                            'rangeTo': TO, 'executionSha256': CONFIG, 'configSha256': CONFIG}
                 dump(state / 'request.json', request)
                 pair(state / 'base', FROM, 'historical', state / 'base/verified.json')
+                body = (state / 'base/output/law.md').read_bytes()
+                sha = corpus.digest(body)
+                blob = app / '.source-cache/blobs' / str(int(sha[0], 16) % 8) / (sha + '.bin')
+                blob.parent.mkdir(parents=True)
+                blob.write_bytes(body)
+                public.publish(True)
+                base_sha, base = public.restore_previous(str(remote), state / 'restored')
+                for module in ('NL', 'UE'):
+                    self.assertTrue((state / 'restored/BASE' / module / 'law.md').is_file())
+                self.assertFalse((state / 'restored/AKTUALNE').exists())
+                blob.unlink()
+                public.seed()
+                self.assertEqual(blob.read_bytes(), body)
                 pair(app, TO, 'current', state / 'build/verified.json')
-                # Failure after BASE must not create a data ref.
                 (app / 'output-ue/law.md').write_text('Modified after audit')
                 with self.assertRaisesRegex(ValueError, 'after validation'):
                     public.publish()
-                self.assertEqual(public.git(remote, 'show-ref', acceptable=(0, 1)).returncode, 1)
+                self.assertEqual(public.git(remote, 'rev-parse', 'dane').stdout.decode().strip(), base_sha)
+                shutil.rmtree(state / 'snapshot')
                 pair(app, TO, 'current', state / 'build/verified.json')
                 public.publish()
-                sha, previous = public.restore_previous(str(remote), state / 'prior')
-                self.assertEqual(public.git(remote, 'rev-list', '--count', 'dane').stdout.strip(), b'1')
-                self.assertEqual(previous['profile'], corpus.PROFILE)
-                self.assertFalse(any(row['name'].endswith('.zip') for row in previous['files']))
-                self.assertNotIn('generatedAt', (state / 'prior/NL/manifest.json').read_text())
-                catalog = corpus.json_file(state / 'prior/NL/manifest.json')['acts'][0]['sourceArchive']
-                self.assertNotIn('md5', catalog)
-                self.assertTrue(corpus.verify_digests((state / 'prior/NL' / catalog['name']).read_bytes(), catalog))
-                self.assertFalse(corpus.verify_digests(b'0' * catalog['size'], catalog))
-                history = corpus.history_rows(state / 'prior/NL')[0]['files']
-                self.assertIn('historical', (state / 'prior/NL' / history['law.md']['path']).read_text())
-                request.update(previousSha=sha, initialize=False, priorDirectory='prior')
-                dump(state / 'previous-publication.json', previous)
+                _, current = public.restore_previous(str(remote), state / 'complete')
+                self.assertEqual([r for r in current['files'] if r['name'].startswith('BASE/')],
+                                 [r for r in base['files'] if r['name'].startswith('BASE/')])
+                self.assertIn('current', (state / 'complete/AKTUALNE/UE/law.md').read_text())
+                request = corpus.json_file(state / 'request.json')
+                request.update(baseModules=['NL'], baseSnapshot='complete',
+                               previousSha=public.git(remote, 'rev-parse', 'dane').stdout.decode().strip())
                 dump(state / 'request.json', request)
-                public.publish()
-                self.assertIn(sha, (state / 'wait.md').read_text())
-                self.assertEqual(public.git(remote, 'rev-parse', 'dane').stdout.decode().strip(), sha)
+                dump(state / 'previous-publication.json', current)
+                shutil.rmtree(state / 'saved-base')
+                proof = corpus.json_file(state / 'base/verified.json')
+                proof['files'] = [r for r in proof['files'] if r['name'].startswith('NL/')]
+                proof['audit']['results'] = [r for r in proof['audit']['results'] if r['jurisdiction'] == 'NL']
+                dump(state / 'base/verified.json', proof)
+                public.publish(True)
+                _, mixed = public.restore_previous(str(remote), state / 'mixed')
+                self.assertFalse((state / 'mixed/AKTUALNE/NL').exists())
+                self.assertTrue((state / 'mixed/AKTUALNE/UE/law.md').exists())
+
+    def test_base_dates_are_compared_independently_and_include_equality(self):
+        previous = {'profile': public.layers.PROFILE, 'baseDates': {'NL': FROM, 'UE': TO}}
+        self.assertEqual(public.layers.required_bases(previous, FROM), [])
+        self.assertEqual(public.layers.required_bases(previous, TO), ['NL'])
+        self.assertEqual(public.layers.required_bases(None, TO), ['NL','UE'])
 
     def test_readme_only_data_branch_keeps_its_lease_for_bootstrap(self):
         with tempfile.TemporaryDirectory() as temp:

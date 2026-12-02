@@ -17,9 +17,7 @@ Prace nad aktualizatorem można wznowić od [instrukcji kontynuacji](docs/KONTYN
 Zawiera stan roboczego PR, następne zadanie i sposób sprawdzenia wyniku.
 
 * **Każdy, również bez konta GitHub**, może otworzyć indeks i pobrać pliki bezpośrednio z gałęzi `dane`.
-  Katalogi `NL/` i `UE/` zawierają Markdown, indeksy i grafiki. Zachowane wersje wcześniejszych migawek
-  są dostępne przez `history.json`, który wiąże pierwotne nazwy i sumy SHA-256 z obecnymi ścieżkami.
-  Wydania GitHub sprzed przejścia na ten model są materiałem historycznym.
+  Aktualne wyniki są w `AKTUALNE/NL/` i `AKTUALNE/UE/`. Pliki bazowe i źródła są w `BASE/NL/` i `BASE/UE/`.
 * **Każdy zalogowany użytkownik** może zamówić odświeżenie formularzem zgłoszenia
   powyżej. Zachowaj tytuł `[Aktualizacja bazy]`. Nie wpisuj sekretów ani danych osobowych.
   Gdy aktualizator jest wolny, bot poda wynik i linki. Gdy już pracuje, prośba
@@ -48,14 +46,19 @@ Wszyscy korzystają z tej samej opublikowanej bazy. **Harmonogram nie jest ustaw
 
 ## Zapis danych i sprzątanie
 
-Przy pierwszym starcie faza BASE buduje stan na `rangeFrom`, a faza UPDATE
-uzupełnia go do `rangeTo`. Obie fazy podlegają audytowi w tym samym uruchomieniu.
-Przy poprawnej istniejącej bazie aktualizator wykonuje fazę UPDATE.
+W formularzu Actions można podać `range_from` i `range_to`. Domyślny początek pochodzi z
+`config/aktualizator.json`, a koniec to bieżący dzień w Warszawie.
 
-Po audycie i scaleniu historii program porównuje osobno sumę bajtów `NL/` i `UE/`.
-Spadek w którymkolwiek katalogu blokuje zapis. Zaktualizowana baza ma postać osobnych
-plików na `dane`. Jedna zmiana ref z kontrolą oczekiwanego SHA instaluje spójny
-commit bez rodzica. Niepowodzenie próby pozostawia ostatnią zweryfikowaną bazę.
+Program porównuje początek zakresu z datą utworzenia BASE osobno dla NL i UE.
+Równa lub późniejsza data utworzenia pozwala od razu przejść do UPDATE.
+Jeśli BASE brakuje lub jest starszy, program buduje stan na pierwszy dzień zakresu.
+Po audycie zapisuje BASE wraz z oryginalnymi źródłami na gałęzi `dane` i usuwa
+poprzedni wynik UPDATE tego modułu w tym samym commicie. Pierwszy taki zapis zastępuje
+również stare katalogi główne `NL/` i `UE/`.
+
+UPDATE odtwarza źródła z zapisanego BASE w pamięci podręcznej, sprawdza aktualny stan
+urzędowych źródeł i buduje wynik do końca zakresu. Po audycie publikuje go w
+`AKTUALNE/`. Gdy UPDATE się nie powiedzie, zapisany BASE jest dostępny dla kolejnej próby.
 
 HTTP, parsery, modele, checkpointy i wyniki walidacji korzystają z ośmiu części
 cache GitHub Actions. Odpowiedź 304 pozwala wykorzystać zweryfikowany obiekt.

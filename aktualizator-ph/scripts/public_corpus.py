@@ -46,11 +46,11 @@ def hashes(files):
     return rows
 
 
-def audit_pair(audit, target):
+def audit_pair(audit, target, modules=('NL', 'EU')):
     if audit.get('status') != 'PASS':
         raise ValueError('Independent audit required')
     results = {r['jurisdiction']: r for r in audit.get('results', [])}
-    if len(audit.get('results', [])) != 2 or set(results) != {'NL', 'EU'} or any(
+    if len(audit.get('results', [])) != len(modules) or set(results) != set(modules) or any(
         row.get('completeness') != 'COMPLETE' or row.get('range', [None, None])[1] != target
         or any(row.get(key) for key in ('missingDocuments', 'unavailableImages', 'incompleteCatalogs', 'unresolvedSources'))
         for row in results.values()
@@ -60,7 +60,7 @@ def audit_pair(audit, target):
 
 def verified_phase(outputs, proof, target):
     frozen = json_file(proof)
-    audit_pair(frozen['audit'], target)
+    audit_pair(frozen['audit'], target, ['EU' if m == 'UE' else m for m in outputs])
     files = {name: file for module, directory in outputs.items()
              for name, file in files_at(directory, module + '/').items()}
     if hashes(files) != sorted(frozen['files'], key=lambda row: row['name']):

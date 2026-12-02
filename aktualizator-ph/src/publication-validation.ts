@@ -64,8 +64,9 @@ export function completeBuiltOutput(dir: string, expectedActs: ExpectedAct[], re
 type SnapshotTarget={jurisdiction:'NL'|'EU';files:Map<string,Buffer>;acts:ExpectedAct[]};
 type PublicationTarget={jurisdiction:'NL'|'EU';acts:ExpectedAct[]}&({dir:string}|{files:Map<string,Buffer>});
 function validatePublicationTargets<T>(targets:PublicationTarget[], collect:(context:ValidationContext)=>T,
-  options: {requireV2?: boolean;auditMode?:SourceAuditMode} = {}): Map<'NL'|'EU',T> {
-  if (targets.length !== 2 || new Set(targets.map((target) => target.jurisdiction)).size !== 2) {
+  options: {requireV2?: boolean;singleModule?:boolean;auditMode?:SourceAuditMode} = {}): Map<'NL'|'EU',T> {
+  const expected=options.singleModule?1:2;
+  if (targets.length !== expected || new Set(targets.map((target) => target.jurisdiction)).size !== expected) {
     throw new Error('Both NL and EU corpora must be validated together.');
   }
   let range: string | undefined;
@@ -95,8 +96,8 @@ export function validatePublicationSet(targets:PublicationTargets,options:{requi
 function publicationBytes(context:ValidationContext):Map<string,Buffer>{
   return new Map([...context.files].map(([name,file])=>[name,file.bytes]));
 }
-export function validatedPublicationBytes(targets:PublicationTargets):Map<'NL'|'EU',Map<string,Buffer>>{
-  return validatePublicationTargets(targets,publicationBytes,{requireV2:true,auditMode:sourceAuditMode()});
+export function validatedPublicationBytes(targets:PublicationTargets,singleModule=false):Map<'NL'|'EU',Map<string,Buffer>>{
+  return validatePublicationTargets(targets,publicationBytes,{requireV2:true,singleModule,auditMode:sourceAuditMode()});
 }
 export function validatedPublicationSnapshot(targets:SnapshotTarget[]):Map<'NL'|'EU',Map<string,Buffer>>{
   return validatePublicationTargets(targets,publicationBytes,{requireV2:true,auditMode:sourceAuditMode()});

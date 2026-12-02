@@ -3,6 +3,12 @@ name: Publiczna baza NL i UE
 on:
   workflow_dispatch:
     inputs:
+      range_from:
+        description: 'Początek zakresu (YYYY-MM-DD, domyślnie z konfiguracji)'
+        type: string
+      range_to:
+        description: 'Koniec zakresu (YYYY-MM-DD, domyślnie dziś)'
+        type: string
       force:
         description: 'Run the paired build even if conditional preflight proves no change.'
         type: boolean
@@ -146,6 +152,8 @@ jobs:
         id: request
         env:
           GH_TOKEN: ${{ github.token }}
+          INPUT_RANGE_FROM: ${{ inputs.range_from }}
+          INPUT_RANGE_TO: ${{ inputs.range_to }}
           INPUT_FORCE: ${{ inputs.force }}
           INPUT_FULL_SOURCE_AUDIT: ${{ inputs.full_source_audit }}
         run: python3 scripts/public_github.py prepare
@@ -159,13 +167,44 @@ jobs:
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
           python -m pip install --require-hashes --only-binary=:all: --disable-pip-version-check --index-url https://pypi.org/simple -r scripts/xml-requirements.txt -r scripts/rdf-requirements.txt -r scripts/image-requirements.txt
+      - name: Build and verify missing or expired BASE modules
+        if: steps.request.outputs.initialize == 'true'
+        env:
+          LAW_UPDATER_REVISION: ${{ github.sha }}
+          LAW_BUILD_STAGE: BASE
+          LAW_PUBLIC_INITIALIZE: ${{ steps.request.outputs.initialize }}
+          LAW_RANGE_FROM: ${{ steps.request.outputs.range_from }}
+          LAW_RANGE_TO: ${{ steps.request.outputs.range_to }}
+          LAW_OBSERVED_ON: ${{ steps.request.outputs.observed_on }}
+          LAW_SOURCE_AUDIT: ${{ steps.request.outputs.audit_mode }}
+          LAW_SOURCE_CACHE_DIR: .source-cache
+          LAW_XML_VALIDATION: required
+        run: |
+          set -euo pipefail
+          if node --import tsx src/github-build.ts > public-build.log 2>&1; then
+            echo 'Public corpus verification passed.'
+          else
+            echo 'Public build failed; the last verified publication remains available.'
+            tail -n 30 public-build.log
+            exit 1
+          fi
+      - name: Publish verified BASE and invalidate its previous update
+        if: steps.request.outputs.initialize == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/public_github.py publish-base
+      - name: Restore persisted BASE sources for UPDATE
+        if: steps.request.outputs.build == 'true'
+        run: python3 scripts/public_github.py seed
       - name: Build and independently verify the complete public corpus
         if: steps.request.outputs.build == 'true'
         env:
           LAW_UPDATER_REVISION: ${{ github.sha }}
+          LAW_BUILD_STAGE: UPDATE
           LAW_PUBLIC_INITIALIZE: ${{ steps.request.outputs.initialize }}
+          LAW_RANGE_FROM: ${{ steps.request.outputs.range_from }}
           LAW_RANGE_TO: ${{ steps.request.outputs.range_to }}
-          LAW_OBSERVED_ON: ${{ steps.request.outputs.range_to }}
+          LAW_OBSERVED_ON: ${{ steps.request.outputs.observed_on }}
           LAW_SOURCE_AUDIT: ${{ steps.request.outputs.audit_mode }}
           LAW_SOURCE_CACHE_DIR: .source-cache
           LAW_XML_VALIDATION: required

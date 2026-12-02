@@ -15,6 +15,7 @@ import sys
 from zoneinfo import ZoneInfo
 from public_support import (PublicError, GitHubApi, authenticated_environment, executable_digest, git, parse_time, record_diagnostic)
 import public_corpus as corpus
+import public_layers as layers
 from public_admission import StateStore, acquire as acquire_lease, release as release_lease, request_time
 from public_releases import ReleaseStore, release_record, pack_runtime_state, restore_state, file_digest
 
@@ -29,7 +30,7 @@ INDEX_PROFILE = 'public-nl-ue-index-v2'
 REQUEST_TITLE = '[Aktualizacja bazy]'
 MAX_FILE = 95_000_000
 MAX_RELEASE_ASSET = 2_147_483_648
-MAX_FILES = 10_000
+MAX_FILES = 100_000
 COOLDOWN_SECONDS = 3600
 CONFIG_FILES = ('aktualizator.json', 'zakres.json', 'zakres-ue.json')
 
@@ -173,6 +174,11 @@ def configuration_digest():
 def allowed_name(name):
     if name in {'README.md', 'publication.json', 'VERIFICATION.json', 'INDEX.md'}:
         return True
+    if name.startswith(('BASE/', 'AKTUALNE/')):
+        layer, relative = name.split('/', 1)
+        if layer == 'BASE' and re.fullmatch(r'(NL|UE)/(sources/[a-f0-9]{64}|parts/[A-Za-z0-9_.-]+[.]sources[.]json)/[0-9]{6}', relative):
+            return True
+        return relative.startswith(('NL/', 'UE/')) and allowed_name(relative)
     match = re.fullmatch(r'(NL|UE)/([A-Za-z0-9_.-]+|images/[a-f0-9]{64}\.[a-z0-9]+|evidence/[a-f0-9]{64}\.json|history/[a-f0-9]{64}\.(?:bin|md|json|jpg|png|svg|webp|gif))', name)
     return bool(match and match[2] not in {'.', '..'})
 
@@ -183,7 +189,12 @@ def inventory(directory):
         if path.is_symlink():
             raise ValueError('Snapshot cannot contain symlinks')
         if path.is_dir():
-            if path.relative_to(directory).as_posix() not in {'NL', 'UE', 'NL/images', 'UE/images', 'NL/history', 'UE/history', 'NL/evidence', 'UE/evidence'}:
+            relative = path.relative_to(directory).as_posix()
+            if relative in {'BASE', 'AKTUALNE'} or (relative.startswith(('BASE/', 'AKTUALNE/')) and allowed_name(relative + '/000000')):
+                continue
+            if relative.startswith(('BASE/', 'AKTUALNE/')):
+                relative = relative.split('/', 1)[1]
+            if relative not in {'NL', 'UE', 'NL/images', 'UE/images', 'NL/history', 'UE/history', 'NL/evidence', 'UE/evidence', 'NL/sources', 'UE/sources', 'NL/parts', 'UE/parts'}:
                 raise ValueError('Unexpected snapshot directory')
             continue
         name = path.relative_to(directory).as_posix()
@@ -200,6 +211,20 @@ def validate_snapshot(directory):
     rows = inventory(directory)
     names = {row['name'] for row in rows}
     value = json.loads((directory / 'publication.json').read_bytes())
+    if value.get('profile') == layers.PROFILE:
+        if value['files'] != [row for row in rows if row['name'] != 'publication.json']:
+            raise ValueError('Layer inventory mismatch')
+        if any('/' in name and not name.startswith(('BASE/', 'AKTUALNE/')) for name in names):
+            raise ValueError('Unexpected legacy output')
+        for module in layers.MODULES:
+            base = directory / 'BASE' / module / 'manifest.json'
+            if base.is_file() != (module in value['baseDates']):
+                raise ValueError('Missing BASE creation date or manifest')
+            if base.is_file():
+                layers.calendar_day(value['baseDates'][module])
+            elif (directory / 'AKTUALNE' / module).exists():
+                raise ValueError('Current module requires BASE')
+        return value
     if value.get('profile') == INDEX_PROFILE:
         required = {'README.md', 'publication.json', 'VERIFICATION.json'}
         if names != required or value.get('status') != 'PASS':
@@ -350,26 +375,39 @@ def prepare():
                  initialize=previous is None, executionSha256=execution,
                  forceBuild=manual and os.environ.get('INPUT_FORCE') == 'true',
                  sourceAudit='unconditional' if full_audit else 'conditional')
-    if previous:
-        (STATE / 'previous-publication.json').write_text(json.dumps(previous))
-    if previous and previous.get('profile') == INDEX_PROFILE:
-        # The indexed, already published artifact is read only for migration.
-        active = previous['release']
-        target = STATE / 'legacy-runtime'
-        release_store().restore(active['id'], target, expected_assets=active['assets'], asset_names=['runtime-state.zip'])
-        restore_state(target / 'runtime-state.zip', APP, selected_names={'output', 'output-ue'})
-        prior = STATE / 'legacy-corpus'
-        prior.mkdir()
-        for module, directory in corpus.OUTPUTS.items():
-            shutil.copytree(APP / directory, prior / module)
-        state['priorDirectory'] = prior.name
-    elif previous:
-        state['priorDirectory'] = 'prior'
-        for module, directory in corpus.OUTPUTS.items():
-            shutil.copytree(STATE / 'prior' / module, APP / directory)
-    (STATE / 'request.json').write_text(json.dumps(state))
-    output(build='true', initialize=str(state['initialize']).lower(), range_to=state['rangeTo'], audit_mode=state['sourceAudit'])
-    print('Initial BASE and UPDATE are required.' if state['initialize'] else 'Current corpus loaded; official source verification is required.')
+    configured = corpus.json_file(APP / 'config/aktualizator.json')
+    start = os.environ.get('INPUT_RANGE_FROM') or configured.get('rangeFrom') or state['rangeTo']
+    state['observedOn'] = state['rangeTo']
+    state['rangeTo'] = os.environ.get('INPUT_RANGE_TO') or state['observedOn']
+    if not layers.calendar_day(start) <= layers.calendar_day(state['rangeTo']) <= state['observedOn']:
+        raise ValueError('Invalid requested range')
+    state['rangeFrom'] = start
+    state['baseModules'] = layers.required_bases(previous, start)
+    state['initialize'] = bool(state['baseModules'])
+    if previous and previous.get('profile') == layers.PROFILE:
+        (STATE / 'previous-publication.json').write_bytes(corpus.canonical(previous))
+        if not state['initialize'] and all((STATE / 'prior/AKTUALNE' / m).is_dir() for m in layers.MODULES):
+            state['priorDirectory'] = 'prior/AKTUALNE'
+    (STATE / 'request.json').write_bytes(corpus.canonical(state))
+    output(build='true', initialize=str(state['initialize']).lower(), range_from=start, range_to=state['rangeTo'],
+           observed_on=state['observedOn'], audit_mode=state['sourceAudit'])
+
+
+def seed():
+    request = corpus.json_file(STATE / 'request.json')
+    previous = STATE / request.get('baseSnapshot', 'prior')
+    for module, directory in corpus.OUTPUTS.items():
+        base = previous / 'BASE' / module
+        output_dir = APP / directory
+        shutil.copytree(base, output_dir, ignore=shutil.ignore_patterns('sources', 'parts', 'VERIFICATION.json'))
+        if (base / 'parts').exists():
+            for catalog in (base / 'parts').iterdir():
+                with (output_dir / catalog.name).open('xb') as stream:
+                    for part in sorted(catalog.iterdir()):
+                        with part.open('rb') as source:
+                            shutil.copyfileobj(source, stream)
+
+        layers.seed_sources(output_dir, APP / '.source-cache', base)
 
 
 def release_store():
@@ -597,7 +635,7 @@ def verify_prior_inventory(actual, published):
         raise ValueError('Prior corpus changed after preparation')
 
 
-def publish():
+def publish(base_stage=False):
     stage('VERIFY_LEASE')
     receipt = read_control('admission.json')
     if not receipt or not receipt.get('accepted'):
@@ -622,53 +660,67 @@ def publish():
             raise ValueError('No-change preflight identity mismatch')
         record_no_change(request, f"Sprawdzono {proof['checked']} urzędowych żądań przez HTTP 304, zgodność SHA-256 katalogów SRU i CELLAR lub ponowne HTTP 404 dla źródła zastępowanej grafiki.")
         return
-    update = {module: APP / directory for module, directory in corpus.OUTPUTS.items()}
-    audit = corpus.verified_phase(update, STATE / 'build/verified.json', request['rangeTo'])
-    previous = corpus.json_file(STATE / 'previous-publication.json') if request.get('priorDirectory') else None
-    if request['initialize'] != (previous is None):
-        raise ValueError('Publication mode differs from the prepared base')
-    prior = {module: STATE / request['priorDirectory'] / module for module in corpus.MODULES} if previous else None
-    base = None
-    range_from = audit['results'][0]['range'][0]
-    if request['initialize']:
-        base = {module: STATE / 'base' / directory for module, directory in corpus.OUTPUTS.items()}
-        if range_from >= request['rangeTo']:
-            raise ValueError('Initialization target must be later than base')
-        corpus.verified_phase(base, STATE / 'base/verified.json', range_from)
-    if prior and not any(corpus.compare(prior, update).values()):
-        record_no_change(request, 'Audyt źródeł i porównanie stanu prawnego NL/UE nie wykazały nowych ani zmienionych wersji.')
-        return
-    destination = STATE / 'snapshot'
-    manifests = corpus.assemble(destination, update, prior, base, APP / '.source-cache')
-    if any((m['rangeFrom'], m['rangeTo']) != (range_from, request['rangeTo']) for m in manifests.values()):
-        raise ValueError('Snapshot range differs from the verified request')
+    previous_index = STATE / 'previous-publication.json'
+    previous = corpus.json_file(previous_index) if previous_index.exists() else {}
+    prior = STATE / request.get('baseSnapshot', 'prior')
+    destination = STATE / ('saved-base' if base_stage else 'snapshot')
+    destination.mkdir()
+    dates = dict(previous.get('baseDates', {}))
+    if dates:
+        for layer in ('BASE', 'AKTUALNE'):
+            if (prior / layer).is_dir():
+                shutil.copytree(prior / layer, destination / layer, copy_function=os.link)
+    modules = request['baseModules'] if base_stage else layers.MODULES
+    work = STATE / 'base' if base_stage else APP
+    outputs = {m: work / corpus.OUTPUTS[m] for m in modules}
+    phase = 'base' if base_stage else 'build'
+    target_date = request['rangeFrom'] if base_stage else request['rangeTo']
+    audit = corpus.verified_phase(outputs, STATE / phase / 'verified.json', target_date)
+    if any(row['range'][0] != request['rangeFrom'] for row in audit['results']):
+        raise ValueError('Unexpected verified range start')
+    for module, source in outputs.items():
+        current = destination / 'AKTUALNE' / module
+        if current.exists():
+            shutil.rmtree(current)
+        if base_stage:
+            target = destination / 'BASE' / module
+            if target.exists():
+                shutil.rmtree(target)
+            shutil.copytree(source, target)
+            layers.save_sources(target, APP / '.source-cache')
+            layers.split_catalogs(target, MAX_FILE)
+            (target / 'VERIFICATION.json').write_bytes(corpus.canonical(audit))
+            dates[module] = datetime.now(ZoneInfo('Europe/Warsaw')).date().isoformat()
+        else:
+            corpus.install_current(source, current)
+            (current / 'VERIFICATION.json').write_bytes(corpus.canonical(audit))
+            (current / 'REPORT.md').write_text('# Zweryfikowany korpus\n\n[Audyt](VERIFICATION.json)\n')
+    if (not base_stage and request.get('priorDirectory')
+            and previous.get('configurationSha256') == request['configSha256']
+            and previous.get('executionSha256') == request['executionSha256']
+            and previous.get('rangeFrom') == request['rangeFrom'] and previous.get('rangeTo') == target_date):
+        prior_outputs = {m: prior / 'AKTUALNE' / m for m in modules}
+        if not any(corpus.compare(prior_outputs, outputs).values()):
+            record_no_change(request, 'Audyt potwierdził dotychczasową wersję dla tego samego zakresu.')
+            return
     (destination / 'VERIFICATION.json').write_bytes(corpus.canonical(audit))
-    (destination / 'README.md').write_text('# Publiczna baza prawa NL i UE\n\n[Indeks](INDEX.md)\n', encoding='utf-8')
-    (destination / 'INDEX.md').write_text(
-        '# Publiczna baza prawa NL i UE\n\n[NL](NL/INDEX.md) · [UE](UE/INDEX.md) · [Wykaz i SHA-256](publication.json)\n',
-        encoding='utf-8')
-    rows = inventory(destination)
-    candidate_sizes = corpus.folder_sizes(rows)
-    if prior:
-        previous_rows = [row for module, directory in prior.items()
-                         for row in corpus.hashes(corpus.files_at(directory, module + '/'))]
-        if previous['profile'] != INDEX_PROFILE:
-            verify_prior_inventory(previous_rows, previous['files'])
-        previous_sizes = corpus.folder_sizes(previous_rows)
-        print(json.dumps({'folderBytesBefore': previous_sizes, 'folderBytesAfter': candidate_sizes}, sort_keys=True))
-        corpus.require_monotonic(previous_sizes, candidate_sizes)
-    else:
-        print(json.dumps({'folderBytesAfter': candidate_sizes}, sort_keys=True))
-    value = dict(profile=corpus.PROFILE, status='PASS', rangeFrom=range_from, rangeTo=request['rangeTo'],
-                 codeRevision=request['revision'], configurationSha256=request['configSha256'], executionSha256=request['executionSha256'],
-                 counts={module: len(m['acts']) for module, m in manifests.items()}, files=rows,
-                 lastCheckedAt=datetime.now(timezone.utc).astimezone(ZoneInfo('Europe/Warsaw')).isoformat())
+    links = [f'[{layer}/{m}]({layer}/{m}/INDEX.md)' for layer in ('BASE', 'AKTUALNE')
+             for m in layers.MODULES if (destination / layer / m).exists()]
+    (destination / 'README.md').write_text('# Publiczna baza prawa NL i UE\n\n' + ' · '.join(links) + '\n')
+    value = dict(profile=layers.PROFILE, baseDates=dates, status='PASS', rangeFrom=request['rangeFrom'],
+                 rangeTo=target_date, executionSha256=request['executionSha256'], configurationSha256=request['configSha256'],
+                 files=inventory(destination))
     (destination / 'publication.json').write_bytes(corpus.canonical(value))
     sha = push_snapshot(destination, request['previousSha'], data_remote(),
                         authenticated_environment(os.environ.get('GH_TOKEN', '')),
-                        record=lambda candidate: write_control('publication-attempt.json', {'sha': candidate}))
-    write_control('publication.json', {'status': 'PUBLISHED', 'sha': sha})
-    print('Validated public corpus published. Revision: ' + sha)
+                        record=None if base_stage else lambda candidate: write_control('publication-attempt.json', {'sha': candidate}))
+    if base_stage:
+        request.update(previousSha=sha, baseSnapshot=destination.name)
+        (STATE / 'request.json').write_bytes(corpus.canonical(request))
+        previous_index.write_bytes(corpus.canonical(value))
+    else:
+        write_control('publication.json', {'status': 'PUBLISHED', 'sha': sha})
+    print('Published ' + phase + ' at ' + sha)
 
 
 def retain():
@@ -779,7 +831,7 @@ def finish_request():
     elif status == 'UNKNOWN':
         message = 'Nie udało się potwierdzić końcowego stanu publikacji. Sprawdź wynik uruchomienia; dane mogły zostać zapisane.'
     else:
-        message = 'Aktualizacja nie powiodła się. Wcześniej opublikowana poprawna baza, jeśli istniała, pozostaje dostępna.'
+        message = 'Aktualizacja nie powiodła się. Na gałęzi dane można sprawdzić, które etapy zostały zapisane.'
     body = marker + '\n' + message + '\n\nBaza: ' + data
     admission = read_control('admission.json') or {}
     if admission.get('ownerRun'):
@@ -812,10 +864,10 @@ def cleanup():
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('command', choices=['acquire', 'prepare', 'publish', 'report', 'finish-request', 'release', 'cleanup'])
+    parser.add_argument('command', choices=['acquire', 'prepare', 'publish-base', 'seed', 'publish', 'report', 'finish-request', 'release', 'cleanup'])
     command = parser.parse_args().command
     stage(command.replace('-', '_').upper())
-    commands = {'acquire': acquire, 'prepare': prepare, 'publish': publish, 'report': report,
+    commands = {'acquire': acquire, 'prepare': prepare, 'publish-base': lambda: publish(True), 'seed': seed, 'publish': publish, 'report': report,
                 'finish-request': finish_request, 'release': release, 'cleanup': cleanup}
     try:
         commands[command]()

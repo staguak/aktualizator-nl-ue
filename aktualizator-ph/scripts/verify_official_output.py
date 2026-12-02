@@ -453,6 +453,9 @@ def audit(directory, jurisdiction):
 
 if __name__ == '__main__':
     output_root = Path(os.environ.get('LAW_PUBLIC_WORK_ROOT', ROOT))
-    results = [audit(output_root / 'output', 'NL'), audit(output_root / 'output-ue', 'EU')]
-    assert results[0]['range'] == results[1]['range']
+    import sys
+    modules = sys.argv[1:] or ['NL', 'EU']
+    directories = {'NL': 'output', 'EU': 'output-ue'}
+    results = [audit(output_root / directories[module], module) for module in modules]
+    assert all(row['range'] == results[0]['range'] for row in results)
     print(json.dumps({'status': 'PASS', 'audit': 'independent byte/XML audit', 'results': results}, indent=2))

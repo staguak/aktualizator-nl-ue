@@ -31,21 +31,25 @@ async function main(){
   if(sourceAuditMode(env)!=='unconditional')console.log(JSON.stringify(warmPublicSources(root,env.LAW_SOURCE_CACHE_DIR!)));
   const state=path.join(root,'.public-state');
   fs.mkdirSync(state,{recursive:true});
-  const preflight=await publicPreflight(state,env.LAW_SOURCE_CACHE_DIR!,range);
+  const selectedPhase=env.LAW_BUILD_STAGE;
+  const preflight=selectedPhase==='BASE'?undefined:await publicPreflight(state,env.LAW_SOURCE_CACHE_DIR!,range);
   if(preflight)console.log(JSON.stringify({phase:'PREFLIGHT',...preflight}));
   if(preflight?.status==='NO_CHANGE')return;
-  await runPublicBuildPhases(env.LAW_PUBLIC_INITIALIZE==='true',range.rangeFrom,range.rangeTo,async(phase,to)=>{
+  const build=async(phase:'BASE'|'UPDATE',to:string)=>{
+    const modules:('NL'|'EU')[]=phase==='BASE'&&selectedPhase ?
+      JSON.parse(fs.readFileSync(path.join(state,'request.json'),'utf8')).baseModules.map((m:string)=>m==='UE'?'EU':m) : ['NL','EU'];
     const work=path.join(state,phase==='BASE'?'base':'build');
     if(!safeCacheDirectory(work))throw new Error('Unsafe phase work directory.');
+    fs.mkdirSync(work,{recursive:true});
     const phaseEnv={...env,LAW_PUBLIC_SOURCE_FILES:'1',LAW_PUBLIC_EU_MODULES:'NL',LAW_PUBLIC_WORK_ROOT:work,LAW_RANGE_TO:to,
       LAW_PUBLIC_PHASE:phase,LAW_PUBLIC_CHECKPOINT_ROOT:path.join(env.LAW_SOURCE_CACHE_DIR!,'models','0','public-checkpoints',hash(Buffer.from(JSON.stringify([env.LAW_PUBLIC_OPERATION_ID,range,to,env.LAW_UPDATER_REVISION,sourceAuditMode(env)]))),phase),LAW_XML_DIAGNOSTICS_DIR:path.join(state,'source-diagnostics')};
     Object.assign(process.env,phaseEnv);
     stage='MODULE_BUILD';
     setErrorPhase('MODULE_BUILD');
-    await buildModules(['src/main.ts','src/eu-main.ts'],phaseEnv);
+    await buildModules(modules.map(m=>m==='NL'?'src/main.ts':'src/eu-main.ts'),phaseEnv);
     stage='OUTPUT_VALIDATION';
     setErrorPhase(stage);
-    const targets=(['NL','EU'] as const).map(jurisdiction=>{
+    const targets=modules.map(jurisdiction=>{
       const config=phase==='BASE'?path.join(work,jurisdiction.toLowerCase()+'-base-scope.json'):
         configFile(root,jurisdiction==='NL'?'zakres.json':'zakres-ue.json');
       return {jurisdiction,dir:path.join(work,jurisdiction==='NL'?'output':'output-ue'),
@@ -56,16 +60,16 @@ async function main(){
       await finalizePackageImages(target.dir,target.acts);
     }
     console.log(JSON.stringify({phase,step:stage,status:'STARTED'}));
-    const snapshot=validatedPublicationBytes(targets);
+    const snapshot=validatedPublicationBytes(targets,phase==='BASE'&&modules.length===1);
     stage='INDEPENDENT_AUDIT';
     setErrorPhase('SOURCE_CHECK');
     console.log(JSON.stringify({phase,step:stage,status:'STARTED'}));
-    const check=spawnSync(process.env.LAW_XML_PYTHON??'python3',['scripts/verify_official_output.py'],
+    const check=spawnSync(process.env.LAW_XML_PYTHON??'python3',['scripts/verify_official_output.py',...modules],
       {cwd:root,encoding:'utf8',timeout:300_000,maxBuffer:1_000_000,env:phaseEnv,stdio:['ignore','pipe','pipe']});
     if(check.error||check.status!==0)throw independentAuditError(check.stderr,(check.error as NodeJS.ErrnoException)?.code==='ETIMEDOUT');
     let audit:any;
     try{audit=JSON.parse(check.stdout);}catch{throw new PublicBuildError('AUDIT_OUTPUT_INVALID');}
-    if(audit.status!=='PASS'||audit.results?.length!==2)throw new PublicBuildError('AUDIT_FAILED');
+    if(audit.status!=='PASS'||audit.results?.length!==modules.length)throw new PublicBuildError('AUDIT_FAILED');
     if(audit.results.some((result:any)=>result.completeness!=='COMPLETE')){
       console.error(JSON.stringify({phase,status:'PARTIAL',results:audit.results}));
       throw new PublicBuildError('OUTPUT_INCOMPLETE');
@@ -76,7 +80,10 @@ async function main(){
       name:`${module==='EU'?'UE':'NL'}/${name}`,bytes:bytes.length,sha256:hash(bytes)}))).sort((a,b)=>a.name.localeCompare(b.name,'en'));
     fs.writeFileSync(path.join(work,'verified.json'),JSON.stringify({audit,files},null,2)+'\n');
     console.log(JSON.stringify({phase,status:'PASS',rangeFrom:range.rangeFrom,rangeTo:to,files:files.length}));
-  });
+  };
+  if(selectedPhase==='BASE')return build('BASE',range.rangeFrom);
+  if(selectedPhase==='UPDATE')await build('UPDATE',range.rangeTo);
+  else await runPublicBuildPhases(env.LAW_PUBLIC_INITIALIZE==='true',range.rangeFrom,range.rangeTo,build);
   promotePublicOutputs(root,path.join(state,'build'));
 }
 
