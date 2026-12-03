@@ -194,6 +194,16 @@ def verify_eu_catalog_evidence(act, index, source, preference):
             raise ValueError('Unverified territorial applicability claim')
 
 
+def record_unresolved_sources(summary, index):
+    for issue in index.get('sourceIssues', []):
+        if (issue['classification'] in {'SOURCE_UNAVAILABLE', 'REPRESENTATION_REJECTED', 'HISTORY_INCOMPLETE', 'CRITICAL'}
+                or issue['code'] in {'WEMI_INDEX_UNAVAILABLE', 'RDF_NOTICE_UNAVAILABLE', 'FORMEX_LOCATION_FAILED'}):
+            summary['unresolvedSources'] += 1
+            if summary['unresolvedSources'] <= 10:
+                details = {key: issue[key] for key in ('code', 'classification', 'documentId', 'representation') if key in issue}
+                summary.setdefault('unresolvedSourceExamples', []).append({'act': index['identifier'], **details})
+
+
 def audit(directory, jurisdiction):
     manifest, legal_indexes = load_manifest(directory)
     assert manifest['jurisdiction'] == jurisdiction
@@ -253,10 +263,7 @@ def audit(directory, jurisdiction):
             assert len(z.namelist()) == len(set(z.namelist()))
             summary['warnings'] += len(index['warnings'])
             if source_path.suffix == '.json':
-                summary['unresolvedSources'] += sum(
-                    issue['classification'] in {'SOURCE_UNAVAILABLE', 'REPRESENTATION_REJECTED', 'HISTORY_INCOMPLETE', 'CRITICAL'}
-                    or issue['code'] in {'WEMI_INDEX_UNAVAILABLE', 'RDF_NOTICE_UNAVAILABLE', 'FORMEX_LOCATION_FAILED'}
-                    for issue in index.get('sourceIssues', []))
+                record_unresolved_sources(summary, index)
             states = set()
             html = {}
             representations = {}

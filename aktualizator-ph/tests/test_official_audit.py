@@ -16,6 +16,21 @@ spec.loader.exec_module(audit)
 
 
 class OfficialAudit(unittest.TestCase):
+    def test_blocking_source_examples_preserve_total_and_identify_document(self):
+        issue = dict(code='RDF_NOTICE_UNAVAILABLE', classification='METADATA_INCOMPLETE',
+                     documentId='32024R0001', representation='RDF', message='retrieval details')
+        summary = {'unresolvedSources': 0}
+        index = {'identifier': '32024R0002', 'sourceIssues': [
+            dict(issue, code='FORMEX_NOT_PUBLISHED', classification='NOT_OBSERVED'), issue]}
+        audit.record_unresolved_sources(summary, index)
+        self.assertEqual(summary['unresolvedSourceExamples'], [dict(
+            act=index['identifier'], code=issue['code'], classification=issue['classification'],
+            documentId=issue['documentId'], representation='RDF')])
+        index['sourceIssues'] = [dict(code='DOCUMENT_UNAVAILABLE', classification='SOURCE_UNAVAILABLE')] * 10
+        audit.record_unresolved_sources(summary, index)
+        self.assertEqual(summary['unresolvedSources'], 11)
+        self.assertEqual(len(summary['unresolvedSourceExamples']), 10)
+
     def test_addressee_cannot_establish_unit_applicability(self):
         scope = dict(status='APPLICABILITY_UNKNOWN', checkedScope=['NL'], addressedTo=[], sourceEvidence=[],
                      legalEffectScope='UNDETERMINED', unitApplicability='APPLICABILITY_UNKNOWN')
