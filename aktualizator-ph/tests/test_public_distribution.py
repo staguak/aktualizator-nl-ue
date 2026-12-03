@@ -25,6 +25,10 @@ class PublicDistributionTests(unittest.TestCase):
         for i,step in enumerate(restores):
             self.assertIn(f'blobs/{i}',step['with']['path']);self.assertIn('admission.outputs.accepted',step['if'])
         commands=[s.get('run','') for s in steps]
+        dependencies = next(i for i, command in enumerate(commands) if '-r scripts/xml-requirements.txt' in command)
+        control = next(i for i, command in enumerate(commands) if 'scripts/public_github.py' in command)
+        self.assertLess(dependencies, control)
+        self.assertNotIn('if', steps[dependencies])
         self.assertFalse(any('public_github.py retain' in c for c in commands))
         cache=next(i for i,s in enumerate(steps) if s is saves[-1])
         release=next(i for i,c in enumerate(commands) if 'public_github.py release' in c)
