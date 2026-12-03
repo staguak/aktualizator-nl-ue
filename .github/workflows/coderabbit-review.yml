@@ -1,0 +1,53 @@
+name: CodeRabbit review request
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions: {}
+
+concurrency:
+  group: coderabbit-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  request-review:
+    if: ${{ !github.event.pull_request.draft && github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Request incremental review once per head commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.CODERABBIT_TRIGGER_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo '::warning::Set CODERABBIT_TRIGGER_TOKEN to enable review requests.'
+            exit 0
+          fi
+          pr=$(gh api "repos/$GH_REPO/pulls/$PR_NUMBER")
+          if ! jq -e --arg sha "$HEAD_SHA" --arg repo "$GH_REPO" \
+            '.state == "open" and .draft == false and .head.sha == $sha and .head.repo.full_name == $repo' \
+            <<< "$pr" >/dev/null; then
+            echo 'PR is no longer eligible or this run is stale.'
+            exit 0
+          fi
+          stars=$(gh api "repos/$GH_REPO" --jq '.stargazers_count')
+          if (( stars >= 10 )); then
+            echo 'Repository meets the automatic-review star threshold.'
+            exit 0
+          fi
+          login=$(gh api user --jq '.login')
+          body=$(printf '@coderabbitai review\n\n<!-- coderabbit-trigger:%s -->' "$HEAD_SHA")
+          comments=$(gh api --paginate "repos/$GH_REPO/issues/$PR_NUMBER/comments?per_page=100")
+          duplicate=$(jq -s --arg login "$login" --arg body "$body" \
+            'any(.[][]; .user.login == $login and .body == $body)' <<< "$comments")
+          if [[ "$duplicate" == true ]]; then
+            echo 'Review already requested by this workflow for this commit.'
+            exit 0
+          fi
+          gh api --method POST "repos/$GH_REPO/issues/$PR_NUMBER/comments" -f body="$body" >/dev/null
