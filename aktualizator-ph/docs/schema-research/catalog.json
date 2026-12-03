@@ -353,11 +353,19 @@
       "sha256": "868e7a1675a6bbb7c6fe5a1e63df6e88e1fd98f605720be47d46c9e1cd38c51d",
       "imports": [],
       "storage": "file"
+    },
+    {
+      "url": "http://formex.publications.europa.eu/schema/formex-06.02.4-20260721.xd",
+      "fetchUrl": "https://formex.publications.europa.eu/schema/formex-06.02.4-20260721.xd",
+      "file": "formex-06.02.4-20260721.xd",
+      "sha256": "0947e6c01032f882202c99d78440e39cf131f2b451c184903680853521023fff",
+      "imports": [],
+      "storage": "file"
     }
   ],
   "retrievedAt": "2026-10-11T23:06:02.902398+00:00",
   "scope": "Preparation only: pinned BWB Toestand/WTI/manifest and historical Formex schemas. Does not implement the runtime XSD gate.",
   "bundleSha256": "39b1bc4ebad89b86462c4d1a17da274f0d5ff0e0847f5447d6411b269f89b49f",
-  "updatedAt": "2026-10-16T16:02:35.788828+00:00",
+  "updatedAt": "2026-12-03T19:45:45.119122+00:00",
   "importAliasPolicy": "Original XSD bytes remain unchanged. For OASIS imports containing whitespace, an explicit generated assembly preloads the exact imported namespaces from pinned corresponding official csd01 URLs before including the original schema. Original import strings and targetNamespace are checked; no schema declarations are edited."
 }

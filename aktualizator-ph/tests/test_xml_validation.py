@@ -72,6 +72,13 @@ class RuntimeXmlTests(unittest.TestCase):
         self.assertEqual(receipt['sourceSha256'], 'c87586800b718b49a6a8a0c76a5ccd1eecb7e5c35288bca6694f44b185e95632')
         self.assertEqual(receipt['schemaSha256'], '868e7a1675a6bbb7c6fe5a1e63df6e88e1fd98f605720be47d46c9e1cd38c51d')
 
+    def test_consolidated_formex_06024_uses_the_exact_official_schema(self):
+        raw = (ROOT / 'src/fixtures/formex-06024-native-doc.xml').read_bytes()
+        receipt = validate_required(self.schemas, raw, 'https://publications.europa.eu/', 'CELLAR-Formex4')
+        self.assertEqual(receipt['status'], 'PASS')
+        self.assertEqual(receipt['sourceSha256'], 'f3ddaf931b4fdc47069401aa9b9e586950892bf89088b920b2399e94086e7ee8')
+        self.assertEqual(receipt['schemaSha256'], '0947e6c01032f882202c99d78440e39cf131f2b451c184903680853521023fff')
+
     def test_unknown_schema_is_not_replaced_with_a_known_version(self):
         receipt = validate_required(self.schemas, sru(location='https://example.invalid/next.xsd'), '', 'SRU-2.0')
         self.assertEqual(receipt['status'], 'SCHEMA_REQUIRED')
