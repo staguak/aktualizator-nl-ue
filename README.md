@@ -127,10 +127,8 @@ Lokalne zbudowanie publicznego zestawu (Linux x86_64, Node z `.node-version`, Py
 
 ```sh
 cd aktualizator-ph
-npm ci
-python3.12 -m venv .venv
+bash scripts/codex-deps.sh
 . .venv/bin/activate
-python -m pip install -r scripts/xml-requirements.txt -r scripts/rdf-requirements.txt -r scripts/image-requirements.txt
 LAW_XML_VALIDATION=required node --import tsx src/github-build.ts
 ```
 
@@ -140,6 +138,8 @@ w `.public-state/`. Aby sprawdzić obie fazy lokalnie, ustaw `LAW_PUBLIC_INITIAL
 na GitHub wykonuje przygotowany workflow z kontrolą kontekstu i sprzątaniem.
 
 ## Weryfikacja i koszty
+
+[Konfiguracja środowiska Codex i lokalne testy](docs/CODEX_ENVIRONMENT.md).
 
 Workflow **Verify public updater code** testuje zmiany bez dostępu do danych prywatnych.
 Sprawdzenia obejmują parsery, oba moduły, XML, integralność, ochronę parametrów,
