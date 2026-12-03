@@ -24,7 +24,7 @@ _file_validation = importlib.util.module_from_spec(_file_spec)
 _file_spec.loader.exec_module(_file_validation)
 
 XSI = '{http://www.w3.org/2001/XMLSchema-instance}'
-CATALOG_SHA256 = '5db257ffd0b6142e0913a6037081a3e7c0d4c675f70375bcb90a63efb51203d1'
+CATALOG_SHA256 = 'dff9cc2d5dadac5904bee95704b20326c4ec181c9491531b92e83b9809f61cf8'
 PROFILE = 'official-xml-v3-formex1-rdf3:' + CATALOG_SHA256
 RDF_PROFILE = 'cellar-rdf-graph-v2:rdflib-7.6.0'
 MAX_XML_BYTES = 64_000_000

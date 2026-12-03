@@ -1,11 +1,11 @@
 # Co zostało do zrobienia
 
-**Stan sprawdzony 3 grudnia 2026.** Produkcyjny przebieg na `eca25a8` zapisał na gałęzi `dane` oba BASE dla początku zakresu 2025-01-01. Data utworzenia obu to 2026-12-03. Audyt UPDATE zakończył się wynikiem `OUTPUT_INCOMPLETE` na etapie `INDEPENDENT_AUDIT`. Dla zakresu 2025-01-01–2026-12-03 NL uzyskał COMPLETE. W UE jedynym niezerowym licznikiem blokującym publikację był `unresolvedSources=2`. Log tej wersji nie podaje kodów ani identyfikatorów źródeł. Brakuje katalogu `AKTUALNE/`. [Przebieg 47058061636](https://github.com/staguak/aktualizator-nl-ue/actions/runs/47058061636)
+**Stan sprawdzony 3 grudnia 2026.** [Przebieg UPDATE](https://github.com/staguak/aktualizator-nl-ue/actions/runs/47180016830) dla zakresu 2025-01-01–2026-12-03 zakończył się wynikiem COMPLETE dla NL i PARTIAL dla UE. Oba wpisy `FORMEX_REJECTED` dotyczą dokumentów `02004R0883-20261101` i `02009R0987-20261101`. Odtworzono błąd `SCHEMA_REQUIRED`: oba pakiety deklarują Formex 6.02.4 z 2026-07-21. Po dodaniu oficjalnego schematu wszystkie cztery pliki XML przeszły walidację offline.
 
 ## Do ukończenia publikacji
 
-1. Po przejściu CI i scaleniu diagnostyki odtwórz audyt UPDATE na zachowanych danych, jeśli są dostępne. W przeciwnym razie uzgodnij ponowny przebieg produkcyjny. Odczytaj z wyniku PARTIAL pole `unresolvedSourceExamples` dla UE i sprawdź przyczynę dla wskazanych aktów i kodów. Zachowaj warunek kompletności publikacji.
-2. Po usunięciu przyczyny ponów przebieg w Actions dla tego samego początku zakresu. Aktualizator powinien użyć zapisanych BASE, odtworzyć z nich cache i wykonać UPDATE.
+1. Sprawdź CI poprawki katalogu schematów i jej obecność na `main`.
+2. Po scaleniu i uzgodnieniu produkcyjnego uruchomienia ponów UPDATE dla zakresu 2025-01-01–2026-12-03. Identyfikatory drzew na `dane` sprzed UPDATE to `a43474610a9e6b80875e529b7ff26b78ab674ca1` (BASE/NL) i `4f92b78047440e2a6106580f6263880985eaeff4` (BASE/UE).
 3. Potwierdź niezależny wynik COMPLETE dla NL i UE, końcową datę zakresu i obecność `AKTUALNE/NL/` oraz `AKTUALNE/UE/` na `dane`. Porównaj identyfikatory drzew Git obu katalogów BASE sprzed i po UPDATE.
 
 ## Pozostałe kryteria odbioru
