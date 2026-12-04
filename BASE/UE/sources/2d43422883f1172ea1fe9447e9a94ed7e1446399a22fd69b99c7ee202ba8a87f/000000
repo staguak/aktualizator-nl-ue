@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML//EN" "xhtml-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><!-- CONVEX # converter_version:9.16.1 # generated_on:20240926-2349 # ELI version:0.2 --><head>
+      <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+      <link type="text/css" rel="stylesheet" href="oj-convex.css"/>
+      <title>L_2019034NL.01001002.xml</title>
+   </head>
+   <body>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+         <col width="10%"/>
+         <col width="10%"/>
+         <col width="60%"/>
+         <col width="20%"/>
+         <tbody>
+            <tr>
+               <td  >
+                  <p class="oj-hd-date">6.2.2019   </p>
+               </td>
+               <td  >
+                  <p class="oj-hd-lg">NL</p>
+               </td>
+               <td  >
+                  <p class="oj-hd-ti">Publicatieblad van de Europese Unie</p>
+               </td>
+               <td  >
+                  <p class="oj-hd-oj">L 34/10</p>
+               </td>
+            </tr>
+         </tbody>
+      </table>
+      <hr class="oj-separator"/>
+      <div class="eli-container">
+         <div class="eli-main-title" id="tit_1">
+            <p class="oj-doc-ti" id="d1e32-10-2">Rectificatie van Richtlijn 2004/38/EG van het Europees Parlement en de Raad van 29 april 2004 betreffende het recht van vrij verkeer en verblijf op het grondgebied van de lidstaten voor de burgers van de Unie en hun familieleden, tot wijziging van Verordening (EEG) nr. 1612/68 en tot intrekking van Richtlijnen 64/221/EEG, 68/360/EEG, 72/194/EEG, 73/148/EEG, 75/34/EEG, 75/35/EEG, 90/364/EEG, 90/365/EEG en 93/96/EEG</p>
+            <p class="oj-doc-ti">
+               <span class="oj-italic">(<span class="oj-italic">
+                     <a href="http://publications.europa.eu/resource/oj/JOL_2004_158_R_TOC"
+                        >Publicatieblad van de Europese Unie L 158 van 30 april 2004</a>
+                  </span>)</span>
+            </p>
+         </div>
+         <p class="oj-normal">Bladzijde 115, artikel 28, lid 3:</p>
+         <p class="oj-normal">in plaats van:</p>
+         <div>
+            <div id="028.003">
+               <p class="oj-normal">„3.   Behalve om dwingende redenen van openbare veiligheid zoals door de lidstaten gedefinieerd, kan ten aanzien van burgers van de Unie of hun familieleden, ongeacht hun nationaliteit, geen besluit tot verwijdering worden genomen, indien zij:”,</p>
+            </div>
+         </div>
+         <p class="oj-normal">lezen:</p>
+         <div>
+            <div id="028.003">
+               <p class="oj-normal">„3.   Behalve om dwingende redenen van openbare veiligheid zoals door de lidstaten gedefinieerd, kan ten aanzien van burgers van de Unie geen besluit tot verwijdering worden genomen, indien zij:”.</p>
+            </div>
+         </div>
+      </div>
+      <hr class="oj-doc-end"/>
+   </body>
+</html>

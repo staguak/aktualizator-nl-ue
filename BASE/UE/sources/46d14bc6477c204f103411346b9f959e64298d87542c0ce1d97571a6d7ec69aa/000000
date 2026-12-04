@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML//EN" "xhtml-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<!-- CONVEX # converter_version:9.17.0 # generated_on:20250217-0842 # ELI version:0.2 -->
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+   <link type="text/css" rel="stylesheet" href="oj-convex.css"/>
+   <title>L_2013353FR.01008301.xml</title>
+</head>
+<body>
+   <table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <col width="10%"/>
+      <col width="10%"/>
+      <col width="60%"/>
+      <col width="20%"/>
+      <tbody>
+         <tr>
+            <td>
+               <p class="oj-hd-date">28.12.2013   </p>
+            </td>
+            <td>
+               <p class="oj-hd-lg">FR</p>
+            </td>
+            <td>
+               <p class="oj-hd-ti">Journal officiel de l'Union européenne</p>
+            </td>
+            <td>
+               <p class="oj-hd-oj">L 353/83</p>
+            </td>
+         </tr>
+      </tbody>
+   </table>
+   <hr class="oj-separator"/>
+   <div class="eli-container">
+      <div class="eli-main-title" id="tit_1">
+         <p class="oj-doc-ti" id="d1e32-83-1">Rectificatif à la directive 2013/35/UE du Parlement européen et du Conseil du 26 juin 2013 concernant les prescriptions minimales de sécurité et de santé relatives à l’exposition des travailleurs aux risques dus aux agents physiques (champs électromagnétiques) (vingtième directive particulière au sens de l’article 16, paragraphe 1, de la directive 89/391/CEE) et abrogeant la directive 2004/40/CE</p>
+         <p class="oj-doc-ti">(<span class="oj-italic">
+               <a href="http://publications.europa.eu/resource/oj/JOL_2013_179_R_TOC">«Journal officiel de l’Union européenne» L 179 du 29 juin 2013</a>
+            </span>)</p>
+      </div>
+      <p class="oj-normal">Page 13, annexe II, tableau A3, deuxième colonne, à la deuxième ligne:</p>
+      <p class="oj-normal">au lieu de:</p>
+      <p class="oj-normal">
+               «0,07/f Vm<span class="oj-super">– 1</span> (crête)»
+            </p>
+      <p class="oj-normal">lire:</p>
+      <p class="oj-normal">
+               «0,07 Vm<span class="oj-super">– 1</span> (crête)»
+            </p>
+      <p class="oj-normal">Page 13, annexe II, tableau A3, deuxième colonne, à la troisième ligne:</p>
+      <p class="oj-normal">au lieu de:</p>
+      <p class="oj-normal">
+               «0,0028/f Vm<span class="oj-super">– 1</span> (crête)»
+            </p>
+      <p class="oj-normal">lire:</p>
+      <p class="oj-normal">
+               «0,0028 f Vm<span class="oj-super">– 1</span> (crête)»
+            </p>
+   </div>
+   <hr class="oj-doc-end"/>
+</body>
+</html>

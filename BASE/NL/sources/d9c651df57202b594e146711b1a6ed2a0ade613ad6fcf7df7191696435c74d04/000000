@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wetstechnische-informatie xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:overheid="http://standaarden.overheid.nl/owms/terms/" xmlns:owms="http://standaarden.overheid.nl/bwb/owms/" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-WTI/2016-1/xsd/wti_2016-1.xsd" bwb-id="BWBR0035984">
+  <algemene-informatie gegenereerd="2020-06-30T06:47:14">
+    <eerstverantwoordelijke>Sociale Zaken en Werkgelegenheid</eerstverantwoordelijke>
+    <citeertitel status="officieel">Regeling looncomponenten en arbeidsduur</citeertitel>
+    <citeertitels>
+      <citeertitel status="officieel" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">Regeling looncomponenten en arbeidsduur</citeertitel>
+    </citeertitels>
+    <soort-regeling>ministeriele-regeling</soort-regeling>
+    <identificatienummer>BWBR0035984</identificatienummer>
+    <departementaal-kenmerk>2014-0000184977</departementaal-kenmerk>
+    <rechtsgebieden>
+      <rechtsgebied>
+        <hoofdgebied>Arbeidsrecht en sociaal-zekerheidsrecht</hoofdgebied>
+        <specifiekgebied>Pensioenrecht</specifiekgebied>
+      </rechtsgebied>
+    </rechtsgebieden>
+    <overheidsdomeinen>
+      <overheidsdomein>Subsidies, uitkeringen en toeslagen</overheidsdomein>
+    </overheidsdomeinen>
+  </algemene-informatie>
+  <gerelateerde-regelgeving gegenereerd="2020-06-30T06:47:14">
+    <regeling>
+      <grondslagen>
+        <grondslag bwb-id="BWBR0035998" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=1" bwb-id="BWBR0035998" verwijzing-id="2680620">Artikelen 1, onderdelen b en c</extref>, en <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=2" bwb-id="BWBR0035998" verwijzing-id="2680621">2, vierde lid</extref>, Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</grondslag>
+        <grondslag bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+          <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=1" bwb-id="BWBR0035998" verwijzing-id="2680620">Artikelen 1, onderdelen b en c</extref>, en <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=2" bwb-id="BWBR0035998" verwijzing-id="2680621">2, vijfde lid</extref>, Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</grondslag>
+      </grondslagen>
+      <wetsfamilie>
+        <gerelateerde-regeling bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984">Regeling looncomponenten en arbeidsduur</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0035998" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref doc="jci1.3:c:BWBR0035998" bwb-id="BWBR0035998">Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0005290" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref doc="jci1.3:c:BWBR0005290" bwb-id="BWBR0005290">Burgerlijk Wetboek Boek 7</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+          <extref doc="jci1.3:c:BWBR0035998" bwb-id="BWBR0035998">Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0005290" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+          <extref doc="jci1.3:c:BWBR0005290" bwb-id="BWBR0005290">Burgerlijk Wetboek Boek 7</extref>
+        </gerelateerde-regeling>
+      </wetsfamilie>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="12869654" groep="artikel" label="Artikel 2">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="artikel" doc="jci1.3:c:BWBR0035984&amp;artikel=3" bwb-id="BWBR0035984" label-id="12869664">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="artikel" doc="jci1.3:c:BWBR0035984&amp;artikel=3" bwb-id="BWBR0035984" label-id="12869664">3</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="12869674" groep="artikel" label="Artikel 4">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="artikel" doc="jci1.3:c:BWBR0035984&amp;artikel=7" bwb-id="BWBR0035984" label-id="12869704">7</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="12869684" groep="artikel" label="Artikel 5">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="artikel" doc="jci1.3:c:BWBR0035984&amp;artikel=7" bwb-id="BWBR0035984" label-id="12869704">7</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+    </regelingelementen>
+  </gerelateerde-regelgeving>
+  <wijzigingen gegenereerd="2020-06-30T06:47:28">
+    <regeling>
+      <datum waarde="2020-07-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2020-06-08</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2020-32782">
+                <publicatiedatum>2020-06-23</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>32782</publicatienummer>
+                <kenmerk>2020-0000075261</kenmerk>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2020-06-08</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2020-32782">
+                <publicatiedatum>2020-06-23</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>32782</publicatienummer>
+                <kenmerk>2020-0000075261</kenmerk>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2015-10-14">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2015-10-05</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2015-34289">
+                <publicatiedatum>2015-10-13</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>34289</publicatienummer>
+                <kenmerk>2015-0000259776</kenmerk>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2015-10-05</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2015-34289">
+                <publicatiedatum>2015-10-13</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>34289</publicatienummer>
+                <kenmerk>2015-0000259776</kenmerk>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2015-07-01">
+        <details>
+          <betreft>nieuwe-regeling</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2014-12-12</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>36823</publicatienummer>
+                <kenmerk>2014-0000184977</kenmerk>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2014-12-12</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>36823</publicatienummer>
+                <kenmerk>2014-0000184977</kenmerk>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2015-01-01">
+        <details>
+          <betreft>nieuwe-regeling</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2014-12-12</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>36823</publicatienummer>
+                <kenmerk>2014-0000184977</kenmerk>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2014-12-12</ondertekening>
+              <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>36823</publicatienummer>
+                <kenmerk>2014-0000184977</kenmerk>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="12869614">
+        <datum waarde="2015-01-01" versie-id="21951702">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869624">
+        <datum waarde="2015-01-01" versie-id="21951712">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869634">
+        <datum waarde="2015-01-01" versie-id="21951722">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869644">
+        <datum waarde="2015-01-01" label="Artikel 1" versie-id="21951732">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869654">
+        <datum waarde="2015-10-14" label="Artikel 2" versie-id="22720392">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-10-05</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2015-34289">
+                  <publicatiedatum>2015-10-13</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>34289</publicatienummer>
+                  <kenmerk>2015-0000259776</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-10-05</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2015-34289">
+                  <publicatiedatum>2015-10-13</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>34289</publicatienummer>
+                  <kenmerk>2015-0000259776</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-01-01" label="Artikel 2" versie-id="21951742">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869664">
+        <datum waarde="2020-07-01" label="Artikel 3" versie-id="26810002">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2020-06-08</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2020-32782">
+                  <publicatiedatum>2020-06-23</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>32782</publicatienummer>
+                  <kenmerk>2020-0000075261</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2020-06-08</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2020-32782">
+                  <publicatiedatum>2020-06-23</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>32782</publicatienummer>
+                  <kenmerk>2020-0000075261</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-01-01" label="Artikel 3" versie-id="21951752">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869674">
+        <datum waarde="2015-07-01" label="Artikel 4" versie-id="21951762">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869684">
+        <datum waarde="2015-07-01" label="Artikel 5" versie-id="21951772">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869694">
+        <datum waarde="2015-01-01" label="Artikel 6" versie-id="21951782">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869704">
+        <datum waarde="2015-01-01" label="Artikel 7" versie-id="21951792">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869714">
+        <datum waarde="2015-01-01" versie-id="21951802">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12869724">
+        <datum waarde="2015-01-01" versie-id="21951812">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-12</ondertekening>
+                <bekendmaking soort="Stcrt" urlidentifier="stcrt-2014-36823">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>36823</publicatienummer>
+                  <kenmerk>2014-0000184977</kenmerk>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+    </regelingelementen>
+  </wijzigingen>
+  <owms:meta owms-version="4.0">
+    <owms:kern>
+      <dcterms:identifier>BWBR0035984</dcterms:identifier>
+      <dcterms:title xml:lang="nl">Regeling looncomponenten en arbeidsduur</dcterms:title>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:type>ministeriele-regeling</dcterms:type>
+      <dcterms:modified>2020-06-30</dcterms:modified>
+      <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+    </owms:kern>
+  </owms:meta>
+</wetstechnische-informatie>

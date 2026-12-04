@@ -1,0 +1,2098 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wetstechnische-informatie xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:owms="http://standaarden.overheid.nl/bwb/owms/" xmlns:overheid="http://standaarden.overheid.nl/owms/terms/" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-WTI/2016-1/xsd/wti_2016-1.xsd" bwb-id="BWBR0008222">
+  <algemene-informatie gegenereerd="2026-11-05T09:28:16">
+    <eerstverantwoordelijke>Sociale Zaken en Werkgelegenheid</eerstverantwoordelijke>
+    <afkortingen>
+      <afkorting>Bad-WML
+</afkorting>
+    </afkortingen>
+    <citeertitel status="officieel">Besluit minimumloon en minimumvakantiebijslag</citeertitel>
+    <citeertitels>
+      <citeertitel status="officieel" geldig-tot="2013-01-01" geldig-van="1997-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="1997-01-01">Besluit aanwijzing aantal arbeidsverhoudingen die als dienstbetrekking ex artikel 2 Wet minimumloon en minimumvakantiebijslag worden beschouwd</citeertitel>
+      <citeertitel status="officieel" geldig-tot="9999-12-31" geldig-van="2013-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2013-01-01">Besluit minimumloon en minimumvakantiebijslag</citeertitel>
+    </citeertitels>
+    <soort-regeling>AMvB</soort-regeling>
+    <identificatienummer>BWBR0008222</identificatienummer>
+    <opmerkingen>
+      <opmerking type="Alg">
+        <al>Door Stb. 2012/484 is de citeertitel gewijzigd per 1 januari 2013. </al>
+      </opmerking>
+    </opmerkingen>
+    <rechtsgebieden>
+      <rechtsgebied>
+        <hoofdgebied>Arbeidsrecht en sociaal-zekerheidsrecht</hoofdgebied>
+        <specifiekgebied>Sociaal zekerheidsrecht</specifiekgebied>
+      </rechtsgebied>
+    </rechtsgebieden>
+    <overheidsdomeinen>
+      <overheidsdomein>Werk- en loopbaan</overheidsdomein>
+    </overheidsdomeinen>
+  </algemene-informatie>
+  <gerelateerde-regelgeving gegenereerd="2026-11-05T09:28:16">
+    <regeling>
+      <grondslagen>
+        <grondslag bwb-id="BWBR0002638" geldig-tot="2018-01-01" geldig-van="1997-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="1997-01-01">
+          <extref label="Wet minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0002638&amp;artikel=3" bwb-id="BWBR0002638" verwijzing-id="1575759">Artikel 3, eerste lid</extref>, Wet minimumloon en minimumvakantiebijslag </grondslag>
+        <grondslag bwb-id="BWBR0002638" geldig-tot="9999-12-31" geldig-van="2018-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-01-01">
+          <extref label="Wet minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0002638&amp;artikel=2" bwb-id="BWBR0002638" verwijzing-id="2827807">Artikel 2, derde lid</extref>, Wet minimumloon en minimumvakantiebijslag </grondslag>
+      </grondslagen>
+      <wetsfamilie>
+        <gerelateerde-regeling bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="1997-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="1997-01-01">
+          <extref doc="jci1.3:c:BWBR0008222" bwb-id="BWBR0008222">Besluit minimumloon en minimumvakantiebijslag</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0002638" geldig-tot="2018-01-01" geldig-van="1997-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="1997-01-01">
+          <extref doc="jci1.3:c:BWBR0002638" bwb-id="BWBR0002638">Wet minimumloon en minimumvakantiebijslag</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0002638" geldig-tot="9999-12-31" geldig-van="2018-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-01-01">
+          <extref doc="jci1.3:c:BWBR0002638" bwb-id="BWBR0002638">Wet minimumloon en minimumvakantiebijslag</extref>
+        </gerelateerde-regeling>
+      </wetsfamilie>
+      <grondslag-voor>
+        <gerelateerde-regeling bwb-id="BWBR0047360" geldig-tot="9999-12-31" geldig-van="2023-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-01-01">
+          <extref doc="jci1.3:c:BWBR0047360" bwb-id="BWBR0047360">Regeling geraamde gemiddelde nominale premie 2023</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0048799" geldig-tot="9999-12-31" geldig-van="2024-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-01-01">
+          <extref doc="jci1.3:c:BWBR0048799" bwb-id="BWBR0048799">Regeling geraamde gemiddelde nominale premie 2024</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0050321" geldig-tot="9999-12-31" geldig-van="2025-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2025-01-01">
+          <extref doc="jci1.3:c:BWBR0050321" bwb-id="BWBR0050321">Regeling geraamde gemiddelde nominale premie 2025</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0051650" geldig-tot="9999-12-31" geldig-van="2026-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2026-01-01">
+          <extref doc="jci1.3:c:BWBR0051650" bwb-id="BWBR0051650">Regeling geraamde gemiddelde nominale premie 2026</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0053257" geldig-tot="9999-12-31" geldig-van="2027-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2027-01-01">
+          <extref doc="jci1.3:c:BWBR0053257" bwb-id="BWBR0053257">Regeling geraamde gemiddelde nominale premie 2027</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0045751" geldig-tot="9999-12-31" geldig-van="2022-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-01-01">
+          <extref doc="jci1.3:c:BWBR0045751" bwb-id="BWBR0045751">Regeling vaststelling geraamde gemiddelde nominale premie 2022</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0038665" geldig-tot="9999-12-31" geldig-van="2017-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-01-01">
+          <extref doc="jci1.3:c:BWBR0038665" bwb-id="BWBR0038665">Regeling vaststelling geraamde gemiddelde nominale premie voor 2017</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0040125" geldig-tot="9999-12-31" geldig-van="2018-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-01-01">
+          <extref doc="jci1.3:c:BWBR0040125" bwb-id="BWBR0040125">Regeling vaststelling geraamde gemiddelde nominale premie voor 2018</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0041455" geldig-tot="9999-12-31" geldig-van="2019-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2019-01-01">
+          <extref doc="jci1.3:c:BWBR0041455" bwb-id="BWBR0041455">Regeling vaststelling geraamde gemiddelde nominale premie voor 2019</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0042714" geldig-tot="9999-12-31" geldig-van="2020-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-01-01">
+          <extref doc="jci1.3:c:BWBR0042714" bwb-id="BWBR0042714">Regeling vaststelling geraamde gemiddelde nominale premie voor 2020</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0044243" geldig-tot="9999-12-31" geldig-van="2021-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2021-01-01">
+          <extref doc="jci1.3:c:BWBR0044243" bwb-id="BWBR0044243">Regeling vaststelling geraamde gemiddelde nominale premie voor 2021</extref>
+        </gerelateerde-regeling>
+      </grondslag-voor>
+      <verwijzing-door>
+        <gerelateerd-regelingelement bwb-id="BWBR0037385" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+          <extref label="Wijzigingsbesluit Besluit minimumloon en minimumvakantiebijslag, enz. (openbaar maken inspectiegegevens)" groep="artikel" doc="jci1.3:c:BWBR0037385&amp;artikel=I" bwb-id="BWBR0037385" label-id="13321054">I</extref>
+        </gerelateerd-regelingelement>
+        <gerelateerd-regelingelement bwb-id="BWBR0040061" geldig-tot="2018-11-06" geldig-van="2017-10-11" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-10-11">
+          <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2017" groep="artikel" doc="jci1.3:c:BWBR0040061&amp;artikel=3" bwb-id="BWBR0040061" label-id="14209304">3</extref>
+        </gerelateerd-regelingelement>
+        <gerelateerd-regelingelement bwb-id="BWBR0041512" geldig-tot="2024-09-07" geldig-van="2018-11-06" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-11-06">
+          <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2018" groep="artikel" doc="jci1.3:c:BWBR0041512&amp;artikel=5" bwb-id="BWBR0041512" label-id="14800304">5</extref>
+        </gerelateerd-regelingelement>
+        <gerelateerd-regelingelement bwb-id="BWBR0046050" geldig-tot="9999-12-31" geldig-van="2022-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-01-01">
+          <extref label="Verzamelbesluit SZW 2022" groep="artikel" doc="jci1.3:c:BWBR0046050&amp;artikel=X" bwb-id="BWBR0046050" label-id="16118854">X</extref>
+        </gerelateerd-regelingelement>
+        <gerelateerd-regelingelement bwb-id="BWBR0050187" geldig-tot="9999-12-31" geldig-van="2024-09-07" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-09-07">
+          <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2024" groep="artikel" doc="jci1.3:c:BWBR0050187&amp;artikel=5" bwb-id="BWBR0050187" label-id="17119844">5</extref>
+        </gerelateerd-regelingelement>
+      </verwijzing-door>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="13751754" groep="artikel" label="Artikel 2b">
+        <grondslag-voor>
+          <gerelateerde-regeling bwb-id="BWBR0047360" geldig-tot="9999-12-31" geldig-van="2023-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-01-01">
+            <extref doc="jci1.3:c:BWBR0047360" bwb-id="BWBR0047360">Regeling geraamde gemiddelde nominale premie 2023</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0048799" geldig-tot="9999-12-31" geldig-van="2024-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-01-01">
+            <extref doc="jci1.3:c:BWBR0048799" bwb-id="BWBR0048799">Regeling geraamde gemiddelde nominale premie 2024</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0050321" geldig-tot="9999-12-31" geldig-van="2025-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2025-01-01">
+            <extref doc="jci1.3:c:BWBR0050321" bwb-id="BWBR0050321">Regeling geraamde gemiddelde nominale premie 2025</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0051650" geldig-tot="9999-12-31" geldig-van="2026-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2026-01-01">
+            <extref doc="jci1.3:c:BWBR0051650" bwb-id="BWBR0051650">Regeling geraamde gemiddelde nominale premie 2026</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0053257" geldig-tot="9999-12-31" geldig-van="2027-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2027-01-01">
+            <extref doc="jci1.3:c:BWBR0053257" bwb-id="BWBR0053257">Regeling geraamde gemiddelde nominale premie 2027</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0045751" geldig-tot="9999-12-31" geldig-van="2022-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-01-01">
+            <extref doc="jci1.3:c:BWBR0045751" bwb-id="BWBR0045751">Regeling vaststelling geraamde gemiddelde nominale premie 2022</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0038665" geldig-tot="9999-12-31" geldig-van="2017-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-01-01">
+            <extref doc="jci1.3:c:BWBR0038665" bwb-id="BWBR0038665">Regeling vaststelling geraamde gemiddelde nominale premie voor 2017</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0040125" geldig-tot="9999-12-31" geldig-van="2018-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-01-01">
+            <extref doc="jci1.3:c:BWBR0040125" bwb-id="BWBR0040125">Regeling vaststelling geraamde gemiddelde nominale premie voor 2018</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0041455" geldig-tot="9999-12-31" geldig-van="2019-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2019-01-01">
+            <extref doc="jci1.3:c:BWBR0041455" bwb-id="BWBR0041455">Regeling vaststelling geraamde gemiddelde nominale premie voor 2019</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0042714" geldig-tot="9999-12-31" geldig-van="2020-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-01-01">
+            <extref doc="jci1.3:c:BWBR0042714" bwb-id="BWBR0042714">Regeling vaststelling geraamde gemiddelde nominale premie voor 2020</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0044243" geldig-tot="9999-12-31" geldig-van="2021-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2021-01-01">
+            <extref doc="jci1.3:c:BWBR0044243" bwb-id="BWBR0044243">Regeling vaststelling geraamde gemiddelde nominale premie voor 2021</extref>
+          </gerelateerde-regeling>
+        </grondslag-voor>
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0024733" geldig-tot="9999-12-31" geldig-van="2025-11-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2025-11-01">
+            <extref label="Regeling eigen bijdrage asielzoekers met inkomen en vermogen 2008" groep="artikel" doc="jci1.3:c:BWBR0024733&amp;artikel=3" bwb-id="BWBR0024733" label-id="9750434">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0038665" geldig-tot="9999-12-31" geldig-van="2017-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2017" groep="aanhef" doc="jci1.3:c:BWBR0038665" bwb-id="BWBR0038665" label-id="13746664">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0038665" geldig-tot="9999-12-31" geldig-van="2017-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2017" groep="artikel" doc="jci1.3:c:BWBR0038665&amp;artikel=1" bwb-id="BWBR0038665" label-id="13746674">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0040061" geldig-tot="2018-11-06" geldig-van="2017-10-11" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-10-11">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2017" groep="artikel" doc="jci1.3:c:BWBR0040061&amp;artikel=3" bwb-id="BWBR0040061" label-id="14209304">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0040125" geldig-tot="9999-12-31" geldig-van="2018-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2018" groep="aanhef" doc="jci1.3:c:BWBR0040125" bwb-id="BWBR0040125" label-id="14286424">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0040125" geldig-tot="9999-12-31" geldig-van="2018-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2018" groep="artikel" doc="jci1.3:c:BWBR0040125&amp;artikel=1" bwb-id="BWBR0040125" label-id="14286434">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0041455" geldig-tot="9999-12-31" geldig-van="2019-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2019-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2019" groep="aanhef" doc="jci1.3:c:BWBR0041455" bwb-id="BWBR0041455" label-id="14789814">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0041455" geldig-tot="9999-12-31" geldig-van="2019-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2019-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2019" groep="artikel" doc="jci1.3:c:BWBR0041455&amp;artikel=1" bwb-id="BWBR0041455" label-id="14789824">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0041512" geldig-tot="2024-09-07" geldig-van="2018-11-06" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-11-06">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2018" groep="artikel" doc="jci1.3:c:BWBR0041512&amp;artikel=5" bwb-id="BWBR0041512" label-id="14800304">5</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0042714" geldig-tot="9999-12-31" geldig-van="2020-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2020" groep="aanhef" doc="jci1.3:c:BWBR0042714" bwb-id="BWBR0042714" label-id="15163454">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0042714" geldig-tot="9999-12-31" geldig-van="2020-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2020" groep="artikel" doc="jci1.3:c:BWBR0042714&amp;artikel=1" bwb-id="BWBR0042714" label-id="15163464">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0044243" geldig-tot="9999-12-31" geldig-van="2021-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2021-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2021" groep="aanhef" doc="jci1.3:c:BWBR0044243" bwb-id="BWBR0044243" label-id="15613204">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0044243" geldig-tot="9999-12-31" geldig-van="2021-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2021-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie voor 2021" groep="artikel" doc="jci1.3:c:BWBR0044243&amp;artikel=1" bwb-id="BWBR0044243" label-id="15613214">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0045751" geldig-tot="9999-12-31" geldig-van="2022-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie 2022" groep="aanhef" doc="jci1.3:c:BWBR0045751" bwb-id="BWBR0045751" label-id="16043934">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0045751" geldig-tot="9999-12-31" geldig-van="2022-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-01-01">
+            <extref label="Regeling vaststelling geraamde gemiddelde nominale premie 2022" groep="artikel" doc="jci1.3:c:BWBR0045751&amp;artikel=1" bwb-id="BWBR0045751" label-id="16043944">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0047360" geldig-tot="9999-12-31" geldig-van="2023-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2023" groep="aanhef" doc="jci1.3:c:BWBR0047360" bwb-id="BWBR0047360" label-id="16452944">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0047360" geldig-tot="9999-12-31" geldig-van="2023-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2023" groep="artikel" doc="jci1.3:c:BWBR0047360&amp;artikel=1" bwb-id="BWBR0047360" label-id="16452954">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0048799" geldig-tot="9999-12-31" geldig-van="2024-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2024" groep="aanhef" doc="jci1.3:c:BWBR0048799" bwb-id="BWBR0048799" label-id="16806604">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0048799" geldig-tot="9999-12-31" geldig-van="2024-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2024" groep="artikel" doc="jci1.3:c:BWBR0048799&amp;artikel=1" bwb-id="BWBR0048799" label-id="16806614">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0050187" geldig-tot="9999-12-31" geldig-van="2024-09-07" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-09-07">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2024" groep="artikel" doc="jci1.3:c:BWBR0050187&amp;artikel=5" bwb-id="BWBR0050187" label-id="17119844">5</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0050321" geldig-tot="9999-12-31" geldig-van="2025-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2025-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2025" groep="aanhef" doc="jci1.3:c:BWBR0050321" bwb-id="BWBR0050321" label-id="17152424">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0050321" geldig-tot="9999-12-31" geldig-van="2025-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2025-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2025" groep="artikel" doc="jci1.3:c:BWBR0050321&amp;artikel=1" bwb-id="BWBR0050321" label-id="17152434">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0051650" geldig-tot="9999-12-31" geldig-van="2026-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2026-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2026" groep="aanhef" doc="jci1.3:c:BWBR0051650" bwb-id="BWBR0051650" label-id="17462574">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0051650" geldig-tot="9999-12-31" geldig-van="2026-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2026-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2026" groep="artikel" doc="jci1.3:c:BWBR0051650&amp;artikel=1" bwb-id="BWBR0051650" label-id="17462584">1</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0053257" geldig-tot="9999-12-31" geldig-van="2027-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2027-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2027" groep="aanhef" doc="jci1.3:c:BWBR0053257" bwb-id="BWBR0053257" label-id="17909964">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0053257" geldig-tot="9999-12-31" geldig-van="2027-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2027-01-01">
+            <extref label="Regeling geraamde gemiddelde nominale premie 2027" groep="artikel" doc="jci1.3:c:BWBR0053257&amp;artikel=1" bwb-id="BWBR0053257" label-id="17909974">1</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="11848674" groep="artikel" label="Artikel 3">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2013-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2013-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=5" bwb-id="BWBR0008222" label-id="11848694">5</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="2017-07-01" geldig-van="2013-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2013-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6" bwb-id="BWBR0008222" label-id="11848704">6</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2013-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2013-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=4" bwb-id="BWBR0008222" label-id="11848684">4</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="2022-01-01" geldig-van="2017-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-07-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6" bwb-id="BWBR0008222" label-id="11848704">6</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2022-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6" bwb-id="BWBR0008222" label-id="11848704">6</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0032393" geldig-tot="2016-01-01" geldig-van="2013-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2013-01-01">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2013" groep="artikel" doc="jci1.3:c:BWBR0032393&amp;artikel=3" bwb-id="BWBR0032393" label-id="11911234">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0032396" geldig-tot="2026-07-09" geldig-van="2013-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2013-01-01">
+            <extref label="Beleidsregel preventieve stillegging arbeidswetten" groep="artikel" doc="jci1.3:c:BWBR0032396&amp;artikel=5" bwb-id="BWBR0032396" label-id="11911664">5</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0032396" geldig-tot="9999-12-31" geldig-van="2026-07-09" zichtbaar-tot="9999-12-31" zichtbaar-van="2026-07-09">
+            <extref label="Beleidsregel preventieve stillegging arbeidswetten" groep="artikel" doc="jci1.3:c:BWBR0032396&amp;artikel=5" bwb-id="BWBR0032396" label-id="11911664">5</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0034570" geldig-tot="2014-04-01" geldig-van="2014-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2014-01-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen" groep="bijlage" doc="jci1.3:c:BWBR0034570" bwb-id="BWBR0034570" label-id="12497864">: Uitvoeringsregels behorende bij de artikelen 2, 6, 7 en 8 van de Regeling uitvoering Wet arbeid vreemdelingen</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0037410" geldig-tot="2017-10-11" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2016" groep="artikel" doc="jci1.3:c:BWBR0037410&amp;artikel=3" bwb-id="BWBR0037410" label-id="13326324">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0040061" geldig-tot="2018-11-06" geldig-van="2017-10-11" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-10-11">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2017" groep="artikel" doc="jci1.3:c:BWBR0040061&amp;artikel=8" bwb-id="BWBR0040061" label-id="14209354">8</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0041512" geldig-tot="2024-09-07" geldig-van="2018-11-06" zichtbaar-tot="9999-12-31" zichtbaar-van="2018-11-06">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2018" groep="artikel" doc="jci1.3:c:BWBR0041512&amp;artikel=11" bwb-id="BWBR0041512" label-id="14800364">11</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-03-04" geldig-van="2022-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-01-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-04-15" geldig-van="2022-03-04" zichtbaar-tot="2022-04-15" zichtbaar-van="2022-01-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-06-01" geldig-van="2022-04-15" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-04-15">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-04-15" geldig-van="2022-03-04" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-04-15">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-09-01" geldig-van="2022-06-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-06-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-09-10" geldig-van="2022-09-01" zichtbaar-tot="2022-09-10" zichtbaar-van="2022-06-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-09-26" geldig-van="2022-09-10" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-09-10">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2022-09-10" geldig-van="2022-09-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2022-09-10">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2023-03-22" geldig-van="2022-09-26" zichtbaar-tot="2023-03-22" zichtbaar-van="2022-09-10">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2023-08-09" geldig-van="2023-03-22" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-03-22">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2023-03-22" geldig-van="2022-09-26" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-03-22">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2023-10-05" geldig-van="2023-08-09" zichtbaar-tot="2023-10-05" zichtbaar-van="2023-03-22">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2025-04-01" geldig-van="2024-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-01-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2023-12-09" geldig-van="2023-10-05" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-10-05">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2023-10-05" geldig-van="2023-08-09" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-10-05">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2024-01-01" geldig-van="2023-12-09" zichtbaar-tot="9999-12-31" zichtbaar-van="2023-12-09">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2025-05-15" geldig-van="2025-04-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2025-04-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="2026-07-01" geldig-van="2025-05-15" zichtbaar-tot="9999-12-31" zichtbaar-van="2025-05-15">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0046054" geldig-tot="9999-12-31" geldig-van="2026-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2026-07-01">
+            <extref label="Regeling uitvoering Wet arbeid vreemdelingen 2022" groep="bijlage" doc="jci1.3:c:BWBR0046054&amp;bijlage=I" bwb-id="BWBR0046054" label-id="16120164">I</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0050187" geldig-tot="9999-12-31" geldig-van="2024-09-07" zichtbaar-tot="9999-12-31" zichtbaar-van="2024-09-07">
+            <extref label="Beleidsregel bestuursrechtelijke handhaving Wet minimumloon en minimumvakantiebijslag 2024" groep="artikel" doc="jci1.3:c:BWBR0050187&amp;artikel=11" bwb-id="BWBR0050187" label-id="17119904">11</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="11848704" groep="artikel" label="Artikel 6">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2017-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2017-07-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=3" bwb-id="BWBR0008222" label-id="11848674">3</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="13320454" groep="artikel" label="Artikel 6b">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6c" bwb-id="BWBR0008222" label-id="13320464">6c</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6d" bwb-id="BWBR0008222" label-id="13320474">6d</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6e" bwb-id="BWBR0008222" label-id="13320484">6e</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6f" bwb-id="BWBR0008222" label-id="13320494">6f</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="13320464" groep="artikel" label="Artikel 6c">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6d" bwb-id="BWBR0008222" label-id="13320474">6d</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6e" bwb-id="BWBR0008222" label-id="13320484">6e</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6f" bwb-id="BWBR0008222" label-id="13320494">6f</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="2021-01-01" geldig-van="2016-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2016-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6b" bwb-id="BWBR0008222" label-id="13320454">6b</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2021-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2021-01-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6b" bwb-id="BWBR0008222" label-id="13320454">6b</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="14138084" groep="artikel" label="Artikel 1a">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0008222" geldig-tot="9999-12-31" geldig-van="2021-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2021-07-01">
+            <extref label="Besluit minimumloon en minimumvakantiebijslag" groep="artikel" doc="jci1.3:c:BWBR0008222&amp;artikel=6g" bwb-id="BWBR0008222" label-id="15908114">6g</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+    </regelingelementen>
+  </gerelateerde-regelgeving>
+  <wijzigingen gegenereerd="2026-11-05T09:28:16">
+    <regeling>
+      <datum waarde="2027-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2026-03-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2026-70">
+                <publicatiedatum>2026-04-01</publicatiedatum>
+                <publicatiejaar>2026</publicatiejaar>
+                <publicatienummer>70</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2026-04-08</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2026-82">
+                <publicatiedatum>2026-04-17</publicatiedatum>
+                <publicatiejaar>2026</publicatiejaar>
+                <publicatienummer>82</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2023-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2022-12-06</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2022-496">
+                <publicatiedatum>2022-12-09</publicatiedatum>
+                <publicatiejaar>2022</publicatiejaar>
+                <publicatienummer>496</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2022-12-06</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2022-496">
+                <publicatiedatum>2022-12-09</publicatiedatum>
+                <publicatiejaar>2022</publicatiejaar>
+                <publicatienummer>496</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2022-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2021-12-13</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2021-629">
+                <publicatiedatum>2021-12-20</publicatiedatum>
+                <publicatiejaar>2021</publicatiejaar>
+                <publicatienummer>629</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2021-12-13</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2021-629">
+                <publicatiedatum>2021-12-20</publicatiedatum>
+                <publicatiejaar>2021</publicatiejaar>
+                <publicatienummer>629</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2021-07-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2021-05-26</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2021-258">
+                <publicatiedatum>2021-06-04</publicatiedatum>
+                <publicatiejaar>2021</publicatiejaar>
+                <publicatienummer>258</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2021-06-18</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2021-303">
+                <publicatiedatum>2021-06-25</publicatiedatum>
+                <publicatiejaar>2021</publicatiejaar>
+                <publicatienummer>303</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2021-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2020-11-25</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2020-494">
+                <publicatiedatum>2020-12-03</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>494</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2020-11-25</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2020-494">
+                <publicatiedatum>2020-12-03</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>494</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2019-05-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2017-12-20</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                <publicatiedatum>2017-12-28</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>506</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2017-12-20</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                <publicatiedatum>2017-12-28</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>506</publicatienummer>
+              </bekendmaking>
+            </bron>
+            <bron xsi:type="bron_groot" type="juncto">
+              <ondertekening>2018-10-18</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2018-404">
+                <publicatiedatum>2018-11-13</publicatiedatum>
+                <publicatiejaar>2018</publicatiejaar>
+                <publicatienummer>404</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2018-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2017-12-20</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                <publicatiedatum>2017-12-28</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>506</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2017-12-20</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                <publicatiedatum>2017-12-28</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>506</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2017-09-22</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-359">
+                <publicatiedatum>2017-10-03</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>359</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <dossiernummer>33623</dossiernummer>
+              <ondertekening>2017-03-29</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-290">
+                <publicatiedatum>2017-07-04</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>290</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2017-07-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2017-06-14</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                <publicatiedatum>2017-06-23</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>270</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2017-06-14</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                <publicatiedatum>2017-06-23</publicatiedatum>
+                <publicatiejaar>2017</publicatiejaar>
+                <publicatienummer>270</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2017-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2016-10-24</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                <publicatiedatum>2016-11-08</publicatiedatum>
+                <publicatiejaar>2016</publicatiejaar>
+                <publicatienummer>419</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2016-10-24</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                <publicatiedatum>2016-11-08</publicatiedatum>
+                <publicatiejaar>2016</publicatiejaar>
+                <publicatienummer>419</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2016-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2015-12-16</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                <publicatiedatum>2015-12-22</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>532</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2015-12-16</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                <publicatiedatum>2015-12-22</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>532</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2013-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2012-10-13</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                <publicatiedatum>2012-10-19</publicatiedatum>
+                <publicatiejaar>2012</publicatiejaar>
+                <publicatienummer>484</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2012-10-24</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                <publicatiedatum>2012-11-01</publicatiedatum>
+                <publicatiejaar>2012</publicatiejaar>
+                <publicatienummer>531</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="1997-01-01">
+        <details>
+          <betreft>nieuwe-regeling</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>1996-09-02</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                <publicatiedatum>1996-10-03</publicatiedatum>
+                <publicatiejaar>1996</publicatiejaar>
+                <publicatienummer>481</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>1996-09-02</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                <publicatiedatum>1996-10-03</publicatiedatum>
+                <publicatiejaar>1996</publicatiejaar>
+                <publicatienummer>481</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="161704">
+        <datum waarde="1997-01-01" versie-id="224742">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="161714">
+        <datum waarde="2013-01-01" versie-id="19718242">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="1997-01-01" versie-id="224752">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="161744">
+        <datum waarde="1997-01-01" versie-id="224782">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="161774">
+        <datum waarde="2013-01-01" label="Artikel 1" versie-id="19718182">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="1997-01-01" label="Artikel 1" versie-id="224812">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Door Stb. 2012/484 vernummerd tot art. 2.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="161784">
+        <datum waarde="2018-01-01" label="Artikel 2" versie-id="24385742">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-09-22</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-359">
+                  <publicatiedatum>2017-10-03</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>359</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <dossiernummer>33623</dossiernummer>
+                <ondertekening>2017-03-29</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-290">
+                  <publicatiedatum>2017-07-04</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>290</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Inwtr">
+                <al>Treedt in werking op het tijdstip waarop de Wijzigingswet Wet
+    minimumloon en minimumvakantiebijslag (toepassing verklaren van die
+    wet op nader bepaalde overeenkomsten van opdracht) in werking treedt.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+        <datum waarde="2013-01-01" label="Artikel 2" versie-id="19718192">
+          <details isvoorafgaand="true">
+            <betreft>vervallen</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+          <details isvoorafgaand="false">
+            <betreft>vernummerd-wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Voorheen art. 1.</al>
+                <al>Door Stb. 2017/359 vernummerd tot art. 1a.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+        <datum waarde="1997-01-01" label="Artikel 2" versie-id="224822">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="161794">
+        <datum waarde="1997-01-01" versie-id="224832">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="161814">
+        <datum waarde="1997-01-01" versie-id="224862">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>1996-09-02</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-1996-481">
+                  <publicatiedatum>1996-10-03</publicatiedatum>
+                  <publicatiejaar>1996</publicatiejaar>
+                  <publicatienummer>481</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="11848674">
+        <datum waarde="2017-07-01" label="Artikel 3" versie-id="24154892">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2013-01-01" label="Artikel 3" versie-id="19718122">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="11848684">
+        <datum waarde="2013-01-01" label="Artikel 4" versie-id="19718132">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="11848694">
+        <datum waarde="2013-01-01" label="Artikel 5" versie-id="19718142">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="11848704">
+        <datum waarde="2022-01-01" label="Artikel 6" versie-id="28252622">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2021-12-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2021-629">
+                  <publicatiedatum>2021-12-20</publicatiedatum>
+                  <publicatiejaar>2021</publicatiejaar>
+                  <publicatienummer>629</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2021-12-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2021-629">
+                  <publicatiedatum>2021-12-20</publicatiedatum>
+                  <publicatiejaar>2021</publicatiejaar>
+                  <publicatienummer>629</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2017-07-01" label="Artikel 6" versie-id="24154902">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2013-01-01" label="Artikel 6" versie-id="19718152">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="11848714">
+        <datum waarde="2013-01-01" label="Artikel 7" versie-id="19718162">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2012-10-13</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-484">
+                  <publicatiedatum>2012-10-19</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>484</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2012-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2012-531">
+                  <publicatiedatum>2012-11-01</publicatiedatum>
+                  <publicatiejaar>2012</publicatiejaar>
+                  <publicatienummer>531</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13320444">
+        <datum waarde="2016-01-01" label="Artikel 6a" versie-id="22889182">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Artikel VI van Stb. 2015/532 bevat overgangsrecht m.b.t. deze wijziging.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13320454">
+        <datum waarde="2021-01-01" label="Artikel 6b" versie-id="27270772">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2020-11-25</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2020-494">
+                  <publicatiedatum>2020-12-03</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>494</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2020-11-25</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2020-494">
+                  <publicatiedatum>2020-12-03</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>494</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2016-01-01" label="Artikel 6b" versie-id="22889192">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Artikel VI van Stb. 2015/532 bevat overgangsrecht m.b.t. deze wijziging.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13320464">
+        <datum waarde="2016-01-01" label="Artikel 6c" versie-id="22889202">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Artikel VI van Stb. 2015/532 bevat overgangsrecht m.b.t. deze wijziging.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13320474">
+        <datum waarde="2016-01-01" label="Artikel 6d" versie-id="22889212">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Artikel VI van Stb. 2015/532 bevat overgangsrecht m.b.t. deze wijziging.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13320484">
+        <datum waarde="2016-01-01" label="Artikel 6e" versie-id="22889222">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Artikel VI van Stb. 2015/532 bevat overgangsrecht m.b.t. deze wijziging.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13320494">
+        <datum waarde="2016-01-01" label="Artikel 6f" versie-id="22889232">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-12-16</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-532">
+                  <publicatiedatum>2015-12-22</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>532</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Artikel VI van Stb. 2015/532 bevat overgangsrecht m.b.t. deze wijziging.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751724">
+        <datum waarde="2017-01-01" label="Paragraaf 1" versie-id="23642182">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751734">
+        <datum waarde="2018-01-01" label="Paragraaf 2" versie-id="24740912">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-12-20</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                  <publicatiedatum>2017-12-28</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>506</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2017-12-20</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                  <publicatiedatum>2017-12-28</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>506</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+          <details isvoorafgaand="true">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-09-22</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-359">
+                  <publicatiedatum>2017-10-03</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>359</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <dossiernummer>33623</dossiernummer>
+                <ondertekening>2017-03-29</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-290">
+                  <publicatiedatum>2017-07-04</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>290</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Inwtr">
+                <al>Treedt in werking op het tijdstip waarop de Wijzigingswet Wet
+    minimumloon en minimumvakantiebijslag (toepassing verklaren van die
+    wet op nader bepaalde overeenkomsten van opdracht) in werking treedt.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+        <datum waarde="2017-01-01" label="Paragraaf 2" versie-id="23642192">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751744">
+        <datum waarde="2027-01-01" label="Artikel 2a" versie-id="31500892">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2026-03-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2026-70">
+                  <publicatiedatum>2026-04-01</publicatiedatum>
+                  <publicatiejaar>2026</publicatiejaar>
+                  <publicatienummer>70</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2026-04-08</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2026-82">
+                  <publicatiedatum>2026-04-17</publicatiedatum>
+                  <publicatiejaar>2026</publicatiejaar>
+                  <publicatienummer>82</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2017-01-01" label="Artikel 2a" versie-id="23642202">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751754">
+        <datum waarde="2023-01-01" label="Artikel 2b" versie-id="29095112">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2022-12-06</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2022-496">
+                  <publicatiedatum>2022-12-09</publicatiedatum>
+                  <publicatiejaar>2022</publicatiejaar>
+                  <publicatienummer>496</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2022-12-06</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2022-496">
+                  <publicatiedatum>2022-12-09</publicatiedatum>
+                  <publicatiejaar>2022</publicatiejaar>
+                  <publicatienummer>496</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2017-01-01" label="Artikel 2b" versie-id="23642212">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751764">
+        <datum waarde="2027-01-01" label="Artikel 2c" versie-id="31500902">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2026-03-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2026-70">
+                  <publicatiedatum>2026-04-01</publicatiedatum>
+                  <publicatiejaar>2026</publicatiejaar>
+                  <publicatienummer>70</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2026-04-08</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2026-82">
+                  <publicatiedatum>2026-04-17</publicatiedatum>
+                  <publicatiejaar>2026</publicatiejaar>
+                  <publicatienummer>82</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2017-07-01" label="Artikel 2c" versie-id="24154862">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2017-01-01" label="Artikel 2c" versie-id="23642222">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751774">
+        <datum waarde="2017-07-01" label="Artikel 2d" versie-id="24154882">
+          <details isvoorafgaand="false">
+            <betreft>vervallen</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2017-06-14</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-270">
+                  <publicatiedatum>2017-06-23</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>270</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2017-01-01" label="Artikel 2d" versie-id="23642232">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751784">
+        <datum waarde="2017-01-01" label="Paragraaf 3" versie-id="23642242">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751794">
+        <datum waarde="2017-01-01" label="Paragraaf 4" versie-id="23642252">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751804">
+        <datum waarde="2017-01-01" label="Paragraaf 5" versie-id="23642262">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13751814">
+        <datum waarde="2017-01-01" label="Paragraaf 6" versie-id="23642272">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2016-10-24</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2016-419">
+                  <publicatiedatum>2016-11-08</publicatiedatum>
+                  <publicatiejaar>2016</publicatiejaar>
+                  <publicatienummer>419</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="14138084">
+        <datum waarde="2018-01-01" label="Artikel 1a" versie-id="24385732">
+          <details isvoorafgaand="false">
+            <betreft>vernummerd-wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-09-22</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-359">
+                  <publicatiedatum>2017-10-03</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>359</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <dossiernummer>33623</dossiernummer>
+                <ondertekening>2017-03-29</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-290">
+                  <publicatiedatum>2017-07-04</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>290</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Alg">
+                <al>Voorheen art. 2.</al>
+              </opmerking>
+              <opmerking type="Inwtr">
+                <al>Treedt in werking op het tijdstip waarop de Wijzigingswet Wet
+    minimumloon en minimumvakantiebijslag (toepassing verklaren van die
+    wet op nader bepaalde overeenkomsten van opdracht) in werking treedt.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="14422974">
+        <datum waarde="2019-05-01" label="Artikel 2aa" versie-id="24747542">
+          <details isvoorafgaand="false">
+            <betreft>vervallen</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-12-20</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                  <publicatiedatum>2017-12-28</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>506</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2017-12-20</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                  <publicatiedatum>2017-12-28</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>506</publicatienummer>
+                </bekendmaking>
+              </bron>
+              <bron xsi:type="bron_groot" type="juncto">
+                <ondertekening>2018-10-18</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2018-404">
+                  <publicatiedatum>2018-11-13</publicatiedatum>
+                  <publicatiejaar>2018</publicatiejaar>
+                  <publicatienummer>404</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Inwtr">
+                <al>Inwerkingtreding voorheen door Stb. 2017/506 gesteld op 1 januari 2019..</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+        <datum waarde="2018-01-01" label="Artikel 2aa" versie-id="24740902">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2017-12-20</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                  <publicatiedatum>2017-12-28</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>506</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2017-12-20</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2017-506">
+                  <publicatiedatum>2017-12-28</publicatiedatum>
+                  <publicatiejaar>2017</publicatiejaar>
+                  <publicatienummer>506</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="15908114">
+        <datum waarde="2021-07-01" label="Artikel 6g" versie-id="27797952">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2021-05-26</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2021-258">
+                  <publicatiedatum>2021-06-04</publicatiedatum>
+                  <publicatiejaar>2021</publicatiejaar>
+                  <publicatienummer>258</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2021-06-18</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2021-303">
+                  <publicatiedatum>2021-06-25</publicatiedatum>
+                  <publicatiejaar>2021</publicatiejaar>
+                  <publicatienummer>303</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Inwtr">
+                <al>Treedt in werking op het tijdstip waarop artikel XIII, onderdeel
+    F, van de Verzamelwet SZW 2021 in werking treedt.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="15908124">
+        <datum waarde="2021-07-01" label="Paragraaf 5a" versie-id="27797962">
+          <details isvoorafgaand="false">
+            <betreft>nieuw</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2021-05-26</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2021-258">
+                  <publicatiedatum>2021-06-04</publicatiedatum>
+                  <publicatiejaar>2021</publicatiejaar>
+                  <publicatienummer>258</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2021-06-18</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2021-303">
+                  <publicatiedatum>2021-06-25</publicatiedatum>
+                  <publicatiejaar>2021</publicatiejaar>
+                  <publicatienummer>303</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+            <opmerkingen>
+              <opmerking type="Inwtr">
+                <al>Treedt in werking op het tijdstip waarop artikel XIII, onderdeel
+    F, van de Verzamelwet SZW 2021 in werking treedt.</al>
+              </opmerking>
+            </opmerkingen>
+          </details>
+        </datum>
+      </regelingelement>
+    </regelingelementen>
+  </wijzigingen>
+  <owms:meta owms-version="4.0">
+    <owms:kern>
+      <dcterms:identifier>BWBR0008222</dcterms:identifier>
+      <dcterms:title xml:lang="nl">Besluit minimumloon en minimumvakantiebijslag</dcterms:title>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:type>AMvB</dcterms:type>
+      <dcterms:modified>2026-11-05</dcterms:modified>
+      <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+    </owms:kern>
+  </owms:meta>
+</wetstechnische-informatie>

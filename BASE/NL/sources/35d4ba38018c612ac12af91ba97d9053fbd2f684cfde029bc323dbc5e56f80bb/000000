@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0003599/2024-01-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0003599" inwerkingtreding="2024-01-01"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties/><wetgeving dtdversie="2.0" soort="AMvB" xml:lang="nl" stam-id="717903" versie-id="24154832" id="C34712281" label-id="695604" inwerkingtredingsdatum="2017-06-14">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="717933" versie-id="1046202" id="C1046201" label-id="695514" inwerking="1983-07-01" bron="Stb.1983-300" effect="nieuwe-regeling" ondertekening_bron="1983-06-29" status="goed">Besluit van 29 juni 1983, houdende vaststelling van een minimumjeugdloonregeling<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1983-07-01">01-07-1983</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="717943" versie-id="24154852" id="C34712301" label-id="695524" inwerking="2017-07-01" bron="Stb.2017-270" effect="wijziging" ondertekening_bron="2017-06-14" publicatie_bron="2017-06-23" publicatie_iwt="2017-06-23">Besluit minimumjeugdloon<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2017-07-01">01-07-2017</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="717953" versie-id="1046222" id="C1046221" label-id="695534" inwerking="1983-07-01" bron="Stb.1983-300" effect="nieuwe-regeling" ondertekening_bron="1983-06-29" status="goed">
+  <wij>Wij Beatrix, bij de gratie Gods, Koningin der Nederlanden, Prinses van Oranje-Nassau, enz. enz. enz.</wij>
+  <considerans>
+    <considerans.al>Op voordracht van Onze Minister van Sociale Zaken en Werkgelegenheid van 10 juni 1983, Directoraat-Generaal voor Algemene Beleidsaangelegenheden, Directie Arbeidsvoorwaarden-, Inkomens- en Vermogensbeleid, Afdeling Inkomensbeleid, nr. 97.561;</considerans.al>
+    <considerans.al bevat="grondslag">Gelet op <extref doc="jci1.3:c:BWBR0002638&amp;artikel=7" verwijzing-id="210586" bwb-id="BWBR0002638" label-id="866504">artikel 7</extref>, derde lid, en <extref doc="jci1.3:c:BWBR0002638&amp;artikel=8" verwijzing-id="210589" bwb-id="BWBR0002638" label-id="866514">artikel 8, derde lid, van de Wet minimumloon en minimumvakantiebijslag</extref> (<nadruk type="cur">Stb.</nadruk> 1968, 657);</considerans.al>
+    <considerans.al>Gezien het advies van de Stichting van de Arbeid van 9 juni 1983, nr. S.A. 48.261/K/Bu;</considerans.al>
+    <considerans.al>De Raad van State gehoord (advies van 23 juni 1983, nr. W 12.83.0331/16.3.25.;</considerans.al>
+    <considerans.al>Gezien het nader rapport van Onze Minister van Sociale Zaken en Werkgelegenheid van 28 juni 1983, Directoraat-Generaal voor Algemene Beleidsaangelegenheden, Directie Arbeidsvoorwaarden-, Inkomens- en Vermogensbeleid, Afdeling Inkomensbeleid, nr. 97.809.;</considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Hebben goedgevonden en verstaan:</al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1983-07-01">01-07-1983</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <artikel bwb-ng-variabel-deel="/Artikel1" stam-id="717963" versie-id="24155732" id="C37441731" label-id="695544" inwerking="2019-07-01" label="Artikel 1" bron="Stb.2017-270" effect="wijziging" ondertekening_bron="2017-06-14" publicatie_bron="2017-06-23" publicatie_iwt="2017-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>Werknemers die de leeftijd van 15 jaar doch niet die van 21 jaar hebben bereikt, hebben het recht, bedoeld in <extref doc="jci1.3:c:BWBR0002638&amp;artikel=7" label-id="866504" verwijzing-id="210598" bwb-id="BWBR0002638">artikel 7, eerste lid, van de Wet minimumloon en minimumvakantiebijslag</extref>.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2019-07-01">01-07-2019</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003599&amp;artikel=1&amp;g=2024-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0003599&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0003599&amp;artikel=1"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2" stam-id="717973" versie-id="29560632" id="C42256171" label-id="695554" inwerking="2024-01-01" label="Artikel 2" bron="Stb.2023-240" effect="wijziging" ondertekening_bron="2023-06-27" publicatie_bron="2023-06-30" publicatie_iwt="2023-07-07" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid1" label-id="695554L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het minimumloon waarop <intref doc="jci1.3:c:BWBR0003599&amp;artikel=1&amp;z=2024-01-01&amp;g=2024-01-01" label-id="695544" verwijzing-id="2826492" bwb-id="BWBR0003599" bwb-ng-variabel-deel="/Artikel1">artikel 1</intref> recht geeft, bedraagt voor werknemers in de hierna te onderscheiden leeftijdscategorieën het daarbij aan te geven percentage van het minimumloon, dat geldt ingevolge de <extref doc="jci1.3:c:BWBR0002638&amp;artikel=8" label-id="866514" verwijzing-id="2826493" bwb-id="BWBR0002638">artikelen 8, eerste lid, onderdeel a</extref>, en <extref doc="jci1.3:c:BWBR0002638&amp;artikel=14" label-id="866574" verwijzing-id="2826494" bwb-id="BWBR0002638">14, tiende lid, van de Wet minimumloon en minimumvakantiebijslag</extref>:</al>
+    <al>de 20-jarigen: 80</al>
+    <al>de 19-jarigen: 60</al>
+    <al>de 18-jarigen: 50</al>
+    <al>de 17-jarigen: 39½</al>
+    <al>de 16-jarigen: 34½</al>
+    <al>de 15-jarigen: 30.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=2&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid2" label-id="695554L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het uit de toepassing van het eerste lid voortvloeiende uurloon wordt afgerond op een veelvoud van € 0,01. Indien het restbedrag € 0,005 of meer bedraagt, geschiedt de afronding naar boven.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=2&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-240"><publicatiejaar>2023</publicatiejaar><publicatienr>240</publicatienr><uitgiftedatum isodatum="2023-06-30">30-06-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-06-27">27-06-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-247"><publicatiejaar>2023</publicatiejaar><publicatienr>247</publicatienr><uitgiftedatum isodatum="2023-07-07">07-07-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-06-27">27-06-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-01">01-01-2024</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Treedt in werking op het tijdstip waarop de Wet invoering
+    minimumuurloon in werking treedt.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003599&amp;artikel=2&amp;g=2024-01-01" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0003599&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0003599&amp;artikel=2"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel3" stam-id="717983" versie-id="29562082" id="C42257701" label-id="695564" inwerking="2024-01-01" label="Artikel 3" bron="Stb.2023-240" effect="wijziging" ondertekening_bron="2023-06-27" publicatie_bron="2023-06-30" publicatie_iwt="2023-07-07" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">3</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid1" label-id="695564L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>In afwijking van <intref doc="jci1.3:c:BWBR0003599&amp;artikel=2&amp;z=2024-01-01&amp;g=2024-01-01" label-id="695554" verwijzing-id="2826457" bwb-id="BWBR0003599" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref> bedraagt het minimumloon waarop <intref doc="jci1.3:c:BWBR0003599&amp;artikel=1&amp;z=2024-01-01&amp;g=2024-01-01" label-id="695544" verwijzing-id="2826458" bwb-id="BWBR0003599" bwb-ng-variabel-deel="/Artikel1">artikel 1</intref> recht geeft, voor werknemers die werkzaam zijn op basis van een arbeidsovereenkomst die is aangegaan in verband met een beroepsbegeleidende leerweg als bedoeld in <extref doc="jci1.3:c:BWBR0007625&amp;artikel=7.2.2" label-id="2472234" verwijzing-id="2826459" bwb-id="BWBR0007625">artikel 7.2.2 van de Wet educatie en beroepsonderwijs</extref> in de hierna te onderscheiden leeftijdscategorieën het daarbij aan te geven percentage van het minimumloon, dat geldt ingevolge de <extref doc="jci1.3:c:BWBR0002638&amp;artikel=8" label-id="866514" verwijzing-id="2826460" bwb-id="BWBR0002638">artikelen 8, eerste lid, onderdeel a, en vierde lid</extref>, en <extref doc="jci1.3:c:BWBR0002638&amp;artikel=14" label-id="866574" verwijzing-id="2826461" bwb-id="BWBR0002638">14, tiende lid, van de Wet minimumloon en minimumvakantiebijslag</extref>:</al>
+    <al>de 20-jarigen: 61½</al>
+    <al>de 19-jarigen: 52½</al>
+    <al>de 18-jarigen: 45½</al>
+    <al>de 17-jarigen: 39½</al>
+    <al>de 16-jarigen: 34½</al>
+    <al>de 15-jarigen: 30.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=3&amp;lid=1&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid2" label-id="695564L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>
+      <intref doc="jci1.3:c:BWBR0003599&amp;artikel=2&amp;z=2024-01-01&amp;g=2024-01-01" label-id="695554" verwijzing-id="2826462" bwb-id="BWBR0003599" bwb-ng-variabel-deel="/Artikel2">Artikel 2, tweede lid</intref>, is van overeenkomstige toepassing.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=3&amp;lid=2&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-240"><publicatiejaar>2023</publicatiejaar><publicatienr>240</publicatienr><uitgiftedatum isodatum="2023-06-30">30-06-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-06-27">27-06-2023</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-247"><publicatiejaar>2023</publicatiejaar><publicatienr>247</publicatienr><uitgiftedatum isodatum="2023-07-07">07-07-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-06-27">27-06-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2024-01-01">01-01-2024</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Treedt in werking op het tijdstip waarop de Wet invoering
+    minimumuurloon in werking treedt.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003599&amp;artikel=3&amp;g=2024-01-01" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0003599&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=3&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0003599&amp;artikel=3"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel4" code="a-4" stam-id="717993" versie-id="23642302" id="C34034951" label-id="695574" inwerking="2017-01-01" label="Artikel 4" bron="Stb.2016-419" effect="vervallen" ondertekening_bron="2016-10-24" publicatie_bron="2016-11-08" publicatie_iwt="2016-11-08" status="vervallen">
+  <kop>
+    <label>Artikel</label>
+    <nr>4</nr>
+  </kop>
+<al><redactie type="vervanging">Vervallen</redactie></al><meta-data><brondata><oorspronkelijk><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2016-419"><publicatiejaar>2016</publicatiejaar><publicatienr>419</publicatienr><uitgiftedatum isodatum="2016-11-08">08-11-2016</uitgiftedatum><ondertekeningsdatum isodatum="2016-10-24">24-10-2016</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vervallen" soort="Stb" urlidentifier="stb-2016-419"><publicatiejaar>2016</publicatiejaar><publicatienr>419</publicatienr><uitgiftedatum isodatum="2016-11-08">08-11-2016</uitgiftedatum><ondertekeningsdatum isodatum="2016-10-24">24-10-2016</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2017-01-01">01-01-2017</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003599&amp;artikel=4&amp;g=2024-01-01" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0003599&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=4&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0003599&amp;artikel=4"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel5" stam-id="718003" versie-id="1046282" id="C37441781" label-id="695584" inwerking="1983-07-01" label="Artikel 5" bron="Stb.1983-300" effect="nieuwe-regeling" ondertekening_bron="1983-06-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5</nr>
+  </kop>
+  <al>Dit besluit treedt in werking met ingang van 1 juli 1983.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1983-07-01">01-07-1983</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003599&amp;artikel=5&amp;g=2024-01-01" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0003599&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=5&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0003599&amp;artikel=5"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel6" stam-id="14025973" versie-id="24154842" id="C35391931" label-id="13987204" inwerking="2017-07-01" label="Artikel 6" bron="Stb.2017-270" effect="nieuw" ondertekening_bron="2017-06-14" publicatie_bron="2017-06-23" publicatie_iwt="2017-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6</nr>
+  </kop>
+  <al>Dit besluit wordt aangehaald als: Besluit minimumjeugdloon.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2017-07-01">01-07-2017</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003599&amp;artikel=6&amp;g=2024-01-01" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0003599&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;artikel=6&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0003599&amp;artikel=6"/></jcis></meta-data></artikel>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="718013" versie-id="1046292" id="C1046291" label-id="695594" inwerking="1983-07-01" bron="Stb.1983-300" effect="nieuwe-regeling" ondertekening_bron="1983-06-29" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen dat dit besluit met de daarbij behorende nota van toelichting in het <nadruk type="cur">Staatsblad</nadruk> zal worden geplaatst en dat daarvan afschrift zal worden gezonden naar de Raad van State.</al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>'s-Gravenhage</plaats>
+      <datum isodatum="">29 juni 1983</datum>
+    </dagtekening>
+    <koning>Beatrix</koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Minister van Sociale Zaken en Werkgelegenheid,</functie>
+    <naam>
+      <achternaam>J. de Koning</achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="">de negenentwintigste juni 1983</datum>
+    <ondertekening>
+      <functie>De Minister van Justitie,</functie>
+      <naam>
+        <achternaam>F. Korthals Altes</achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1983</publicatiejaar><publicatienr>300</publicatienr><ondertekeningsdatum isodatum="1983-06-29">29-06-1983</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1983-07-01">01-07-1983</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2017-270"><publicatiejaar>2017</publicatiejaar><publicatienr>270</publicatienr><uitgiftedatum isodatum="2017-06-23">23-06-2017</uitgiftedatum><ondertekeningsdatum isodatum="2017-06-14">14-06-2017</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2017-06-14">14-06-2017</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0003599&amp;g=2024-01-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0003599"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0003599&amp;z=2024-01-01&amp;g=2024-01-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0003599"/></jcis></meta-data></wetgeving></toestand>

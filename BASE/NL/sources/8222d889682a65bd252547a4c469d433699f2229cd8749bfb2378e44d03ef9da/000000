@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0001987/2023-06-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0001987" inwerkingtreding="2023-06-01"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties/><wetgeving dtdversie="2.0" soort="wet" xml:lang="nl" stam-id="1402363" versie-id="26898202" id="C38087151" label-id="1360004" inwerkingtredingsdatum="2020-07-30">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="1402393" versie-id="2103262" id="C2103261" label-id="1359774" inwerking="1937-10-01" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">Wet van 25 mei 1937, tot het algemeen verbindend en het onverbindend verklaren van bepalingen van collectieve arbeidsovereenkomsten <meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="1402403" versie-id="2103272" id="C2103271" label-id="1359784" inwerking="1937-10-01" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25">Wet op het algemeen verbindend en het onverbindend verklaren van bepalingen van collectieve arbeidsovereenkomsten<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="1402413" versie-id="2103282" id="C2103281" label-id="1359794" inwerking="1937-10-01" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <wij>Wij WILHELMINA, bij de gratie Gods, Koningin der Nederlanden, Prinses van Oranje-Nassau, enz., enz., enz. </wij>
+  <considerans>
+    <considerans.al>Allen, die deze zullen zien of hooren lezen, salut! doen te weten: </considerans.al>
+    <considerans.al>Alzoo Wij in overweging genomen hebben, dat het wenschelijk is regelen vast te stellen betreffende het algemeen verbindend en het onverbindend verklaren van bepalingen van collectieve arbeidsovereenkomsten; </considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Zoo is het, dat Wij, den Raad van State gehoord, en met gemeen overleg der Staten-Generaal, hebben goedgevonden en verstaan, gelijk Wij goedvinden en verstaan bij deze: </al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <artikel bwb-ng-variabel-deel="/Artikel1" code="a-1" stam-id="1402423" versie-id="2103292" id="C16634301" label-id="1359804" inwerking="1937-10-01" label="Artikel 1" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>1</nr>
+  </kop>
+  <al>Deze wet verstaat onder: </al>
+  <lijst>
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>"Onze Minister": Onze Minister van Sociale Zaken; </al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=1&amp;o=a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>"verbindendverklaring": de in <intref verwijzing-id="1629452" doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" bwb-id="BWBR0001987" label-id="1359814" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref> bedoelde algemeen verbindendverklaring; </al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=1&amp;o=b&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=b"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeelc">
+      <li.nr>c.</li.nr>
+      <al>"verbindend verklaarde bepalingen": bepalingen eener collectieve arbeidsovereenkomst, welke ingevolge <intref verwijzing-id="1629453" doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" bwb-id="BWBR0001987" label-id="1359814" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref> algemeen verbindend zijn verklaard. </al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=1&amp;o=c&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=c"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=1&amp;g=2023-06-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=1"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2" stam-id="1402433" versie-id="26898232" id="C42039501" label-id="1359814" inwerking="2020-07-30" label="Artikel 2" bron="Stb.2020-249" effect="wijziging" ondertekening_bron="2020-07-01" publicatie_bron="2020-07-15" publicatie_iwt="2020-07-15" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid1" label-id="1359814L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Onze Minister kan bepalingen van eene collectieve arbeidsovereenkomst, die in het geheele land of in een gedeelte des lands voor eene - naar zijn oordeel belangrijke - meerderheid van de in een bedrijf werkzame personen gelden, in het geheele land of in dat gedeelte des lands algemeen verbindend verklaren. Deze bepalingen zijn dan, behalve in de gevallen door Onzen Minister uitgezonderd, binnen dat gebied verbindend voor alle werkgevers en werknemers ten aanzien van arbeidsovereenkomsten, die naar den aard van den arbeid, waarop zij betrekking hebben, onder de collectieve arbeidsovereenkomst vallen of zouden vallen, hetzij deze arbeidsovereenkomsten op het tijdstip, waarop de werking der verbindendverklaring aanvangt, reeds gesloten zijn, hetzij zij daarna gesloten worden. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid2" label-id="1359814L2">
+    <lidnr status="officieel">2</lidnr>
+    <al> De verbindendverklaring geschiedt, behoudens voor commissies als bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=671a" label-id="12670184" verwijzing-id="2642741" bwb-id="BWBR0005290">artikel 671a, tweede lid, van Boek 7 van het Burgerlijk Wetboek</extref> en fondsen, die uit hun aard een meer permanent karakter dragen en ten aanzien waarvan een langer tijdvak kan gelden, voor een tijdvak van ten hoogste twee jaren behoudens verlenging. Het tijdstip, waarop de werking der verbindendverklaring eindigt, kan daarbij niet later worden gesteld dan het vroegste tijdstip, waarop de collectieve arbeidsovereenkomst, hetzij ingevolge het bij die overeenkomst bepaalde, hetzij ingevolge <extref doc="jci1.3:c:BWBR0001937&amp;artikel=19" label-id="2031384" verwijzing-id="478566" bwb-id="BWBR0001937">artikel 19 der Wet op de collectieve arbeidsovereenkomst</extref> zou kunnen eindigen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid3" label-id="1359814L3">
+    <lidnr status="officieel">3</lidnr>
+    <al> Verbindendverklaring heeft geen terugwerkende kracht. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid4" label-id="1359814L4">
+    <lidnr status="officieel">4</lidnr>
+    <al> Indien de verbindend verklaarde bepalingen aannemingen van werk en overeenkomsten van opdracht betreffen, vindt hetgeen in deze wet omtrent arbeidsovereenkomsten, werkgevers en werknemers is bepaald, overeenkomstige toepassing. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid5" label-id="1359814L5">
+    <lidnr status="officieel">5</lidnr>
+    <al> Van de verbindendverklaring zijn uitgesloten bepalingen eener collectieve arbeidsovereenkomst, die ten doel hebben: </al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel2/Lid5/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de beslissing van den rechter omtrent twistgedingen uit te sluiten; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=5&amp;o=a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid5/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>dwang uit te oefenen op werkgevers of werknemers om zich bij eene vakvereeniging van werkgevers of werknemers aan te sluiten; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=5&amp;o=b&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid5/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>eene ongelijke behandeling van georganiseerden en ongeorganiseerden teweeg te brengen; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=5&amp;o=c&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid5/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>de werknemers te betrekken bij de handhaving van regelingen betreffende de prijzen, die voor goederen of diensten door de werkgevers van derden gevorderd zullen worden, en betreffende de voorwaarden, waaronder door de werkgevers aan derden zal worden geleverd. </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=5&amp;o=d&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=d"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;lid=5&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=5"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-249"><publicatiejaar>2020</publicatiejaar><publicatienr>249</publicatienr><uitgiftedatum isodatum="2020-07-15">15-07-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-07-01">01-07-2020</ondertekeningsdatum><dossierref dossier="35358">35358</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-250"><publicatiejaar>2020</publicatiejaar><publicatienr>250</publicatienr><uitgiftedatum isodatum="2020-07-15">15-07-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-07-09">09-07-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-07-30">30-07-2020</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Treedt voor de sector wegvervoer in werking op 1 juni 2023 (Stb. 2023/152).</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=2&amp;g=2023-06-01" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2a" stam-id="15569833" versie-id="29399332" id="C42008181" label-id="1359824" inwerking="2023-06-01" label="Artikel 2a" bron="Stb.2023-151" effect="wijziging" ondertekening_bron="2023-02-22" publicatie_bron="2023-05-10" publicatie_iwt="2023-05-10" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid1" label-id="1359824L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De dienstverrichter als bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=1" label-id="13616714" verwijzing-id="3012911" bwb-id="BWBR0038054">artikel 1, eerste lid, van de Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, waarborgt voor zijn gedetacheerde werknemers, wier arbeidsovereenkomst wordt beheerst door een ander recht dan het Nederlandse recht, de arbeidsvoorwaarden en -omstandigheden die zijn neergelegd in verbindend verklaarde bepalingen, of bij algemene maatregel van bestuur aangewezen bepalingen, die betrekking hebben op:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>maximale werktijden en minimale rusttijden;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>het minimale aantal vakantie- en verlofdagen, gedurende welke de verplichting van de werkgever om loon te betalen bestaat;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=b&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>beloning, waartoe in ieder geval behoren:</al>
+        <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel1">
+            <li.nr>1°.</li.nr>
+            <al>het geldende periodeloon in de schaal;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=1"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel2">
+            <li.nr>2°.</li.nr>
+            <al>de van toepassing zijnde arbeidsduurverkorting per week, maand, jaar of periode;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=2"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel3">
+            <li.nr>3°.</li.nr>
+            <al>toeslagen voor overwerk, verschoven uren en onregelmatigheid, met inbegrip van feestdagentoeslag en ploegentoeslag;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=3"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel4">
+            <li.nr>4°.</li.nr>
+            <al>tussentijdse loonsverhoging;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=4"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel5">
+            <li.nr>5°.</li.nr>
+            <al>kostenvergoeding: toeslagen of vergoeding van uitgaven voor de kosten die noodzakelijk zijn vanwege de uitoefening van de functie, waaronder begrepen reis-, maaltijd- en verblijfkosten voor werknemers die beroepshalve van huis zijn;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=5&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=5"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel6">
+            <li.nr>6°.</li.nr>
+            <al>periodieken;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=6&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=6"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel7">
+            <li.nr>7°.</li.nr>
+            <al>eindejaarsuitkeringen;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=7&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=7"/></jcis></meta-data></li>
+          <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelc/Onderdeel8">
+            <li.nr>8°.</li.nr>
+            <al>extra vergoedingen in verband met vakantie;</al>
+          <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;o=8&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=8"/></jcis></meta-data></li>
+        </lijst>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=c&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>voorwaarden voor het ter beschikking stellen van werknemers;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=d&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>gezondheid, veiligheid en hygiëne op het werk;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=e&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>beschermende maatregelen met betrekking tot de arbeidsvoorwaarden en arbeidsomstandigheden van kinderen, jongeren en van zwangere of pas bevallen werknemers;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=f&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=f"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelg">
+        <li.nr>g.</li.nr>
+        <al>gelijke behandeling van mannen en vrouwen, alsmede andere bepalingen ter voorkoming en bestrijding van discriminatie; en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=g&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=g"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid1/Onderdeelh">
+        <li.nr>h.</li.nr>
+        <al>voorwaarden van huisvesting van werknemers, indien de dienstontvanger als bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=1" label-id="13616714" verwijzing-id="3012912" bwb-id="BWBR0038054">artikel 1, eerste lid, van de Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref> huisvesting ter beschikking stelt aan werknemers die zich niet op hun gewone werkplaats in Nederland bevinden.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;o=h&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=h"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid2" label-id="1359824L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Tot de beloning, bedoeld in het eerste lid, onderdeel c, behoren niet:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>bijdragen aan pensioenen als bedoeld in <extref doc="jci1.3:c:BWBR0020809&amp;artikel=1" label-id="8800594" verwijzing-id="3012913" bwb-id="BWBR0020809">artikel 1 van de Pensioenwet</extref> dan wel <extref doc="jci1.3:c:BWBR0018831&amp;artikel=1" label-id="7454944" verwijzing-id="3012914" bwb-id="BWBR0018831">artikel 1, eerste lid, van de Wet verplichte beroepspensioenregeling</extref>;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=2&amp;o=a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>bovenwettelijke socialezekerheidsaanspraken;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=2&amp;o=b&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2a/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>toeslagen die worden uitgekeerd als vergoeding van daadwerkelijk in verband met de detachering gemaakte kosten, zoals reis-, maaltijd- en verblijfkosten.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=2&amp;o=c&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid3" label-id="1359824L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Indien niet uit de arbeidsvoorwaarden en -omstandigheden die van toepassing zijn op het dienstverband blijkt of, en zo ja welke, onderdelen van een toeslag in verband met detachering worden uitgekeerd als vergoeding voor kosten die daadwerkelijk verband houden met de detachering of die onderdeel zijn van de beloning, wordt de volledige toeslag geacht te zijn uitgekeerd als vergoeding van daadwerkelijk in verband met de detachering gemaakte kosten als bedoeld in het tweede lid, onderdeel c.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid4" label-id="1359824L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Wanneer de detachering meer dan twaalf maanden bedraagt, waarborgt de dienstverrichter voor zijn gedetacheerde werknemers vanaf de dertiende maand alle verbindend verklaarde bepalingen die zijn neergelegd in de collectieve arbeidsovereenkomst die van toepassing is op grond van het eerste lid, met uitzondering van de bepalingen inzake procedures, formaliteiten en voorwaarden van de sluiting en de beëindiging van de arbeidsovereenkomst en inzake aanvullende bedrijfspensioenregelingen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid5" label-id="1359824L5">
+    <lidnr status="officieel">5</lidnr>
+    <al>De in het vierde lid genoemde termijn van twaalf maanden bedraagt achttien maanden indien de dienstverrichter, gedurende de laatste drie maanden van de periode van ten hoogste twaalf maanden waarin de detachering plaatsvindt, aan Onze Minister een gemotiveerde kennisgeving verstrekt, dat de in eerste instantie opgegeven vermoedelijke duur van de werkzaamheden zal worden overschreden tot ten hoogste achttien maanden. Wanneer de detachering in geval van verdere verlenging meer dan achttien maanden bedraagt, waarborgt de dienstverrichter de in het vierde lid bedoelde arbeidsvoorwaarden en -omstandigheden vanaf de negentiende maand.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=5&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=5"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid6" label-id="1359824L6">
+    <lidnr status="officieel">6</lidnr>
+    <al>Indien een gedetacheerde werknemer door de dienstverrichter wordt vervangen door een andere gedetacheerde werknemer die op dezelfde plaats hetzelfde werk uitvoert, is de duur van de detachering de totale duur van de perioden van detachering van de afzonderlijke gedetacheerde werknemers gezamenlijk.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=6&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=6"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid7" label-id="1359824L7">
+    <lidnr status="officieel">7</lidnr>
+    <al>Bij algemene maatregel van bestuur kunnen nadere regels worden gesteld met betrekking tot het eerste lid, onder meer over de voorwaarden onder welke andere dan verbindend verklaarde bepalingen gelden voor dienstverrichters en hun gedetacheerde werknemers.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=7&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=7"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid8" label-id="1359824L8">
+    <lidnr status="officieel">8</lidnr>
+    <al>In het geval van werkzaamheden met het oog op de initiële assemblage of de eerste installatie van een goed, die een wezenlijk bestanddeel uitmaken van een overeenkomst voor de levering van goederen, noodzakelijk zijn voor het in werking stellen van het geleverde goed en uitgevoerd worden door gekwalificeerde of gespecialiseerde werknemers van de leverende onderneming, is het eerste lid, aanhef en onder b en c, niet van toepassing, mits de duur van de detachering niet meer dan acht dagen bedraagt en het geen werkzaamheden in de sector bouwbedrijf betreft.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=8&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=8"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid9" label-id="1359824L9">
+    <lidnr status="officieel">9</lidnr>
+    <al>Voor de toepassing van het derde, vierde en vijfde lid, wordt de detachering van een gedetacheerde bestuurder als bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=9a" label-id="16659474" verwijzing-id="3232257" bwb-id="BWBR0038054">artikel 9a, eerste lid, van de Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref> geacht te zijn beëindigd, wanneer hij bij het verrichten van het internationaal vervoer van goederen of personen Nederland verlaat. Deze detacheringsperiode wordt niet gecumuleerd met eerdere detacheringsperiodes in het kader van dergelijke internationale activiteiten van dezelfde bestuurder of van de bestuurder die hij vervangt.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=9&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=9"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2a/Lid10" label-id="1359824L10">
+    <lidnr status="officieel">10</lidnr>
+    <al>In een derde land gevestigde vervoersondernemingen mogen geen gunstiger behandeling krijgen dan gelijksoortige in een lidstaat gevestigde ondernemingen op grond van dit artikel.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;lid=10&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=10"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-151"><publicatiejaar>2023</publicatiejaar><publicatienr>151</publicatienr><uitgiftedatum isodatum="2023-05-10">10-05-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-02-22">22-02-2023</ondertekeningsdatum><dossierref dossier="36166">36166</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-152"><publicatiejaar>2023</publicatiejaar><publicatienr>152</publicatienr><uitgiftedatum isodatum="2023-05-10">10-05-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-26">26-04-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-06-01">01-06-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=2a&amp;g=2023-06-01" onderdeel="artikel=2a" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=2a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=2a" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2a"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2b" stam-id="1402443" versie-id="26898222" id="C38087171" label-id="15511344" inwerking="2020-07-30" label="Artikel 2b" bron="Stb.2020-249" effect="vernummering" ondertekening_bron="2020-07-01" publicatie_bron="2020-07-15" publicatie_iwt="2020-07-15" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2b</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel2b/Lid1" label-id="15511344L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Door de overgang van een onderneming, als bedoeld in artikel 662 van Boek 7 van het Burgerlijk Wetboek, gaan de rechten en verplichtingen welke op dat tijdstip voor de werkgever in die onderneming ten aanzien van daar werkzame werknemers voortvloeien uit bepalingen omtrent arbeidsvoorwaarden welke hij krachtens een besluit tot verbindendverklaring op grond van <intref doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359814" verwijzing-id="1629459" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref> van deze wet verplicht is na te komen, van rechtswege over op de verkrijger van de onderneming. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2b&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2b/Lid2" label-id="15511344L2">
+    <lidnr status="officieel">2</lidnr>
+    <al> De rechten en verplichtingen die ingevolge het eerste lid overgaan, eindigen op het tijdstip waarop de verkrijger ten aanzien van de arbeid, verricht door de in het eerste lid bedoelde werknemers, gebonden wordt aan een na de overgang van de onderneming tot stand gekomen collectieve arbeidsovereenkomst dan wel op het tijdstip waarop de verkrijger ten aanzien van die arbeid krachtens een na de overgang genomen besluit tot verbindendverklaring op grond van <intref doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359814" verwijzing-id="1629460" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref> van deze wet, verplicht wordt bepalingen van een collectieve arbeidsovereenkomst na te komen. De rechten en verplichtingen eindigen voorts zodra de werking der verbindendverklaring eindigt. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2b&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2020-249"><publicatiejaar>2020</publicatiejaar><publicatienr>249</publicatienr><uitgiftedatum isodatum="2020-07-15">15-07-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-07-01">01-07-2020</ondertekeningsdatum><dossierref dossier="35358">35358</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2020-250"><publicatiejaar>2020</publicatiejaar><publicatienr>250</publicatienr><uitgiftedatum isodatum="2020-07-15">15-07-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-07-09">09-07-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-07-30">30-07-2020</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Voorheen art. 2a. Artikel VII, tweede lid, van Stb. 2020/249 bevat overgangsrecht
+    m.b.t. deze wijziging.</al><al>Treedt voor de sector wegvervoer in werking op een bij koninklijk
+    besluit te bepalen tijdstip.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=2b&amp;g=2023-06-01" onderdeel="artikel=2b" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=2b"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2b&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=2b" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=2b"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel3" code="a-3" stam-id="1402453" versie-id="2103662" id="C16634331" label-id="1359834" inwerking="1997-04-01" label="Artikel 3" bron="Stb.1996-562" effect="wijziging" ondertekening_bron="1996-11-14" publicatie_bron="1996-11-26" publicatie_iwt="1997-02-06" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>3</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid1" label-id="1359834L1">
+    <lidnr>1</lidnr>
+    <al>Elk beding tusschen den werkgever en den werknemer, strijdig met verbindend verklaarde bepalingen, is nietig; in plaats van zoodanig beding gelden de verbindend verklaarde bepalingen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=3&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid2" label-id="1359834L2">
+    <lidnr>2</lidnr>
+    <al> De nietigheid kan steeds worden ingeroepen door verenigingen met volledige rechtsbevoegdheid van werkgevers of werknemers, waarvan leden partij zijn bij eene arbeidsovereenkomst, waarop de verbindend verklaarde bepalingen van toepassing zijn. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=3&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid3" label-id="1359834L3">
+    <lidnr>3</lidnr>
+    <al> Bij gebreke van bepalingen in eene arbeidsovereenkomst omtrent aangelegenheden, geregeld in verbindend verklaarde bepalingen, gelden die verbindend verklaarde bepalingen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=3&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid4" label-id="1359834L4">
+    <lidnr>4</lidnr>
+    <al> De in het tweede lid bedoelde vereenigingen kunnen van werkgevers of werknemers, die in strijd handelen met verbindend verklaarde bepalingen, vergoeding vorderen van de schade, die zij of hare leden daardoor lijden. Voor zover de schade in ander nadeel dan vermogensschade bestaat, zal als vergoeding een naar billijkheid te bepalen bedrag verschuldigd zijn. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=3&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1996-562"><publicatiejaar>1996</publicatiejaar><publicatienr>562</publicatienr><uitgiftedatum isodatum="1996-11-26">26-11-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-11-14">14-11-1996</ondertekeningsdatum><dossierref dossier="24770">24770</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-37"><publicatiejaar>1997</publicatiejaar><publicatienr>37</publicatienr><uitgiftedatum isodatum="1997-02-06">06-02-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-01-10">10-01-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1997-04-01">01-04-1997</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=3&amp;g=2023-06-01" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=3"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel4" stam-id="1402463" versie-id="21977822" id="C31524501" label-id="1359844" inwerking="2015-01-01" label="Artikel 4" bron="Stb.2014-504" effect="wijziging" ondertekening_bron="2014-11-26" publicatie_bron="2014-12-16" publicatie_iwt="2014-12-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">4</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid1" label-id="1359844L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De verbindendverklaring kan alleen geschieden op verzoek van één of meer werkgevers of één of meer vereenigingen van werkgevers of werknemers, die partij zijn bij de collectieve arbeidsovereenkomst. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid2" label-id="1359844L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De indiening van een verzoek tot verbindendverklaring en de inbreng van bedenkingen als bedoeld in het derde lid geschieden met inachtneming van de daaromtrent door Onze Minister gegeven voorschriften, waarbij kan worden bepaald dat de indiening van het verzoek en de inbreng van bedenkingen uitsluitend langs elektronische weg kunnen geschieden. Indien Onze Minister bepaalt dat dit uitsluitend langs elektronische weg kan geschieden, dan kan hij tevens bepalen in welke gevallen dit uitzondering kan leiden.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid3" label-id="1359844L3">
+    <lidnr status="officieel">3</lidnr>
+    <al> Door Onzen Minister wordt van de indiening van het verzoek mededeeling gedaan in de <nadruk type="cur">Staatscourant.</nadruk> Daarbij wordt een termijn bepaald, binnen welken bedenkingen schriftelijk bij hem kunnen worden ingebracht. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid4" label-id="1359844L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Onze Minister kan omtrent het verzoek tot verbindendverklaring in overleg treden met de Stichting van de Arbeid.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid5" label-id="1359844L5">
+    <lidnr status="officieel">5</lidnr>
+    <al> Voor de behandeling van een verzoek tot verbindendverklaring is door den aanvrager eene vergoeding verschuldigd, volgens een door Onzen Minister vast te stellen tarief. Onze Minister kan vorderen, dat de aanvrager voor de voldoening van die kosten eene waarborgsom stort. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4&amp;lid=5&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=5"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2014-504"><publicatiejaar>2014</publicatiejaar><publicatienr>504</publicatienr><uitgiftedatum isodatum="2014-12-16">16-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-11-26">26-11-2014</ondertekeningsdatum><dossierref dossier="33988">33988</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2014-516"><publicatiejaar>2014</publicatiejaar><publicatienr>516</publicatienr><uitgiftedatum isodatum="2014-12-18">18-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-10">10-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=4&amp;g=2023-06-01" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel4a" stam-id="13181553" versie-id="22462832" id="C32399591" label-id="13149754" inwerking="2015-07-01" label="Artikel 4a" bron="Stb.2015-233" effect="nieuw" ondertekening_bron="2015-06-04" publicatie_bron="2015-06-22" publicatie_iwt="2015-06-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">4a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel4a/Lid1" label-id="13149754L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>De verlenging van de verbindendverklaring, bedoeld in <intref doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359814" verwijzing-id="2707644" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel2">artikel 2, tweede lid, eerste zin</intref>, kan alleen geschieden op verzoek van alle werkgevers of verenigingen van werkgevers en werknemers, die partij zijn bij de collectieve arbeidsovereenkomst.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4a&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4a/Lid2" label-id="13149754L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De verlenging van de verbindendverklaring geschiedt voor ten hoogste een jaar.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4a&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4a/Lid3" label-id="13149754L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De <intref doc="jci1.3:c:BWBR0001987&amp;artikel=4&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359844" verwijzing-id="2707642" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel4">artikelen 4, tweede lid en derde lid, eerste zin</intref>, en <intref doc="jci1.3:c:BWBR0001987&amp;artikel=5&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359854" verwijzing-id="2707643" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel5">5, tweede lid</intref>, zijn van overeenkomstige toepassing.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4a&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2015-233"><publicatiejaar>2015</publicatiejaar><publicatienr>233</publicatienr><uitgiftedatum isodatum="2015-06-22">22-06-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-06-04">04-06-2015</ondertekeningsdatum><dossierref dossier="34108">34108</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2015-234"><publicatiejaar>2015</publicatiejaar><publicatienr>234</publicatienr><uitgiftedatum isodatum="2015-06-22">22-06-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-06-16">16-06-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=4a&amp;g=2023-06-01" onderdeel="artikel=4a" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=4a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=4a" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=4a"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel5" code="a-5" stam-id="1402473" versie-id="2103932" id="C24309441" label-id="1359854" inwerking="1998-01-01" label="Artikel 5" bron="Stb.1997-510" effect="wijziging" ondertekening_bron="1997-11-06" publicatie_bron="1997-11-18" publicatie_iwt="1997-12-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel5/Lid1" label-id="1359854L1">
+    <lidnr status="officieel">1</lidnr>
+    <al> Het besluit, waarbij de verbindendverklaring wordt uitgesproken, houdt in: </al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel5/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>eene opgaaf van de bepalingen, waarop de verbindendverklaring betrekking heeft; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;lid=1&amp;o=a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel5/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>eene opgaaf van het tijdstip, waarop de verbindendverklaring begint te werken en dat, waarop hare werking eindigt; </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;lid=1&amp;o=b&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel5/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>voor zoover noodig eene omschrijving van het gebied, waar en van de werkzaamheden, waarop de verbindend verklaarde bepalingen van toepassing zijn. </al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;lid=1&amp;o=c&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel5/Lid2" label-id="1359854L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Van een besluit omtrent verbindendverklaring wordt mededeling gedaan door plaatsing in de <nadruk type="cur">Staatscourant</nadruk>. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel5/Lid3" label-id="1359854L3">
+    <lidnr status="officieel">3</lidnr>
+    <al> Van de verbindendverklaring wordt aanteekening gehouden in een register, dat ingericht is volgens voorschriften door Onzen Minister gegeven. De collectieve arbeidsovereenkomsten, waarvan bepalingen verbindend zijn verklaard, worden als bijlagen bij het register bewaard. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel5/Lid4" label-id="1359854L4">
+    <lidnr status="officieel">4</lidnr>
+    <al> Het in het vorige lid bedoelde register met bijlagen ligt voor een ieder kosteloos ter inzage. Schriftelijke inlichtingen, het register betreffende, worden tegen betaling der kosten vanwege Onzen Minister aan een ieder verstrekt. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-510"><publicatiejaar>1997</publicatiejaar><publicatienr>510</publicatienr><uitgiftedatum isodatum="1997-11-18">18-11-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-11-06">06-11-1997</ondertekeningsdatum><dossierref dossier="25280">25280</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-581"><publicatiejaar>1997</publicatiejaar><publicatienr>581</publicatienr><uitgiftedatum isodatum="1997-12-18">18-12-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-12-11">11-12-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1998-01-01">01-01-1998</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=5&amp;g=2023-06-01" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=5"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel6" code="a-6" stam-id="1402483" versie-id="2103942" id="C26190291" label-id="1359864" inwerking="1998-01-01" label="Artikel 6" bron="Stb.1997-510" effect="wijziging" ondertekening_bron="1997-11-06" publicatie_bron="1997-11-18" publicatie_iwt="1997-12-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel6/Lid1" label-id="1359864L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Onze Minister is bevoegd te allen tijde de verbindendverklaring in te trekken. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=6&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel6/Lid2" label-id="1359864L2">
+    <lidnr status="officieel">2</lidnr>
+    <al> Indien Onze Minister overweegt de verbindendverklaring van bepalingen van eene collectieve arbeidsovereenkomst in te trekken, geeft hij daarvan kennis aan hen, die bij de collectieve arbeidsovereenkomst partij zijn en stelt hen in de gelegenheid hunne bezwaren daartegen schriftelijk of mondeling kenbaar te maken. Voorts kan Onze Minister ter zake in overleg treden met de Stichting van de Arbeid.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=6&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel6/Lid3" label-id="1359864L3">
+    <lidnr status="officieel">3</lidnr>
+    <al> Intrekking van de verbindendverklaring heeft geen terugwerkende kracht. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=6&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel6/Lid4" label-id="1359864L4">
+    <lidnr status="officieel">4</lidnr>
+    <al> Van de intrekking wordt aanteekening gehouden in het register, bedoeld in <intref verwijzing-id="1629461" doc="jci1.3:c:BWBR0001987&amp;artikel=5&amp;z=2023-06-01&amp;g=2023-06-01" bwb-id="BWBR0001987" label-id="1359854" bwb-ng-variabel-deel="/Artikel5">artikel 5, derde lid</intref>. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=6&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-510"><publicatiejaar>1997</publicatiejaar><publicatienr>510</publicatienr><uitgiftedatum isodatum="1997-11-18">18-11-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-11-06">06-11-1997</ondertekeningsdatum><dossierref dossier="25280">25280</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-581"><publicatiejaar>1997</publicatiejaar><publicatienr>581</publicatienr><uitgiftedatum isodatum="1997-12-18">18-12-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-12-11">11-12-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1998-01-01">01-01-1998</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=6&amp;g=2023-06-01" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=6&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=6"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel7" code="a-7" stam-id="1402493" versie-id="2103372" id="C26190301" label-id="1359874" inwerking="1937-10-01" label="Artikel 7" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">7</nr>
+  </kop>
+  <al>Het bepaalde in de <intref verwijzing-id="1629462" doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" bwb-id="BWBR0001987" label-id="1359814" bwb-ng-variabel-deel="/Artikel2">artikelen 2</intref> tot en met <intref verwijzing-id="1629463" doc="jci1.3:c:BWBR0001987&amp;artikel=6&amp;z=2023-06-01&amp;g=2023-06-01" bwb-id="BWBR0001987" label-id="1359864" bwb-ng-variabel-deel="/Artikel6">6</intref> vindt overeenkomstige toepassing, indien de verbindendverklaring betreft wijzigingen in de bepalingen van collectieve arbeidsovereenkomsten, die ingevolge <intref verwijzing-id="1629464" doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" bwb-id="BWBR0001987" label-id="1359814" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref> algemeen verbindend zijn verklaard. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=7&amp;g=2023-06-01" onderdeel="artikel=7" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=7&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=7" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=7"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel7a" code="n1-7a" stam-id="10328373" versie-id="16939422" id="C26190311" label-id="10303614" inwerking="2009-12-22" label="Artikel 7a" bron="Stb.2009-542" effect="nieuw" ondertekening_bron="2009-12-03" publicatie_bron="2009-12-21" publicatie_iwt="2009-12-21" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">7a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel7a/Lid1" label-id="10303614L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Indien een verzoek is gedaan aan Onze Minister om een uitzondering te maken op de algemeen verbindend verklaarde bepalingen van een collectieve arbeidsovereenkomst, beslist Onze Minister op dit verzoek niet eerder dan op het moment dat die bepalingen van de collectieve arbeidsovereenkomst algemeen verbindend zijn verklaard.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=7a&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel7a/Lid2" label-id="10303614L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Indien tegen een besluit inzake het al dan niet maken van een uitzondering op de algemeen verbindend verklaarde bepalingen van een collectieve arbeidsovereenkomst bezwaar is gemaakt, beslist Onze Minister op dat bezwaar, in afwijking van <extref doc="jci1.3:c:BWBR0005537&amp;artikel=7:10" verwijzing-id="2316733" bwb-id="BWBR0005537" label-id="2815344">artikel 7:10, eerste lid, van de Algemene wet bestuursrecht</extref>, binnen veertien weken gerekend vanaf de dag na die waarop de termijn voor het indienen van het bezwaarschrift is verstreken.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=7a&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2009-542"><publicatiejaar>2009</publicatiejaar><publicatienr>542</publicatienr><uitgiftedatum isodatum="2009-12-21">21-12-2009</uitgiftedatum><ondertekeningsdatum isodatum="2009-12-03">03-12-2009</ondertekeningsdatum><dossierref dossier="31844">31844</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier="stb-2009-542"><publicatiejaar>2009</publicatiejaar><publicatienr>542</publicatienr><uitgiftedatum isodatum="2009-12-21">21-12-2009</uitgiftedatum><ondertekeningsdatum isodatum="2009-12-03">03-12-2009</ondertekeningsdatum><dossierref dossier="31844">31844</dossierref></publicatie><inwerkingtreding.datum isodatum="2009-12-22">22-12-2009</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=7a&amp;g=2023-06-01" onderdeel="artikel=7a" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=7a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=7a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=7a" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=7a"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel8" code="a-8" stam-id="1402503" versie-id="2103962" id="C24309461" label-id="1359884" inwerking="1998-01-01" label="Artikel 8" bron="Stb.1997-510" effect="wijziging" ondertekening_bron="1997-11-06" publicatie_bron="1997-11-18" publicatie_iwt="1997-12-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">8</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel8/Lid1" label-id="1359884L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Onze Minister kan bepalingen van eene collectieve arbeidsovereenkomst onverbindend verklaren, indien het algemeen belang zulks vereischt. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=8&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel8/Lid2" label-id="1359884L2">
+    <lidnr status="officieel">2</lidnr>
+    <al> Indien Onze Minister overweegt één of meer bepalingen van eene collectieve arbeidsovereenkomst onverbindend te verklaren, geeft hij daarvan kennis aan hen, die bij de collectieve arbeidsovereenkomst partij zijn en stelt hen in de gelegenheid hunne bedenkingen daartegen schriftelijk of mondeling kenbaar te maken. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=8&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel8/Lid3" label-id="1359884L3">
+    <lidnr status="officieel">3</lidnr>
+    <al> Onverbindendverklaring heeft geen terugwerkende kracht. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=8&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel8/Lid4" label-id="1359884L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Van het besluit, waarbij de onverbindendverklaring wordt uitgesproken, wordt mededeling gedaan door plaatsing in de <nadruk type="cur">Staatscourant</nadruk>. Van de onverbindendverklaring wordt aantekening gehouden in het register, bedoeld in <intref verwijzing-id="1629465" doc="jci1.3:c:BWBR0001987&amp;artikel=5&amp;z=2023-06-01&amp;g=2023-06-01" bwb-id="BWBR0001987" label-id="1359854" bwb-ng-variabel-deel="/Artikel5">artikel 5, derde lid</intref>. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=8&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-510"><publicatiejaar>1997</publicatiejaar><publicatienr>510</publicatienr><uitgiftedatum isodatum="1997-11-18">18-11-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-11-06">06-11-1997</ondertekeningsdatum><dossierref dossier="25280">25280</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-581"><publicatiejaar>1997</publicatiejaar><publicatienr>581</publicatienr><uitgiftedatum isodatum="1997-12-18">18-12-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-12-11">11-12-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1998-01-01">01-01-1998</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=8&amp;g=2023-06-01" onderdeel="artikel=8" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=8"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=8&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=8" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=8"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel9" stam-id="1402513" versie-id="2103682" id="C34571551" label-id="1359894" inwerking="1997-04-01" label="Artikel 9" bron="Stb.1996-562" effect="wijziging" ondertekening_bron="1996-11-14" publicatie_bron="1996-11-26" publicatie_iwt="1997-02-06" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">9</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel9/Lid1" label-id="1359894L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Bij onverbindendverklaring van eene bepaling van eene collectieve arbeidsovereenkomst wordt deze bepaling geacht geen deel meer uit te maken van de collectieve arbeidsovereenkomst. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=9&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel9/Lid2" label-id="1359894L2">
+    <lidnr status="officieel">2</lidnr>
+    <al> Elk op het tijdstip van het in werking treden der onverbindendverklaring bestaand beding tusschen een werkgever en een werknemer, berustende op de onverbindend verklaarde bepaling, is nietig. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=9&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1996-562"><publicatiejaar>1996</publicatiejaar><publicatienr>562</publicatienr><uitgiftedatum isodatum="1996-11-26">26-11-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-11-14">14-11-1996</ondertekeningsdatum><dossierref dossier="24770">24770</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-37"><publicatiejaar>1997</publicatiejaar><publicatienr>37</publicatienr><uitgiftedatum isodatum="1997-02-06">06-02-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-01-10">10-01-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1997-04-01">01-04-1997</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=9&amp;g=2023-06-01" onderdeel="artikel=9" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=9"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=9&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=9" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=9"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel10" stam-id="1402523" versie-id="29141062" id="C41410811" label-id="1359904" inwerking="2023-01-01" label="Artikel 10" bron="Stb.2022-543" effect="wijziging" ondertekening_bron="2022-12-21" publicatie_bron="2022-12-27" publicatie_iwt="2022-12-27" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel10/Lid1" label-id="1359904L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Indien een of meer verenigingen van werkgevers of van werknemers, op wier verzoek een verbindendverklaring is uitgesproken, het vermoeden gegrond achten, dat in een onderneming een of meer der verbindend verklaarde bepalingen niet worden nageleefd, kunnen zij met het oog op het instellen van een rechtsvordering, als bedoeld in <intref doc="jci1.3:c:BWBR0001987&amp;artikel=3&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359834" verwijzing-id="1629454" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel3">artikel 3</intref>, Onze Minister verzoeken een onderzoek daarnaar te doen instellen. Onze Minister draagt het onderzoek op aan daartoe door hem aangewezen onder hem ressorterende ambtenaren. Onze Minister verstrekt een verslag aan de vereniging, die om het onderzoek heeft gevraagd over hetgeen uit het onderzoek is gebleken. Daarbij kunnen gegevens worden verwerkt betreffende het in die onderneming naleven van de <extref doc="jci1.3:c:BWBR0002638" label-id="866774" verwijzing-id="2707645" bwb-id="BWBR0002638">Wet minimumloon en minimumvakantiebijslag</extref>, de <extref doc="jci1.3:c:BWBR0009616" label-id="786954" verwijzing-id="2707646" bwb-id="BWBR0009616">Wet allocatie arbeidskrachten door intermediairs</extref>, de <extref doc="jci1.3:c:BWBR0038054" label-id="13617014" verwijzing-id="2911445" bwb-id="BWBR0038054">Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, de <extref doc="jci1.3:c:BWBR0007671" label-id="2583414" verwijzing-id="2707647" bwb-id="BWBR0007671">Arbeidstijdenwet</extref> en de daarop berustende bepalingen, of de <extref doc="jci1.3:c:BWBR0010346" label-id="1016544" verwijzing-id="2707648" bwb-id="BWBR0010346">Arbeidsomstandighedenwet</extref> en de daarop berustende bepalingen. Het verslag bevat geen gegevens waaruit de identiteit van een in het onderzoek betrokken werknemer kan worden afgeleid. Indien dit niet mogelijk is, worden gegevens slechts opgenomen, voor zover de persoonlijke levenssfeer van betrokkene hierdoor niet onevenredig wordt geschaad.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10/Lid2" label-id="1359904L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Indien een naar het oordeel van Onze Minister in aanmerking komende rechtspersoon met volledige rechtsbevoegdheid die door een of meer verenigingen van werkgevers of van werknemers is belast of mede is belast met het toezicht op de naleving van algemeen verbindend verklaarde bepalingen van een collectieve arbeidsovereenkomst, het vermoeden gegrond acht, dat in een onderneming een of meer van die verbindend verklaarde bepalingen niet worden nageleefd, kan hij met het oog op dat toezicht op de naleving Onze Minister verzoeken een onderzoek daarnaar te doen instellen. Onze Minister draagt het onderzoek op aan daartoe door hem aangewezen onder hem ressorterende ambtenaren. Onze Minister verstrekt een verslag aan de rechtspersoon, die om het onderzoek heeft gevraagd over hetgeen uit het onderzoek is gebleken. Daarbij kunnen gegevens worden verwerkt betreffende het in die onderneming naleven van de <extref doc="jci1.3:c:BWBR0002638" label-id="866774" verwijzing-id="2707649" bwb-id="BWBR0002638">Wet minimumloon en minimumvakantiebijslag</extref>, de <extref doc="jci1.3:c:BWBR0009616" label-id="786954" verwijzing-id="2707650" bwb-id="BWBR0009616">Wet allocatie arbeidskrachten door intermediairs</extref>, de <extref doc="jci1.3:c:BWBR0038054" label-id="13617014" verwijzing-id="2911446" bwb-id="BWBR0038054">Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, de <extref doc="jci1.3:c:BWBR0007671" label-id="2583414" verwijzing-id="2707651" bwb-id="BWBR0007671">Arbeidstijdenwet</extref> en de daarop berustende bepalingen, of de <extref doc="jci1.3:c:BWBR0010346" label-id="1016544" verwijzing-id="2707652" bwb-id="BWBR0010346">Arbeidsomstandighedenwet</extref> en de daarop berustende bepalingen. Het verslag bevat geen gegevens waaruit de identiteit van een in het onderzoek betrokken werknemer kan worden afgeleid. Indien dit niet mogelijk is, worden gegevens slechts opgenomen, voor zover de persoonlijke levenssfeer van betrokkene hierdoor niet onevenredig wordt geschaad.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10/Lid3" label-id="1359904L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>
+      <extref doc="jci1.3:c:BWBR0005537&amp;titeldeel=5.2" label-id="10067344" verwijzing-id="2794194" bwb-id="BWBR0005537">Titel 5.2 van de Algemene wet bestuursrecht</extref> is van overeenkomstige toepassing.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10/Lid4" label-id="1359904L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Bij ministeriële regeling kunnen nadere regels worden gesteld met betrekking tot het in het eerste en tweede lid genoemde verslag.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2022-543"><publicatiejaar>2022</publicatiejaar><publicatienr>543</publicatienr><uitgiftedatum isodatum="2022-12-27">27-12-2022</uitgiftedatum><ondertekeningsdatum isodatum="2022-12-21">21-12-2022</ondertekeningsdatum><dossierref dossier="36216">36216</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2022-544"><publicatiejaar>2022</publicatiejaar><publicatienr>544</publicatienr><uitgiftedatum isodatum="2022-12-27">27-12-2022</uitgiftedatum><ondertekeningsdatum isodatum="2022-12-21">21-12-2022</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-01-01">01-01-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=10&amp;g=2023-06-01" onderdeel="artikel=10" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=10"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=10" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel10a" stam-id="1402533" versie-id="29399342" id="C42008191" label-id="1359914" inwerking="2023-06-01" label="Artikel 10a" bron="Stb.2023-151" effect="wijziging" ondertekening_bron="2023-02-22" publicatie_bron="2023-05-10" publicatie_iwt="2023-05-10" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel10a/Lid1" label-id="1359914L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Onze Minister kan op verzoek van een of meer verenigingen van werkgevers of van werknemers de bij algemene maatregel van bestuur aangewezen gegevens, verkregen op grond van <extref doc="jci1.3:c:BWBR0038054&amp;artikel=8" label-id="13616804" verwijzing-id="2982227" bwb-id="BWBR0038054">artikel 8 van de Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, verstrekken om na te gaan of algemeen verbindend verklaarde bepalingen van collectieve arbeidsovereenkomsten, die gelden voor gedetacheerde werknemers, worden nageleefd.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10a&amp;lid=1&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10a/Lid2" label-id="1359914L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Onze Minister kan op verzoek van een rechtspersoon met volledige rechtsbevoegdheid, die door de organisaties van werkgevers en werknemers is belast of mede is belast met het toezicht op de naleving van collectieve arbeidsovereenkomsten, bij algemene maatregel van bestuur aangewezen gegevens, verkregen op grond van <extref doc="jci1.3:c:BWBR0038054&amp;artikel=8" label-id="13616804" verwijzing-id="2982228" bwb-id="BWBR0038054">artikel 8 van de Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, verstrekken ten behoeve van de uitvoering van het toezicht op de naleving van collectieve arbeidsovereenkomsten, die gelden voor gedetacheerde werknemers.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10a&amp;lid=2&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10a/Lid3" label-id="1359914L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Onze Minister is bevoegd om op verzoek van een of meer verenigingen van werkgevers of van werknemers bij algemene maatregel van bestuur aangewezen gegevens over dienstverrichters, dan wel de voor de uitbetaling van het loon verantwoordelijke natuurlijke personen of rechtspersonen, bedoeld in de <extref doc="jci1.3:c:BWBR0038054" label-id="13617014" verwijzing-id="2768856" bwb-id="BWBR0038054">Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, die in het kader van de administratieve samenwerking, bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=4" label-id="13616764" verwijzing-id="2768857" bwb-id="BWBR0038054">artikel 4 van die wet</extref>, verkregen zijn van andere lidstaten, of die worden verwerkt door de door Onze Minister aangewezen ambtenaren op grond van artikel 4, tweede lid, van die wet en in verband met het toezicht op de naleving, bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=5" label-id="13616774" verwijzing-id="2911447" bwb-id="BWBR0038054">artikel 5 van die wet</extref>, te verstrekken om na te gaan of algemeen verbindend verklaarde bepalingen van collectieve arbeidsovereenkomsten die gelden voor gedetacheerde werknemers, worden nageleefd.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10a&amp;lid=3&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10a/Lid4" label-id="1359914L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Onze Minister is bevoegd om op verzoek van een rechtspersoon met volledige rechtsbevoegdheid, die door de organisaties van werkgevers en werknemers is belast of mede is belast met het toezicht op de naleving van collectieve arbeidsovereenkomsten bij algemene maatregel van bestuur aangewezen gegevens over dienstverrichters, dan wel de voor de uitbetaling van het loon verantwoordelijke natuurlijke personen of rechtspersonen, bedoeld in de <extref doc="jci1.3:c:BWBR0038054" label-id="13617014" verwijzing-id="2768858" bwb-id="BWBR0038054">Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, die in het kader van de administratieve samenwerking, bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=4" label-id="13616764" verwijzing-id="2768859" bwb-id="BWBR0038054">artikel 4 van die wet</extref> verkregen zijn van andere lidstaten, of die worden verwerkt door de door Onze Minister aangewezen ambtenaren op grond van artikel 4, tweede lid, van die wet en in verband met het toezicht op de naleving, bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=5" label-id="13616774" verwijzing-id="2911448" bwb-id="BWBR0038054">artikel 5 van die wet</extref>, te verstrekken ten behoeve van de uitvoering van het toezicht op de naleving van collectieve arbeidsovereenkomsten, die gelden voor gedetacheerde werknemers.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10a&amp;lid=4&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10a/Lid5" label-id="1359914L5">
+    <lidnr status="officieel">5</lidnr>
+    <al>Onze Minister kan aan de in het eerste en tweede lid bedoelde verenigingen en rechtspersonen relevante informatie verstrekken uit het IMI, bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=1" label-id="13616714" verwijzing-id="3232258" bwb-id="BWBR0038054">artikel 1, eerste lid, van de Wet arbeidsvoorwaarden gedetacheerde werknemers in de Europese Unie</extref>, voor zover dit noodzakelijk is om te controleren of algemeen verbindend verklaarde bepalingen van collectieve arbeidsovereenkomsten, die gelden voor gedetacheerde bestuurders als bedoeld in <extref doc="jci1.3:c:BWBR0038054&amp;artikel=9a" label-id="16659474" verwijzing-id="3232259" bwb-id="BWBR0038054">artikel 9a, eerste lid, van die wet</extref>, door de dienstverrichter worden nageleefd.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10a&amp;lid=5&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="lid=5"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-151"><publicatiejaar>2023</publicatiejaar><publicatienr>151</publicatienr><uitgiftedatum isodatum="2023-05-10">10-05-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-02-22">22-02-2023</ondertekeningsdatum><dossierref dossier="36166">36166</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2023-152"><publicatiejaar>2023</publicatiejaar><publicatienr>152</publicatienr><uitgiftedatum isodatum="2023-05-10">10-05-2023</uitgiftedatum><ondertekeningsdatum isodatum="2023-04-26">26-04-2023</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2023-06-01">01-06-2023</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=10a&amp;g=2023-06-01" onderdeel="artikel=10a" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=10a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10a&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=10a" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10a"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel10b" stam-id="1402543" versie-id="23369882" id="C33686781" label-id="1359924" inwerking="2016-06-18" label="Artikel 10b" bron="Stb.2016-219" effect="vernummering" ondertekening_bron="2016-06-01" publicatie_bron="2016-06-17" publicatie_iwt="2016-06-17" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10b</nr>
+  </kop>
+  <al>Indien Onze Minister heeft vastgesteld dat de Stichting van de Arbeid heeft opgehouden te bestaan of de haar krachtens deze wet toekomende taak te vervullen, treden voor de toepassing van de <intref doc="jci1.3:c:BWBR0001987&amp;artikel=4&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359844" verwijzing-id="1629455" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel4">artikelen 4, vierde lid</intref>, en <intref doc="jci1.3:c:BWBR0001987&amp;artikel=6&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359864" verwijzing-id="1629456" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel6">6, tweede lid, tweede volzin</intref>, in haar plaats de krachtens <extref doc="jci1.3:c:BWBR0002698&amp;artikel=17" label-id="1249104" verwijzing-id="478569" bwb-id="BWBR0002698">artikel 17, eerste lid, van de Wet op de loonvorming</extref> door Ons aangewezen centrale organisaties van werkgevers en van werknemers. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2016-219"><publicatiejaar>2016</publicatiejaar><publicatienr>219</publicatienr><uitgiftedatum isodatum="2016-06-17">17-06-2016</uitgiftedatum><ondertekeningsdatum isodatum="2016-06-01">01-06-2016</ondertekeningsdatum><dossierref dossier="34408">34408</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2016-220"><publicatiejaar>2016</publicatiejaar><publicatienr>220</publicatienr><uitgiftedatum isodatum="2016-06-17">17-06-2016</uitgiftedatum><ondertekeningsdatum isodatum="2016-06-08">08-06-2016</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2016-06-18">18-06-2016</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Voorheen artikel 10a.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=10b&amp;g=2023-06-01" onderdeel="artikel=10b" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=10b"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10b&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=10b" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10b"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel10c" stam-id="13651283" versie-id="23369892" id="C33686791" label-id="13617874" inwerking="2016-06-18" label="Artikel 10c" bron="Stb.2016-219" effect="vernummering" ondertekening_bron="2016-06-01" publicatie_bron="2016-06-17" publicatie_iwt="2016-06-17" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10c</nr>
+  </kop>
+  <al>Onze Minister kan een onder hem ressorterende ambtenaar mandaat verlenen tot het uitoefenen van de bevoegdheden, bedoeld in de <intref doc="jci1.3:c:BWBR0001987&amp;artikel=2&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359814" verwijzing-id="1629457" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel2">artikelen 2, eerste lid</intref>, en <intref doc="jci1.3:c:BWBR0001987&amp;artikel=6&amp;z=2023-06-01&amp;g=2023-06-01" label-id="1359864" verwijzing-id="1629458" bwb-id="BWBR0001987" bwb-ng-variabel-deel="/Artikel6">6, eerste lid</intref>. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2016-219"><publicatiejaar>2016</publicatiejaar><publicatienr>219</publicatienr><uitgiftedatum isodatum="2016-06-17">17-06-2016</uitgiftedatum><ondertekeningsdatum isodatum="2016-06-01">01-06-2016</ondertekeningsdatum><dossierref dossier="34408">34408</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="vernummering" soort="Stb" urlidentifier="stb-2016-220"><publicatiejaar>2016</publicatiejaar><publicatienr>220</publicatienr><uitgiftedatum isodatum="2016-06-17">17-06-2016</uitgiftedatum><ondertekeningsdatum isodatum="2016-06-08">08-06-2016</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2016-06-18">18-06-2016</inwerkingtreding.datum></inwerkingtreding><opmerkingen-inhoud><al>Voorheen artikel 10b.</al></opmerkingen-inhoud></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=10c&amp;g=2023-06-01" onderdeel="artikel=10c" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=10c"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10c&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=10c" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=10c"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel11" code="a-11" stam-id="1402553" versie-id="2103432" id="C2103431" label-id="1359934" inwerking="1937-10-01" label="Artikel 11" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>11</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=11&amp;g=2023-06-01" onderdeel="artikel=11" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=11"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=11&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=11" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=11"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel12" code="a-12" stam-id="1402563" versie-id="2103442" id="C2103441" label-id="1359944" inwerking="1937-10-01" label="Artikel 12" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>12</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=12&amp;g=2023-06-01" onderdeel="artikel=12" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=12"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=12&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=12" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=12"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel13" code="a-13" stam-id="1402573" versie-id="2103452" id="C2103451" label-id="1359954" inwerking="1937-10-01" label="Artikel 13" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>13</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=13&amp;g=2023-06-01" onderdeel="artikel=13" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=13"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=13&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=13" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=13"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel14" code="a-14" stam-id="1402583" versie-id="2103462" id="C16634431" label-id="1359964" inwerking="1937-10-01" label="Artikel 14" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>14</nr>
+  </kop>
+  <al>Hetgeen nog ter voorbereiding van het in werking treden van deze wet en tot hare uitvoering noodig is, wordt bij algemeenen maatregel van bestuur geregeld. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=14&amp;g=2023-06-01" onderdeel="artikel=14" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=14"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=14&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=14" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=14"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel15" code="a-15" stam-id="1402593" versie-id="2103472" id="C16634441" label-id="1359974" inwerking="1937-10-01" label="Artikel 15" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>15</nr>
+  </kop>
+  <al>Deze wet kan worden aangehaald onder den titel: "Wet op het algemeen verbindend en het onverbindend verklaren van bepalingen van collectieve arbeidsovereenkomsten". </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=15&amp;g=2023-06-01" onderdeel="artikel=15" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=15"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=15&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=15" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=15"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel16" code="a-16" stam-id="1402603" versie-id="2103482" id="C16634451" label-id="1359984" inwerking="1937-10-01" label="Artikel 16" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>16</nr>
+  </kop>
+  <al>Deze wet treedt in werking op een door Ons te bepalen tijdstip. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;artikel=16&amp;g=2023-06-01" onderdeel="artikel=16" korte-verwijzing="1.0:c:BWBR0001987&amp;artikel=16"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;artikel=16&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="artikel=16" korte-verwijzing="jci1.3:c:BWBR0001987&amp;artikel=16"/></jcis></meta-data></artikel>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="1402613" versie-id="2103492" id="C2103491" label-id="1359994" inwerking="1937-10-01" bron="Stb.1937-801" effect="nieuwe-regeling" ondertekening_bron="1937-05-25" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen, dat deze in het <nadruk type="cur">Staatsblad</nadruk> zal worden geplaatst, en dat alle Ministerieele Departementen, Autoriteiten, Colleges en Ambtenaren, wie zulks aangaat, aan de nauwkeurige uitvoering de hand zullen houden. </al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>Gegeven ten Paleize het Loo </plaats>
+      <datum isodatum="">den 25sten Mei 1937 </datum>
+    </dagtekening>
+    <koning>WILHELMINA. </koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Minister van Sociale Zaken, </functie>
+    <naam>
+      <achternaam>M. SLINGENBERG. </achternaam>
+    </naam>
+  </ondertekening>
+  <ondertekening>
+    <functie>De Minister van Justitie, </functie>
+    <naam>
+      <achternaam>VAN SCHAIK. </achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="">den achtsten Juni 1937. </datum>
+    <ondertekening>
+      <functie>De Minister van Justitie, </functie>
+      <naam>
+        <achternaam>VAN SCHAIK. </achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>801</publicatienr><ondertekeningsdatum isodatum="1937-05-25">25-05-1937</ondertekeningsdatum><dossierref dossier="274">274</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1937</publicatiejaar><publicatienr>892</publicatienr><ondertekeningsdatum isodatum="1937-09-07">07-09-1937</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1937-10-01">01-10-1937</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2020-249"><publicatiejaar>2020</publicatiejaar><publicatienr>249</publicatienr><uitgiftedatum isodatum="2020-07-15">15-07-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-07-01">01-07-2020</ondertekeningsdatum><dossierref dossier="35358">35358</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="structuurwijziging" soort="Stb" urlidentifier="stb-2020-250"><publicatiejaar>2020</publicatiejaar><publicatienr>250</publicatienr><uitgiftedatum isodatum="2020-07-15">15-07-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-07-09">09-07-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-07-30">30-07-2020</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001987&amp;g=2023-06-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0001987"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001987&amp;z=2023-06-01&amp;g=2023-06-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0001987"/></jcis></meta-data></wetgeving></toestand>

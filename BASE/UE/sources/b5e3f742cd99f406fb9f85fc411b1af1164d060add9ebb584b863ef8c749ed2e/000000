@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML//EN" "xhtml-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<!-- CONVEX # converter_version:9.15.0 # generated_on:20240314-0354 # ELI version:0.10 -->
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+   <link type="text/css" rel="stylesheet" href="oj-convex.css"/>
+   <title>L_2022015EN.01002101.xml</title>
+</head>
+<body>
+   <table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <col width="10%"/>
+      <col width="10%"/>
+      <col width="60%"/>
+      <col width="20%"/>
+      <tbody>
+         <tr>
+            <td>
+               <p class="oj-hd-date">24.1.2022   </p>
+            </td>
+            <td>
+               <p class="oj-hd-lg">EN</p>
+            </td>
+            <td>
+               <p class="oj-hd-ti">Official Journal of the European Union</p>
+            </td>
+            <td>
+               <p class="oj-hd-oj">L 15/21</p>
+            </td>
+         </tr>
+      </tbody>
+   </table>
+   <hr class="oj-separator"/>
+   <div class="eli-container">
+      <div class="eli-main-title" id="tit_1">
+         <p class="oj-doc-ti" id="d1e32-21-1">Corrigendum to Commission Directive (EU) 2019/1831 of 24 October 2019 establishing a fifth list of indicative occupational exposure limit values pursuant to Council Directive 98/24/EC and amending Commission Directive 2000/39/EC</p>
+         <p class="oj-doc-ti">
+            <span class="oj-italic">(<span class="oj-italic">
+                  <a href="http://publications.europa.eu/resource/oj/JOL_2019_279_R_TOC">Official Journal of the European Union L 279 of 31 October 2019</a>
+               </span>)</span>
+         </p>
+      </div>
+      <p class="oj-normal">On page 34, Annex, in the table, the 10th row (Phosphoryl trichloride):</p>
+      <p class="oj-normal">for:</p>
+      <div>
+         <table width="100%" border="0" cellspacing="0" cellpadding="0" class="oj-table">
+            <col width="16%"/>
+            <col width="18%"/>
+            <col width="20%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <tbody>
+               <tr class="oj-table">
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">‘233-046-7</p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">10025-87-3</p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">Phosphoryl trichloride</p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,064 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,01 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,12 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,02 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">—’</p>
+                  </td>
+               </tr>
+            </tbody>
+         </table>
+      </div>
+      <p class="oj-normal">read:</p>
+      <div>
+         <table width="100%" border="0" cellspacing="0" cellpadding="0" class="oj-table">
+            <col width="16%"/>
+            <col width="18%"/>
+            <col width="20%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <col width="9%"/>
+            <tbody>
+               <tr class="oj-table">
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">‘233-046-7</p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">10025-87-3</p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">Phosphoryl trichloride</p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,064 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,01 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,13 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-num">0,02 </p>
+                  </td>
+                  <td valign="top" class="oj-table">
+                     <p class="oj-tbl-txt">—’</p>
+                  </td>
+               </tr>
+            </tbody>
+         </table>
+      </div>
+   </div>
+   <hr class="oj-doc-end"/>
+</body>
+</html>

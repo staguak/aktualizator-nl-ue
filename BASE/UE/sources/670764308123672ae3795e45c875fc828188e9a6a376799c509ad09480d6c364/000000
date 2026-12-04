@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML//EN" "xhtml-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<!-- CONVEX # converter_version:9.16.1 # generated_on:20241006-2359 # ELI version:0.2 -->
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+   <link type="text/css" rel="stylesheet" href="oj-convex.css"/>
+   <title>L_2019230NL.01001101.xml</title>
+</head>
+<body>
+   <table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <col width="10%"/>
+      <col width="10%"/>
+      <col width="60%"/>
+      <col width="20%"/>
+      <tbody>
+         <tr>
+            <td>
+               <p class="oj-hd-date">6.9.2019   </p>
+            </td>
+            <td>
+               <p class="oj-hd-lg">NL</p>
+            </td>
+            <td>
+               <p class="oj-hd-ti">Publicatieblad van de Europese Unie</p>
+            </td>
+            <td>
+               <p class="oj-hd-oj">L 230/11</p>
+            </td>
+         </tr>
+      </tbody>
+   </table>
+   <hr class="oj-separator"/>
+   <div class="eli-container">
+      <div class="eli-main-title" id="tit_1">
+         <p class="oj-doc-ti" id="d1e32-11-1">Rectificatie van Verordening (EG) nr. 593/2008 van het Europees Parlement en de Raad van 17 juni 2008 inzake het recht dat van toepassing is op verbintenissen uit overeenkomst (Rome I)</p>
+         <p class="oj-doc-ti">
+            <span class="oj-italic">(<span class="oj-italic">
+                  <a href="http://publications.europa.eu/resource/oj/JOL_2008_177_R_TOC">Publicatieblad van de Europese Unie L 177 van 4 juli 2008</a>
+               </span>)</span>
+         </p>
+      </div>
+      <p class="oj-normal">Bladzijde 12, artikel 6, lid 1, onder a)</p>
+      <p class="oj-normal">in plaats van:</p>
+      <div>
+         <table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <col width="4%"/>
+            <col width="96%"/>
+            <tbody>
+               <tr>
+                  <td valign="top">
+                     <p class="oj-normal">“a)</p>
+                  </td>
+                  <td valign="top">
+                     <span>de verkoper zijn commerciële of beroepsactiviteiten ontplooit in het land waar de consument woonplaats heeft, of”,</span>
+                  </td>
+               </tr>
+            </tbody>
+         </table>
+      </div>
+      <p class="oj-normal">lezen:</p>
+      <div>
+         <table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <col width="4%"/>
+            <col width="96%"/>
+            <tbody>
+               <tr>
+                  <td valign="top">
+                     <p class="oj-normal">“a)</p>
+                  </td>
+                  <td valign="top">
+                     <span>de verkoper zijn commerciële of beroepsactiviteiten ontplooit in het land waar de consument zijn gewone verblijfplaats heeft, of”.</span>
+                  </td>
+               </tr>
+            </tbody>
+         </table>
+      </div>
+   </div>
+   <hr class="oj-doc-end"/>
+</body>
+</html>

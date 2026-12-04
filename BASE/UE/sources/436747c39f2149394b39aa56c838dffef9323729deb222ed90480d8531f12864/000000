@@ -1,0 +1,438 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://publications.europa.eu/ontology/cdm#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.2="http://publications.europa.eu/ontology/annotation#"
+    xmlns:j.3="http://publications.europa.eu/ontology/cdm/cmr#" > 
+  <rdf:Description rdf:about="http://eurovoc.europa.eu/166">
+    <j.0:concept_eurovoc_subject_of_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.1:inScheme rdf:resource="http://eurovoc.europa.eu/100141"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_eurovoc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.01">
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.01/DOC_1"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2022.238.01.0005.01.FRA.pdfa2a"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.pdfa2a"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-09-15T08:07:21.087+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-09-15T08:07:21.087+02:00</j.3:lastModificationDate>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.pdfa2a">
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R.FRA.pdfa2a"/>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_last>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+    <j.2:build_info rdf:datatype="http://www.w3.org/2001/XMLSchema#string">reception-ID: PO-20220915-63; environment: PROD; CERES: 4.17.2; IMMC2CDM: 3.2.2; rules: ECB-hotfix/rules.xml#75468#2021-08-30T09:03:45; builddate: 2022-09-15T07:50:57.038;</j.2:build_info>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa2a</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_print_pages_total>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa2a</j.0:manifestation_type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_last>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_last>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_pages_total>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R.FRA.pdfa2a"/>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:pages_total>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type/CORRIGENDUM">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_decoding"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/resource-type"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource-type"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/1c07b08e-4a23-11ed-92ed-01aa75ed71a1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://eurovoc.europa.eu/2454">
+    <j.0:concept_eurovoc_subject_of_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.1:inScheme rdf:resource="http://eurovoc.europa.eu/100141"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_eurovoc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000010">
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:has_successor rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:work_has_successor_work rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/consolidation/2019L1152-20190711_0000010">
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:has_successor rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:work_has_successor_work rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.xhtml">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.2:build_info>manual loading SDCC-1446</j.2:build_info>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+    <j.0:manifestation_source-pool rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PROVIDED</j.0:manifestation_source-pool>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.0:source-pool rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PROVIDED</j.0:source-pool>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://eurovoc.europa.eu/1646">
+    <j.0:concept_eurovoc_subject_of_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.1:inScheme rdf:resource="http://eurovoc.europa.eu/100141"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_eurovoc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://eurovoc.europa.eu/194">
+    <j.0:concept_eurovoc_subject_of_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.1:inScheme rdf:resource="http://eurovoc.europa.eu/100141"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_eurovoc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#act_consolidated"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#act_consolidated"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://eurovoc.europa.eu/1424">
+    <j.0:concept_eurovoc_subject_of_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.1:inScheme rdf:resource="http://eurovoc.europa.eu/100141"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_eurovoc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1">
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-02T05:45:18.225+02:00</j.3:lastModificationDate>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-09-15T08:07:21.087+02:00</j.3:creationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/32019L1152R%2803%29"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/eli/dir/2019/1152/corrigendum/2022-09-15/oj"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/32019L1152">
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <j.0:basis_for rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <j.0:resource_legal_basis_for_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:basis_for rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:resource_legal_basis_for_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003">
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">immc:ST 11573 2022 INIT</j.0:work_id_document>
+    <j.0:is_about rdf:resource="http://eurovoc.europa.eu/1646"/>
+    <j.0:work_date_creation_legacy rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-15</j.0:work_date_creation_legacy>
+    <j.0:is_about rdf:resource="http://eurovoc.europa.eu/166"/>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:32019L1152R(03)</j.0:id_document>
+    <j.0:manuscript_ref rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ST 11573 2022 INIT</j.0:manuscript_ref>
+    <j.0:sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">3</j.0:sequence>
+    <j.0:resource_legal_internal_number_year rdf:datatype="http://www.w3.org/2001/XMLSchema#year">2022</j.0:resource_legal_internal_number_year>
+    <j.0:work_created_by_agent rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/EP"/>
+    <j.0:published_in rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R"/>
+    <j.0:internal_number_year rdf:datatype="http://www.w3.org/2001/XMLSchema#year">2022</j.0:internal_number_year>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/authority/resource-type/DIR"/>
+    <j.0:resource_legal_comment_internal rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MAN2</j.0:resource_legal_comment_internal>
+    <j.0:is_another_publication_of rdf:resource="http://publications.europa.eu/resource/consil/ST_11573_2022_INIT"/>
+    <j.0:work_is_about_concept_eurovoc rdf:resource="http://eurovoc.europa.eu/2454"/>
+    <j.0:is_about rdf:resource="http://eurovoc.europa.eu/1424"/>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/FRA"/>
+    <j.0:created_by rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/CONSIL"/>
+    <j.0:demed_reference rdf:datatype="http://www.w3.org/2001/XMLSchema#string">406207</j.0:demed_reference>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/authority/resource-type/CORRIGENDUM"/>
+    <j.0:work_is_about_concept_eurovoc rdf:resource="http://eurovoc.europa.eu/194"/>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/32019L1152"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oj:JOL_2022_238_R_0003</j.0:identifier>
+    <j.0:resource_legal_published_in_official-journal rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R"/>
+    <j.0:resource_legal_sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">3</j.0:resource_legal_sequence>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">immc:ST 11573 2022 INIT</j.0:id_document>
+    <j.0:resource_legal_number_natural_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1152</j.0:resource_legal_number_natural_celex>
+    <j.0:signatory_name2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">néant</j.0:signatory_name2>
+    <j.0:resource_legal_codified_version rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:resource_legal_codified_version>
+    <j.0:resource_legal_number_corrigendum rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">3</j.0:resource_legal_number_corrigendum>
+    <j.0:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-15</j.0:date>
+    <j.0:work_is_about_concept_eurovoc rdf:resource="http://eurovoc.europa.eu/3562"/>
+    <j.0:work_created_by_agent rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/CONSIL"/>
+    <j.0:work_is_about_concept_eurovoc rdf:resource="http://eurovoc.europa.eu/1424"/>
+    <j.0:internal_number_prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ST</j.0:internal_number_prefix>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <j.0:id_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32019L1152R(03)</j.0:id_celex>
+    <j.0:work_has_resource-type rdf:resource="http://publications.europa.eu/resource/authority/resource-type/CORRIGENDUM"/>
+    <j.0:number_natural_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1152</j.0:number_natural_celex>
+    <j.0:internal_number_suffix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">INIT</j.0:internal_number_suffix>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/FRA"/>
+    <j.0:resource_legal_manuscript_ref rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ST 11573 2022 INIT</j.0:resource_legal_manuscript_ref>
+    <j.0:work_is_about_concept_eurovoc rdf:resource="http://eurovoc.europa.eu/82"/>
+    <j.0:codified_version rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:codified_version>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:32019L1152R(03)</j.0:identifier>
+    <j.0:work_version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.7</j.0:work_version>
+    <j.0:work_is_about_concept_eurovoc rdf:resource="http://eurovoc.europa.eu/166"/>
+    <j.0:work_date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-15</j.0:work_date_document>
+    <j.0:resource_legal_internal_number_sequential_number rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">11573</j.0:resource_legal_internal_number_sequential_number>
+    <j.0:is_about rdf:resource="http://eurovoc.europa.eu/194"/>
+    <j.0:is_about rdf:resource="http://eurovoc.europa.eu/82"/>
+    <j.0:is_about rdf:resource="http://eurovoc.europa.eu/3562"/>
+    <j.0:resource_legal_id_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32019L1152R(03)</j.0:resource_legal_id_celex>
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:32019L1152R(03)</j.0:work_id_document>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">immc:ST 11573 2022 INIT</j.0:identifier>
+    <j.0:resource_legal_internal_number_prefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ST</j.0:resource_legal_internal_number_prefix>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <j.0:eea rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:eea>
+    <j.0:id_sector rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</j.0:id_sector>
+    <j.0:resource_legal_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">L</j.0:resource_legal_type>
+    <j.0:resource_legal_eea rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:resource_legal_eea>
+    <j.2:build_info rdf:datatype="http://www.w3.org/2001/XMLSchema#string">reception-ID: PO-20220915-63; environment: PROD; CERES: 4.17.2; IMMC2CDM: 3.2.2; rules: ECB-hotfix/rules.xml#75468#2021-08-30T09:03:45; builddate: 2022-09-15T07:50:57.038;</j.2:build_info>
+    <j.0:internal_number_sequential_number rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">11573</j.0:internal_number_sequential_number>
+    <j.0:is_about rdf:resource="http://eurovoc.europa.eu/2454"/>
+    <j.0:comment_internal rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MAN2</j.0:comment_internal>
+    <j.0:created_by rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/EP"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">L</j.0:type>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.0:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.7</j.0:version>
+    <j.0:resource_legal_demed_reference rdf:datatype="http://www.w3.org/2001/XMLSchema#string">406207</j.0:resource_legal_demed_reference>
+    <j.0:work_is_about_concept_eurovoc rdf:resource="http://eurovoc.europa.eu/1646"/>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oj:JOL_2022_238_R_0003</j.0:id_document>
+    <j.0:work_has_resource-type rdf:resource="http://publications.europa.eu/resource/authority/resource-type/DIR"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32019L1152R(03)</j.0:identifier>
+    <j.0:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-15</j.0:date_document>
+    <j.0:number_corrigendum rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">3</j.0:number_corrigendum>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/32019L1152"/>
+    <j.0:resource_legal_signatory_name2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">néant</j.0:resource_legal_signatory_name2>
+    <j.0:resource_legal_id_sector rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</j.0:resource_legal_id_sector>
+    <j.0:resource_legal_internal_number_suffix rdf:datatype="http://www.w3.org/2001/XMLSchema#string">INIT</j.0:resource_legal_internal_number_suffix>
+    <j.0:work_is_another_publication_of_work rdf:resource="http://publications.europa.eu/resource/consil/ST_11573_2022_INIT"/>
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oj:JOL_2022_238_R_0003</j.0:work_id_document>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/FRA"/>
+    <j.0:date_creation_legacy rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-15</j.0:date_creation_legacy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.03/DOC_1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.xhtml.L_2022238FR.01000501.doc.html"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.03"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.03"/>
+    <j.0:identifier>DOC_1</j.0:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2022_238_R">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#official-journal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#publication_general"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/consil/ST_11573_2022_INIT">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/FRA">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/32019L1152R%2803%29">
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <j.0:resource_legal_year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2019</j.0:resource_legal_year>
+    <j.0:resource_legal_number_natural rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1152</j.0:resource_legal_number_natural>
+    <j.0:resource_legal_eli rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/dir/2019/1152/corrigendum/2022-09-15/oj</j.0:resource_legal_eli>
+    <j.0:eli rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/dir/2019/1152/corrigendum/2022-09-15/oj</j.0:eli>
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/dir/2019/1152/corrigendum/2022-09-15/oj</j.0:identifier>
+    <j.0:number_natural rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1152</j.0:number_natural>
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2019</j.0:year>
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2022.238.01.0005.01.FRA"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-09-15T08:07:21.087+02:00</j.3:creationDate>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">fr</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">fra</j.3:lang>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-11-28T22:11:18.687+01:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/0520884a-3228-11ea-ba6e-01aa75ed71a1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/02019L1152-20190711"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/eli/dir/2019/1152/2019-07-11"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/corporate-body/CONSIL">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#agent"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#institution"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/corporate-body"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.03">
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.03/DOC_1"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2022.238.01.0005.01.FRA.xhtml"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.xhtml"/>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-11-28T22:11:18.687+01:00</j.3:lastModificationDate>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-09-15T08:59:16.854+02:00</j.3:creationDate>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/46515253-0a99-11ea-8c1f-01aa75ed71a1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/eli/dir/2019/1152/corrigendum/2019-11-19/oj"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2019_298_R_0005"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/32019L1152R%2801%29"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/fdcc4fc9-3227-11ea-ba6e-01aa75ed71a1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000010"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.01/DOC_1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2022.238.01.0005.01.FRA.pdfa2a.l_23820220915fr00050005.pdf"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.pdfa2a.l_23820220915fr00050005.pdf"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.01"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.01"/>
+    <j.0:identifier>DOC_1</j.0:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/corporate-body/EP">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#agent"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#institution"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/corporate-body"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.02/DOC_1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2022.238.01.0005.01.FRA.fmx4.JOL_2022_238_R_0003_FRA.fmx4.zip"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.fmx4.JOL_2022_238_R_0003_FRA.fmx4.zip"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.02"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/zip</j.3:manifestationMimeType>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.02"/>
+    <j.0:identifier>DOC_1</j.0:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type/DIR">
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/resource-type"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_decoding"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource-type"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/02019L1152-20190711_0000010">
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:has_successor rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:work_has_successor_work rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://eurovoc.europa.eu/3562">
+    <j.0:concept_eurovoc_subject_of_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.1:inScheme rdf:resource="http://eurovoc.europa.eu/100141"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_eurovoc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA">
+    <j.0:expression_title xml:lang="fr">Rectificatif à la directive (UE) 2019/1152 du Parlement européen et du Conseil du 20 juin 2019 relative à des conditions de travail transparentes et prévisibles dans l’Union européenne («Journal officiel de l’Union européenne» L 186 du 11 juillet 2019)</j.0:expression_title>
+    <j.2:build_info rdf:datatype="http://www.w3.org/2001/XMLSchema#string">reception-ID: PO-20220915-65; environment: PROD; CERES: 4.17.2; IMMC2CDM: 3.2.2; rules: ECB-hotfix/rules.xml#75468#2021-08-30T09:03:45; builddate: 2022-09-15T08:22:59.802;</j.2:build_info>
+    <j.0:title xml:lang="fr">Rectificatif à la directive (UE) 2019/1152 du Parlement européen et du Conseil du 20 juin 2019 relative à des conditions de travail transparentes et prévisibles dans l’Union européenne («Journal officiel de l’Union européenne» L 186 du 11 juillet 2019)</j.0:title>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.0:subtitle>ST/11573/2022/INIT</j.0:subtitle>
+    <j.0:expression_subtitle>ST/11573/2022/INIT</j.0:expression_subtitle>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.fmx4"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.xhtml"/>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/FRA"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/FRA"/>
+    <j.0:title>ST/11573/2022/INIT</j.0:title>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.pdfa2a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/aaba87d8-a3b5-11e9-9d01-01aa75ed71a1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2019_186_R_0005"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/32019L1152"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/eli/dir/2019/1152/oj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/02019L1152-20190711">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#date_document"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#date"/>
+    <j.2:comment_on_date>{DATPUB|http://publications.europa.eu/resource/authority/fd_365/DATPUB}</j.2:comment_on_date>
+    <owl:annotatedTarget rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-15</owl:annotatedTarget>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#work_date_document"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/32019L1152R%2801%29">
+    <j.0:consolidated_by rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <j.0:resource_legal_consolidated_by_act_consolidated rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/corporate-body/OP_DATPRO">
+    <j.0:agent_creates_work rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <j.0:creates rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711"/>
+    <j.0:agent_creates_work rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+    <j.0:creates rdf:resource="http://publications.europa.eu/resource/consolidation/2019L1152%2F20190711_0000020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.fmx4">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+    <j.2:build_info rdf:datatype="http://www.w3.org/2001/XMLSchema#string">reception-ID: PO-20220915-65; environment: PROD; CERES: 4.17.2; IMMC2CDM: 3.2.2; rules: ECB-hotfix/rules.xml#75468#2021-08-30T09:03:45; builddate: 2022-09-15T08:22:59.802;</j.2:build_info>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://eurovoc.europa.eu/82">
+    <j.0:concept_eurovoc_subject_of_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <j.1:inScheme rdf:resource="http://eurovoc.europa.eu/100141"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_eurovoc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <j.2:language_list>FR</j.2:language_list>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/32019L1152"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.02">
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.02/DOC_1"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2022.238.01.0005.01.FRA.fmx4"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2022_238_R_0003.FRA.fmx4"/>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-09-15T08:59:16.854+02:00</j.3:lastModificationDate>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-09-15T08:59:16.854+02:00</j.3:creationDate>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/b367707b-34bc-11ed-8b77-01aa75ed71a1.0001.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2022_238_R.FRA.pdfa2a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+</rdf:RDF>

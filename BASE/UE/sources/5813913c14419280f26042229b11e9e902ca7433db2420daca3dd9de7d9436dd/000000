@@ -1,0 +1,1287 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:j.0="http://publications.europa.eu/ontology/cdm#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:j.1="http://www.w3.org/2004/02/skos/core#"
+    xmlns:j.2="http://publications.europa.eu/ontology/annotation#"
+    xmlns:j.3="http://publications.europa.eu/ontology/cdm/cmr#" > 
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type/CORRIGENDUM">
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/resource-type"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/fd_030"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource-type"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_decoding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/resource-type/"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_type_act"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.03/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.03"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.03"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.xhtml.C_2017313EN.01000501.doc.html"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.pdfa1a">
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:pages_total>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.SPA.pdfa1a"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.SPA.pdfa1a"/>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_last>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_print_pages_total>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_pages_total>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_last>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_last>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02/DOC_2">
+    <j.0:identifier>DOC_2</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_2</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.fmx4.C_2017313LT.01000501.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.03">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.03/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.243+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.xhtml"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02/DOC_2"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.fmx4"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02/DOC_2"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E349">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.01">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.01/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016ME%2FTXT">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A0">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F07"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>EL</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.fmx4.C_2017313EN.01000501.doc.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXT"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>BG, ES, EL, EN, LT, NL, PT</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.01/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.01"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.01"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.pdfa1a.c_31320170921en00050005.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">por</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">pt</j.3:lang>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016EN02">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.fmx4.C_2017313LT.01000501.doc.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.pdfa1a">
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.LIT.pdfa1a"/>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</j.0:pages_total>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0006</j.0:manifestation_print_page_last>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.LIT.pdfa1a"/>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0006</j.0:manifestation_official-journal_part_page_last>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0006</j.0:page_last>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</j.0:manifestation_print_pages_total>
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</j.0:manifestation_official-journal_part_pages_total>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT">
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.xhtml"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/LIT"/>
+    <j.0:expression_title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Europos Sąjungos sutarties ir Sutarties dėl Europos Sąjungos veikimo suvestinių redakcijų klaidų ištaisymas (OL C 202, 2016 6 7)</j.0:expression_title>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.pdfa1a"/>
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/LIT"/>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Europos Sąjungos sutarties ir Sutarties dėl Europos Sąjungos veikimo suvestinių redakcijų klaidų ištaisymas (OL C 202, 2016 6 7)</j.0:title>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.fmx4"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.01">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.01/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02/DOC_1"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02/DOC_2"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.fmx4"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02/DOC_2"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F06"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>ES, PT</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.fmx4">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A3">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F05"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>BG</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_print_pages_total>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_pages_total>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:pages_total>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.POR.pdfa1a"/>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_last>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_last>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_last>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.POR.pdfa1a"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.03/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.03"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.03"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.xhtml.C_2017313EL.01000501.doc.html"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXT">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD">
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/NLD"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rectificatie van de geconsolideerde versie van het Verdrag betreffende de Europese Unie en het Verdrag betreffende de werking van de Europese Unie (PB C 202 van 7.6.2016)</j.0:title>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.fmx4"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/NLD"/>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.xhtml"/>
+    <j.0:expression_title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rectificatie van de geconsolideerde versie van het Verdrag betreffende de Europese Unie en het Verdrag betreffende de werking van de Europese Unie (PB C 202 van 7.6.2016)</j.0:expression_title>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.pdfa1a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R.SPA.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/BUL">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02/DOC_2">
+    <j.0:identifier>DOC_2</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_2</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.fmx4.C_2017313EN.01000501.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A4">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F07"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>EL</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.01/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.01"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.01"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.pdfa1a.c_31320170921el00050005.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">nld</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">nl</j.3:lang>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.03">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.03/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.xhtml"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F06">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.xhtml">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R.LIT.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02/DOC_2">
+    <j.0:identifier>DOC_2</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_2</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.fmx4.C_2017313PT.01000501.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.03/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.03"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.03"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.xhtml.C_2017313NL.01000501.doc.html"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A5">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F05"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>BG</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.01/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.01"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.01"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.pdfa1a.c_31320170921bg00050005.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02/DOC_1"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02/DOC_2"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.fmx4"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02/DOC_2"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.01">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.01/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F06">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A6">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F04"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>EN</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.fmx4.C_2017313BG.01000501.doc.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.pdfa1a">
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_pages_total>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_print_pages_total>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_last>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:pages_total>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.BUL.pdfa1a"/>
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.BUL.pdfa1a"/>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_last>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_last>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F07">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#official-journal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#publication_general"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.fmx4.C_2017313PT.01000501.doc.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.01/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.01"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.01"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.pdfa1a.c_31320170921lt00050006.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/corporate-body/EUMS">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#agent"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#institution"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/corporate-body"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.xhtml">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/authority/resource-type/CORRIGENDUM"/>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F05"/>
+    <j.0:id_sector rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:id_sector>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/POR"/>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXT"/>
+    <j.0:resource_legal_codified_version rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:resource_legal_codified_version>
+    <j.0:work_has_resource-type rdf:resource="http://publications.europa.eu/resource/authority/resource-type/TREATY"/>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F07"/>
+    <j.0:signatory_name2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">néant</j.0:signatory_name2>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/BUL"/>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.0:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-09-21</j.0:date_document>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F07"/>
+    <j.0:resource_legal_id_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12016E/TXTR(05)</j.0:resource_legal_id_celex>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016EN02"/>
+    <j.0:resource_legal_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">E</j.0:resource_legal_type>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12016E/TXTR(05)</j.0:identifier>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/ELL"/>
+    <j.0:published_in rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R"/>
+    <j.0:work_version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.15</j.0:work_version>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016EN02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <j.0:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-09-21</j.0:date>
+    <j.0:work_date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-09-21</j.0:work_date_document>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F06"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/treaty/tfeu_2016/corrigendum/2017-09-21/oj</j.0:identifier>
+    <j.0:date_creation_legacy rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-09-21</j.0:date_creation_legacy>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F06"/>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016ME%2FTXT"/>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F05"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oj:JOC_2017_313_R_0005</j.0:identifier>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F05"/>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.0:resource_legal_signatory_name2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">néant</j.0:resource_legal_signatory_name2>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/authority/resource-type/TREATY"/>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F04"/>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/LIT"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#treaty"/>
+    <j.0:codified_version rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:codified_version>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F04"/>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oj:JOC_2017_313_R_0005</j.0:id_document>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+    <j.0:manuscript_ref rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SN 3689 2017 INIT</j.0:manuscript_ref>
+    <j.0:resource_legal_sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">5</j.0:resource_legal_sequence>
+    <j.0:sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">5</j.0:sequence>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/BUL"/>
+    <j.0:created_by rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/EUMS"/>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:12016E/TXTR(05)</j.0:id_document>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016ME%2FTXT"/>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/NLD"/>
+    <j.0:work_date_creation_legacy rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-09-21</j.0:work_date_creation_legacy>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016E349"/>
+    <j.0:resource_legal_demed_reference rdf:datatype="http://www.w3.org/2001/XMLSchema#string">148007</j.0:resource_legal_demed_reference>
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:12016E/TXTR(05)</j.0:work_id_document>
+    <j.0:resource_legal_published_in_official-journal rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R"/>
+    <j.0:resource_legal_eli rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/treaty/tfeu_2016/corrigendum/2017-09-21/oj</j.0:resource_legal_eli>
+    <j.0:treaty_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tfeu_2016</j.0:treaty_name>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXT"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">celex:12016E/TXTR(05)</j.0:identifier>
+    <j.0:resource_legal_id_sector rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:resource_legal_id_sector>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">E</j.0:type>
+    <j.0:number_corrigendum rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">5</j.0:number_corrigendum>
+    <j.0:resource_legal_manuscript_ref rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SN 3689 2017 INIT</j.0:resource_legal_manuscript_ref>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F06"/>
+    <j.0:id_celex rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12016E/TXTR(05)</j.0:id_celex>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/BUL"/>
+    <j.0:work_created_by_agent rdf:resource="http://publications.europa.eu/resource/authority/corporate-body/EUMS"/>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F06"/>
+    <j.0:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">immc:SN 3689 2017 INIT</j.0:identifier>
+    <j.0:work_has_resource-type rdf:resource="http://publications.europa.eu/resource/authority/resource-type/CORRIGENDUM"/>
+    <j.0:eea rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:eea>
+    <j.0:eli rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://data.europa.eu/eli/treaty/tfeu_2016/corrigendum/2017-09-21/oj</j.0:eli>
+    <j.0:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.15</j.0:version>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/ELL"/>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/NLD"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/NLD"/>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/LIT"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/ELL"/>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F07"/>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E349"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/LIT"/>
+    <j.0:resource_legal_eea rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</j.0:resource_legal_eea>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/POR"/>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F07"/>
+    <j.0:demed_reference rdf:datatype="http://www.w3.org/2001/XMLSchema#string">148007</j.0:demed_reference>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F04"/>
+    <j.0:resource_legal_number_corrigendum rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">5</j.0:resource_legal_number_corrigendum>
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oj:JOC_2017_313_R_0005</j.0:work_id_document>
+    <j.0:resource_legal_corrects_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F04"/>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.0:work_id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">immc:SN 3689 2017 INIT</j.0:work_id_document>
+    <j.0:resource_legal_uses_originally_language rdf:resource="http://publications.europa.eu/resource/authority/language/POR"/>
+    <j.0:id_document rdf:datatype="http://www.w3.org/2001/XMLSchema#string">immc:SN 3689 2017 INIT</j.0:id_document>
+    <j.0:work_has_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.0:uses_originally rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <j.0:corrects rdf:resource="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F05"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.01">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.01/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F07">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02/DOC_1"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02/DOC_2"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.243+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.fmx4"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02/DOC_2"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R.ENG.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.pdfa1a">
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_last>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.NLD.pdfa1a"/>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_print_pages_total>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_last>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:pages_total>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_last>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.NLD.pdfa1a"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_pages_total>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02/DOC_2">
+    <j.0:identifier>DOC_2</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_2</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.fmx4.C_2017313BG.01000501.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.03">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.03/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.xhtml"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.01/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.01"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.01"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.pdfa1a.c_31320170921es00050005.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL">
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/BUL"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.pdfa1a"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.fmx4"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/BUL"/>
+    <j.0:expression_title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Поправка на консолидираните текстове на Договора за Европейския съюз и на Договора за функционирането на Европейския съюз (ОВ C 202, 7.6.2016 г.)</j.0:expression_title>
+    <j.0:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Поправка на консолидираните текстове на Договора за Европейския съюз и на Договора за функционирането на Европейския съюз (ОВ C 202, 7.6.2016 г.)</j.0:title>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.xhtml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">spa</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">es</j.3:lang>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A7">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016ME%2FTXT"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>BG, ES, EL, EN, LT, NL, PT</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/SPA">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/ENG">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F04">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A8">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXT"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>BG, ES, EL, EN, PT</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">bul</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">bg</j.3:lang>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.xhtml">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/ELL">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/POR">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F04">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.03">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.03/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.243+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.xhtml"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL">
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/ELL"/>
+    <j.0:expression_title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Διορθωτικό στην ενοποιημένη απόδοση της Συνθήκης για την Ευρωπαϊκή Ένωση και της Συνθήκης για τη λειτουργία της Ευρωπαϊκής Ένωσης (ΕΕ C 202 της 7.6.2016)</j.0:expression_title>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.fmx4"/>
+    <j.0:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Διορθωτικό στην ενοποιημένη απόδοση της Συνθήκης για την Ευρωπαϊκή Ένωση και της Συνθήκης για τη λειτουργία της Ευρωπαϊκής Ένωσης (ΕΕ C 202 της 7.6.2016)</j.0:title>
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/ELL"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.pdfa1a"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.xhtml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02/DOC_2">
+    <j.0:identifier>DOC_2</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_2</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.fmx4.C_2017313ES.01000501.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02/DOC_1"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02/DOC_2"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.fmx4"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02/DOC_2"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.01">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.01/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016M%2FPRO%2F05">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02/DOC_1"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02/DOC_2"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.fmx4"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02/DOC_2"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.01/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.01"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.01"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.pdfa1a.c_31320170921pt00050005.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.03/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.03"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0006.03"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.xhtml.C_2017313PT.01000501.doc.html"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A9">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016EN02"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>LT</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.fmx4">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.pdfa1a">
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_last>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_last>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_print_pages_total>
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.ENG.pdfa1a"/>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.ENG.pdfa1a"/>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:pages_total>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_last>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_pages_total>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.xhtml">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F05">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#work"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.03">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.03/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.xhtml"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R.NLD.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.fmx4.C_2017313ES.01000501.doc.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.01">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.01/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA">
+    <j.0:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Corrección de errores de las versiones consolidadas del Tratado de la Unión Europea y del Tratado de Funcionamiento de la Unión Europea (DO C 202 de 7.6.2016)</j.0:title>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.pdfa1a"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.fmx4"/>
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.xhtml"/>
+    <j.0:expression_title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Corrección de errores de las versiones consolidadas del Tratado de la Unión Europea y del Tratado de Funcionamiento de la Unión Europea (DO C 202 de 7.6.2016)</j.0:expression_title>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.fmx4">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG">
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.fmx4"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.xhtml"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.pdfa1a"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Corrigendum to consolidated versions of the Treaty on European Union and the Treaty on the Functioning of the European Union (OJ C 202, 7.6.2016)</j.0:title>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <j.0:expression_title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Corrigendum to consolidated versions of the Treaty on European Union and the Treaty on the Functioning of the European Union (OJ C 202, 7.6.2016)</j.0:expression_title>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">eng</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">en</j.3:lang>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.01">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.01/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.243+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.01/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A10">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F06"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>ES, PT</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R.BUL.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/LIT">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.xhtml">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.fmx4">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.pdfa1a">
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_pages_total>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_first>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_last>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_print_pages_total>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:is_corrigendum_printer>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.ELL.pdfa1a"/>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_first>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:page_last>
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_official-journal_part_page_last>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOC_2017_313_R.ELL.pdfa1a"/>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0005</j.0:manifestation_print_page_first>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:pages_total>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0</j.0:section_oj>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A11">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016E349"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>NL</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R.ELL.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.01/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.01"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.01"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/pdf</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.pdfa1a.c_31320170921nl00050005.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.fmx4.C_2017313NL.01000501.doc.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.03">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.03/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.xhtml"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0003.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.03/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.03"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0001.03"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.xhtml.C_2017313BG.01000501.doc.html"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG.xhtml">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ENG"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02/DOC_2">
+    <j.0:identifier>DOC_2</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_2</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.fmx4.C_2017313EL.01000501.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">lit</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">lt</j.3:lang>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02/DOC_2"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.243+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.fmx4"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02/DOC_2"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.02/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.03/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.03"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0004.03"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.xhtml.C_2017313LT.01000501.doc.html"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">ell</j.3:lang>
+    <j.3:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">el</j.3:lang>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.238+02:00</j.3:lastModificationDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL.fmx4">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.BUL"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A12">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#date_document"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#date"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#work_date_document"/>
+    <owl:annotatedTarget rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2017-09-21</owl:annotatedTarget>
+    <j.2:comment_on_date>{DATPUB|http://publications.europa.eu/resource/authority/fd_365/DATPUB}</j.2:comment_on_date>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.03">
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.03/DOC_1"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:20.239+02:00</j.3:lastModificationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.xhtml"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.03/DOC_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT.fmx4">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.LIT"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.fmx4">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fmx4</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR">
+    <j.0:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Retificação às versões consolidadas do Tratado da União Europeia e do Tratado sobre o Funcionamento da União Europeia (JO C 202 de 7.6.2016)</j.0:title>
+    <j.0:expression_title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Retificação às versões consolidadas do Tratado da União Europeia e do Tratado sobre o Funcionamento da União Europeia (JO C 202 de 7.6.2016)</j.0:expression_title>
+    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/POR"/>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.fmx4"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
+    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/POR"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.pdfa1a"/>
+    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.POR.xhtml"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02/DOC_2">
+    <j.0:identifier>DOC_2</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0005.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_2</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD.fmx4.C_2017313NL.01000501.xml"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A13">
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#corrects"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:annotatedProperty rdf:resource="http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal"/>
+    <owl:annotatedTarget rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FPRO%2F04"/>
+    <j.2:type_of_link_target>MS</j.2:type_of_link_target>
+    <j.2:language_list>EN</j.2:language_list>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.xhtml">
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:type>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL"/>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xhtml</j.0:manifestation_type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOC_2017_313_R.POR.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1">
+    <j.3:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-04-03T02:29:11.693+02:00</j.3:lastModificationDate>
+    <j.3:creationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-10-09T10:05:23.242+02:00</j.3:creationDate>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/eli/treaty/tfeu_2016/corrigendum/2017-09-21/oj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/resource-type/TREATY">
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/resource-type"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#concept_decoding"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#resource-type"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/resource-type/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/NLD">
+    <j.0:language_used_originally_by_resource_legal rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29"/>
+    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.NLD"/>
+    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.03/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.03"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0007.03"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xhtml+xml</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.SPA.xhtml.C_2017313ES.01000501.doc.html"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02/DOC_1">
+    <j.0:identifier>DOC_1</j.0:identifier>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/9860b2b1-acc8-11e7-837e-01aa75ed71a1.0002.02"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.3:manifestationMimeType>application/xml;type=fmx4</j.3:manifestationMimeType>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/12016E%2FTXTR%2805%29.ELL.fmx4.C_2017313EL.01000501.doc.xml"/>
+  </rdf:Description>
+</rdf:RDF>

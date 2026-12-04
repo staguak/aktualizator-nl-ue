@@ -1,0 +1,1374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<searchRetrieveResponse xmlns="http://docs.oasis-open.org/ns/search-ws/sruResponse"
+                        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                        xsi:schemaLocation="http://docs.oasis-open.org/ns/search-ws/sruResponse http://docs.oasis-open.org/search-ws/searchRetrieve/v1.0/os/schemas/sruResponse.xsd">
+   <version>2.0</version>
+   <numberOfRecords>31</numberOfRecords>
+   <records>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2002-01-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2002-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2002-09-10</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2002-01-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2002-01-01_0/xml/BWBR0007687_2002-01-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>1</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2002-09-11/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2002-09-11</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2002-12-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2002-09-11</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2002-09-11_0/xml/BWBR0007687_2002-09-11_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>2</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2003-01-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2003-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2003-01-29</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2003-01-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2003-01-01_0/xml/BWBR0007687_2003-01-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>3</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2003-01-30/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2003-01-30</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2003-02-04</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2003-01-30</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2003-01-30_0/xml/BWBR0007687_2003-01-30_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>4</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2003-02-05/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2003-02-05</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2003-02-20</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2003-02-05</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2003-02-05_0/xml/BWBR0007687_2003-02-05_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>5</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2003-02-21/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2003-02-21</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2004-09-30</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2003-02-21</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2003-02-21_0/xml/BWBR0007687_2003-02-21_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>6</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2004-10-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2004-10-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2004-12-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2004-10-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2004-10-01_0/xml/BWBR0007687_2004-10-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>7</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2005-01-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2005-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2005-06-21</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2004-10-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>2005-09-13</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2005-01-01_0/xml/BWBR0007687_2005-01-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>8</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2005-01-01/1</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2005-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2005-06-21</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2005-09-14</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2005-01-01_1/xml/BWBR0007687_2005-01-01_1.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>9</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2005-06-22/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2005-06-22</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2005-09-13</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2005-06-22</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>2005-09-13</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2005-06-22_0/xml/BWBR0007687_2005-06-22_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>10</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2005-06-22/1</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2005-06-22</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2005-09-13</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2005-09-14</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2005-06-22_1/xml/BWBR0007687_2005-06-22_1.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>11</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2005-09-14/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2005-09-14</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2005-12-06</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2005-09-14</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2005-09-14_0/xml/BWBR0007687_2005-09-14_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>12</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2005-12-07/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2005-12-07</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2006-05-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2005-12-07</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2005-12-07_0/xml/BWBR0007687_2005-12-07_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>13</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2006-06-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2006-06-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2007-03-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2006-06-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2006-06-01_0/xml/BWBR0007687_2006-06-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>14</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2007-04-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2007-04-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2007-12-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2007-04-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2007-04-01_0/xml/BWBR0007687_2007-04-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>15</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2008-01-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2008-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2009-06-30</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2008-01-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2008-01-01_0/xml/BWBR0007687_2008-01-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>16</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2009-07-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2009-07-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2009-07-02</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2009-07-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2009-07-01_0/xml/BWBR0007687_2009-07-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>17</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2009-07-03/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2009-07-03</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2009-07-29</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2009-07-03</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2009-07-03_0/xml/BWBR0007687_2009-07-03_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>18</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2009-07-30/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2009-07-30</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2009-07-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2009-07-30</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2009-07-30_0/xml/BWBR0007687_2009-07-30_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>19</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2009-08-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2009-08-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2010-09-30</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2009-08-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2009-08-01_0/xml/BWBR0007687_2009-08-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>20</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2010-10-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2010-10-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2012-12-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2010-10-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2010-10-01_0/xml/BWBR0007687_2010-10-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>21</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2013-01-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2013-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2013-08-19</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2013-01-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2013-01-01_0/xml/BWBR0007687_2013-01-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>22</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2013-08-20/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2013-08-20</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2014-12-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2013-08-20</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2013-08-20_0/xml/BWBR0007687_2013-08-20_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>23</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2015-01-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2015-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2015-02-28</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2015-01-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2015-01-01_0/xml/BWBR0007687_2015-01-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>24</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2015-03-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2015-03-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2015-06-30</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2015-03-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2015-03-01_0/xml/BWBR0007687_2015-03-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>25</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-07-03</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2015-07-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2015-07-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2015-11-30</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2015-07-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2015-07-01_0/xml/BWBR0007687_2015-07-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>26</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2015-12-01</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2015-12-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2015-12-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2016-12-30</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2015-12-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2015-12-01_0/xml/BWBR0007687_2015-12-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>27</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2016-12-31</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2016-12-31/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2016-12-31</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2018-09-30</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2016-12-31</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2016-12-31_0/xml/BWBR0007687_2016-12-31_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>28</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2018-10-01</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2018-10-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2018-10-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2018-11-13</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2018-10-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2018-10-01_0/xml/BWBR0007687_2018-10-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>29</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2018-11-15</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2018-11-14/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2018-11-14</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>2023-12-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2018-11-14</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2018-11-14_0/xml/BWBR0007687_2018-11-14_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>30</recordPosition>
+      </record>
+      <record>
+         <recordSchema>http://standaarden.overheid.nl/sru/</recordSchema>
+         <recordPacking>xml</recordPacking>
+         <recordData>
+            <gzd xmlns="http://standaarden.overheid.nl/sru"
+                 xmlns:dcterms="http://purl.org/dc/terms/"
+                 xmlns:overheid="http://standaarden.overheid.nl/owms/terms/"
+                 xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/"
+                 xsi:schemaLocation="http://standaarden.overheid.nl/sru https://standaarden.overheid.nl/sru/gzd.xsd">
+               <originalData>
+                  <overheidbwb:meta>
+                     <owmskern>
+                        <dcterms:identifier>BWBR0007687</dcterms:identifier>
+                        <dcterms:title>Arbeidstijdenbesluit</dcterms:title>
+                        <dcterms:type>AMvB</dcterms:type>
+                        <dcterms:language>nl</dcterms:language>
+                        <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+                        <dcterms:creator>Ministerie van Binnenlandse Zaken en Koninkrijksrelaties</dcterms:creator>
+                        <dcterms:modified>2024-02-16</dcterms:modified>
+                     </owmskern>
+                     <owmsmantel>
+                        <dcterms:created>2024-01-01</dcterms:created>
+                     </owmsmantel>
+                     <bwbipm>
+                        <overheidbwb:toestand>http://wetten.overheid.nl/id/BWBR0007687/2024-01-01/0</overheidbwb:toestand>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht en sociaal-zekerheidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:rechtsgebied>Arbeidsrecht</overheidbwb:rechtsgebied>
+                        <overheidbwb:overheidsdomein>Werk- en loopbaan</overheidbwb:overheidsdomein>
+                        <overheidbwb:geldigheidsperiode_startdatum>2024-01-01</overheidbwb:geldigheidsperiode_startdatum>
+                        <overheidbwb:geldigheidsperiode_einddatum>9999-12-31</overheidbwb:geldigheidsperiode_einddatum>
+                        <overheidbwb:zichtperiode_startdatum>2024-01-01</overheidbwb:zichtperiode_startdatum>
+                        <overheidbwb:zichtperiode_einddatum>9999-12-31</overheidbwb:zichtperiode_einddatum>
+                     </bwbipm>
+                  </overheidbwb:meta>
+               </originalData>
+               <enrichedData>
+                  <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/2024-01-01_0/xml/BWBR0007687_2024-01-01_0.xml</overheidbwb:locatie_toestand>
+                  <overheidbwb:locatie_wti>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/BWBR0007687.WTI</overheidbwb:locatie_wti>
+                  <overheidbwb:locatie_manifest>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007687/manifest.xml</overheidbwb:locatie_manifest>
+               </enrichedData>
+            </gzd>
+         </recordData>
+         <recordPosition>31</recordPosition>
+      </record>
+   </records>
+</searchRetrieveResponse>
+

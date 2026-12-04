@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0036594/2020-07-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0036594" inwerkingtreding="2020-07-01"><bwb-inputbestand>BWBR0036594_2020-01-01_0</bwb-inputbestand><bwb-wijzigingen/><redactionele-correcties><redactionele-correctie label-id="13119934" oud-revisie-id="37987231" nieuw-revisie-id="38674321"/><redactionele-correctie label-id="13119934" oud-revisie-id="38674321" nieuw-revisie-id="38709681"/><redactionele-correctie label-id="13119934" oud-revisie-id="38709681" nieuw-revisie-id="41483481"/><redactionele-correctie label-id="13119944" oud-revisie-id="32198711" nieuw-revisie-id="41483491"/><redactionele-correctie label-id="13119954" oud-revisie-id="32198721" nieuw-revisie-id="41483501"/></redactionele-correcties><wetgeving dtdversie="2.0" soort="AMvB" stam-id="13151373" versie-id="22416892" id="C32166441" label-id="13120004" inwerkingtredingsdatum="2015-07-01">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="13151403" versie-id="22416772" id="C32166321" label-id="13119884" inwerking="2015-07-01" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">Besluit van 23 april 2015, houdende regels met betrekking tot de voorwaarden waaronder kosten in mindering gebracht mogen worden op de transitievergoeding (Besluit voorwaarden in mindering brengen kosten op transitievergoeding)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="13151413" versie-id="22416782" id="C32166331" label-id="13119894" inwerking="2015-07-01" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11">Besluit voorwaarden in mindering brengen kosten op transitievergoeding<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="13151423" versie-id="22416792" id="C32166341" label-id="13119904" inwerking="2015-07-01" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <wij>Wij Willem-Alexander, bij de gratie Gods, Koning der Nederlanden, Prins van Oranje-Nassau, enz. enz. enz.</wij>
+  <considerans>
+    <considerans.al bevat="voordracht">Op de voordracht van Onze Minister van Sociale Zaken en Werkgelegenheid van 2 februari 2015, nr. 2015-0000017190;</considerans.al>
+    <considerans.al bevat="grondslag">Gelet op <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2702445" bwb-id="BWBR0005290">artikel 673, zesde lid, van Boek 7 van het Burgerlijk Wetboek</extref>;</considerans.al>
+    <considerans.al bevat="gehoord">De Afdeling advisering van de Raad van State gehoord (advies van 12 maart 2015, No.W12.15.0020/III);</considerans.al>
+    <considerans.al bevat="gezien">Gezien het nader rapport van Onze Minister van Sociale Zaken en Werkgelegenheid van 21 april 2015, nr. 2015-0000102258;</considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Hebben goedgevonden en verstaan:</al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <artikel bwb-ng-variabel-deel="/Artikel1" stam-id="13151433" versie-id="22419762" id="C32198681" label-id="13119914" inwerking="2020-01-01" label="Artikel 1" bron="Stb.2015-171" effect="wijziging" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+    <titel status="officieel">Begripsbepaling</titel>
+  </kop>
+  <al>Voor de toepassing van dit besluit wordt verstaan onder:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="ongemarkeerd">
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>
+        <nadruk type="cur">transitievergoeding:</nadruk> de transitievergoeding, bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2702446" bwb-id="BWBR0005290">artikel 673 van Boek 7 van het Burgerlijk Wetboek</extref>;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=1&amp;o=a&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeelb_1">
+      <li.nr>b.</li.nr>
+      <al>
+        <nadruk type="cur">transitiekosten:</nadruk> de kosten, bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2702448" bwb-id="BWBR0005290">artikel 673, zesde lid, onderdeel a, van Boek 7 van het Burgerlijk Wetboek</extref>;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=1&amp;o=b&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=b"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeelb_2">
+      <li.nr>b.</li.nr>
+      <al>
+        <nadruk type="cur">inzetbaarheidskosten:</nadruk> de kosten, bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2702449" bwb-id="BWBR0005290">artikel 673, zesde lid, onderdeel b, van Boek 7 van het Burgerlijk Wetboek</extref>.</al>
+    </li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-01-01">01-01-2020</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=1&amp;g=2020-07-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=1&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=1"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2" stam-id="13151443" versie-id="22416812" id="C32198691" label-id="13119924" inwerking="2015-07-01" label="Artikel 2" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2</nr>
+    <titel status="officieel">Voorwaarden voor het in mindering brengen van transitie- en inzetbaarheidskosten</titel>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid1" label-id="13119924L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Transitiekosten en inzetbaarheidskosten kunnen in mindering gebracht worden op de transitievergoeding, indien deze kosten:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>zijn gemaakt nadat deze kosten zijn gespecificeerd en schriftelijk meegedeeld aan de werknemer;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=a&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>zijn gemaakt nadat de werknemer schriftelijk heeft ingestemd met het in mindering brengen van de gespecificeerde kosten;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=b&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>door de werkgever die de transitievergoeding verschuldigd is zijn gemaakt ten behoeve van de werknemer aan wie de transitievergoeding verschuldigd is;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=c&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=c"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeeld">
+        <li.nr>d.</li.nr>
+        <al>niet het loon van de werknemer betreffen;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=d&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=d"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeele">
+        <li.nr>e.</li.nr>
+        <al>in een redelijke verhouding staan tot het doel waarvoor deze kosten zijn gemaakt;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=e&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=e"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelf">
+        <li.nr>f.</li.nr>
+        <al>zijn of worden gemaakt tijdens of na de periode waarover de transitievergoeding wordt berekend;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=f&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=f"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelg">
+        <li.nr>g.</li.nr>
+        <al>niet op een derde kunnen worden verhaald; en</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=g&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=g"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelh">
+        <li.nr>h.</li.nr>
+        <al>niet op de werknemer kunnen worden verhaald.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;o=h&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=h"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=1&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid2" label-id="13119924L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het eerste lid, onderdeel b, is niet van toepassing, indien de werkgever gehouden is de kosten te maken op grond van afspraken tussen de werkgever of verenigingen van werkgevers en werknemers of verenigingen van werknemers.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;lid=2&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=2&amp;g=2020-07-01" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=2"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel3" stam-id="13151453" versie-id="26810172" id="C41483481" label-id="13119934" inwerking="2020-07-01" label="Artikel 3" bron="Stb.2020-188" effect="wijziging" ondertekening_bron="2020-06-11" publicatie_bron="2020-06-23" publicatie_iwt="2020-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">3</nr>
+    <titel status="officieel">Aanvullende voorwaarden inzetbaarheidskosten</titel>
+  </kop>
+  <al>Inzetbaarheidskosten kunnen in mindering worden gebracht op de transitievergoeding, indien deze kosten:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Artikel3/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>zijn gemaakt voor activiteiten met als doel de inzetbaarheid van de werknemer binnen dan wel buiten de organisatie van de werkgever te bevorderen, tenzij:</al>
+      <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+        <li bwb-ng-variabel-deel="/Artikel3/Onderdeela/Onderdeel1">
+          <li.nr>1°.</li.nr>
+          <al>de verworven kennis en vaardigheden in overwegende mate zijn aangewend om de functie die de werknemer bij aanvang van de activiteiten verrichtte uit te oefenen; of</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=3&amp;o=a&amp;o=1&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=1"/></jcis></meta-data></li>
+        <li bwb-ng-variabel-deel="/Artikel3/Onderdeela/Onderdeel2">
+          <li.nr>2°.</li.nr>
+          <al>zij verband houden met re-integratieverplichtingen als bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=658a" label-id="2930724" verwijzing-id="3006975" bwb-id="BWBR0005290">artikel 658a, tweede lid, van Boek 7 van het Burgerlijk Wetboek</extref> dan wel herplaatsing als bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=669" label-id="2914224" verwijzing-id="3006976" bwb-id="BWBR0005290">artikel 669, eerste lid, van Boek 7 van het Burgerlijk Wetboek;</extref> en</al>
+        <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=3&amp;o=a&amp;o=2&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=2"/></jcis></meta-data></li>
+      </lijst>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=3&amp;o=a&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Artikel3/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>zijn gemaakt in de periode van vijf jaar voorafgaand aan de dag waarop de transitievergoeding is verschuldigd, tenzij werkgever en werknemer schriftelijk anders zijn overeengekomen.</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=3&amp;o=b&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=b"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-188"><publicatiejaar>2020</publicatiejaar><publicatienr>188</publicatienr><uitgiftedatum isodatum="2020-06-23">23-06-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-06-11">11-06-2020</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-188"><publicatiejaar>2020</publicatiejaar><publicatienr>188</publicatienr><uitgiftedatum isodatum="2020-06-23">23-06-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-06-11">11-06-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-07-01">01-07-2020</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=3&amp;g=2020-07-01" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=3&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=3"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel4" stam-id="13151463" versie-id="22416832" id="C41483491" label-id="13119944" inwerking="2015-07-01" label="Artikel 4" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">4</nr>
+    <titel status="officieel">Arbeidsovereenkomst omwille van opleiding</titel>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid1" label-id="13119944L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Inzetbaarheidskosten in verband met een opleiding als bedoeld in het tweede lid, kunnen alleen in mindering worden gebracht op de transitievergoeding, indien de arbeidsovereenkomst is aangegaan om de werknemer in de gelegenheid te stellen die opleiding te volgen en na afronding van die opleiding, of na tussentijdse beëindiging daarvan, niet, of met een tussenpoos van meer dan zes maanden, wordt voortgezet.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;lid=1&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid2" label-id="13119944L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>In het eerste lid wordt onder opleiding verstaan:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel4/Lid2/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>een opleiding in het kader van een beroepsbegeleidende leerweg als bedoeld in <extref doc="jci1.3:c:BWBR0007625&amp;artikel=7.2.2" label-id="2472234" verwijzing-id="2702454" bwb-id="BWBR0007625">artikel 7.2.2 van de Wet educatie en beroepsonderwijs</extref>;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;lid=2&amp;o=a&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel4/Lid2/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>een duale opleiding als bedoeld in <extref doc="jci1.3:c:BWBR0005682&amp;artikel=7.7" label-id="2881234" verwijzing-id="2702450" bwb-id="BWBR0005682">artikel 7.7 van de Wet op het hoger onderwijs en wetenschappelijk onderzoek</extref>; of</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;lid=2&amp;o=b&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel4/Lid2/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>een opleiding die uitsluitend kan worden gevolgd als een arbeidsovereenkomst is aangegaan.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;lid=2&amp;o=c&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;lid=2&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid3" label-id="13119944L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>De kosten, bedoeld in het eerste lid, kunnen alleen in mindering worden gebracht op het deel van de transitievergoeding, dat is opgebouwd in de periode waarin de opleiding werd gevolgd.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;lid=3&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel4/Lid4" label-id="13119944L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Op het in mindering brengen van de kosten, bedoeld in het eerste lid, zijn de <intref doc="jci1.3:c:BWBR0036594&amp;artikel=2&amp;z=2020-07-01&amp;g=2020-07-01" label-id="13119924" verwijzing-id="2702452" bwb-id="BWBR0036594" bwb-ng-variabel-deel="/Artikel2">artikelen 2, eerste lid, onderdelen a, b en g</intref>, en <intref doc="jci1.3:c:BWBR0036594&amp;artikel=3&amp;z=2020-07-01&amp;g=2020-07-01" label-id="13119934" verwijzing-id="2702453" bwb-id="BWBR0036594" bwb-ng-variabel-deel="/Artikel3">3</intref> niet van toepassing.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;lid=4&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=4&amp;g=2020-07-01" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=4"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel5" stam-id="13151473" versie-id="22416842" id="C41483501" label-id="13119954" inwerking="2015-07-01" label="Artikel 5" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5</nr>
+    <titel status="officieel">Aanvullende voorwaarde transitiekosten</titel>
+  </kop>
+  <al>Transitiekosten bestaande uit de kosten voor de werkgever verbonden aan het in acht nemen van een langere dan de wettelijke of eerder overeengekomen opzegtermijn, kunnen, in afwijking van <intref doc="jci1.3:c:BWBR0036594&amp;artikel=2&amp;z=2020-07-01&amp;g=2020-07-01" label-id="13119924" verwijzing-id="2702451" bwb-id="BWBR0036594" bwb-ng-variabel-deel="/Artikel2">artikel 2, eerste lid, onderdeel d</intref>, in mindering gebracht worden op de transitievergoeding, indien de werknemer gedurende deze termijn is vrijgesteld van het verrichten van arbeid.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=5&amp;g=2020-07-01" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=5&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=5"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel6" stam-id="13151483" versie-id="22416852" id="C32166401" label-id="13119964" inwerking="2015-07-01" label="Artikel 6" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6</nr>
+    <titel status="officieel">Wijziging Besluit verrekening kosten met transitievergoeding</titel>
+  </kop>
+  <al>
+    <redactie type="vervanging">Wijzigt dit besluit.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=6&amp;g=2020-07-01" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=6&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=6"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel7" stam-id="13151493" versie-id="22416862" id="C32198731" label-id="13119974" inwerking="2015-07-01" label="Artikel 7" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">7</nr>
+    <titel status="officieel">Citeertitel</titel>
+  </kop>
+  <al>Dit besluit wordt aangehaald als: Besluit voorwaarden in mindering brengen kosten op transitievergoeding.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=7&amp;g=2020-07-01" onderdeel="artikel=7" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=7&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=7" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=7"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel8" stam-id="13151503" versie-id="22416872" id="C32198741" label-id="13119984" inwerking="2015-07-01" label="Artikel 8" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">8</nr>
+    <titel status="officieel">Inwerkingtreding</titel>
+  </kop>
+  <al>Dit besluit treedt in werking met ingang van 1 juli 2015.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;artikel=8&amp;g=2020-07-01" onderdeel="artikel=8" korte-verwijzing="1.0:c:BWBR0036594&amp;artikel=8"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;artikel=8&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=8" korte-verwijzing="jci1.3:c:BWBR0036594&amp;artikel=8"/></jcis></meta-data></artikel>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="13151513" versie-id="22416882" id="C32166431" label-id="13119994" inwerking="2015-07-01" bron="Stb.2015-171" effect="nieuwe-regeling" ondertekening_bron="2015-04-23" publicatie_bron="2015-05-11" publicatie_iwt="2015-05-11" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen dat dit besluit met de daarbij behorende nota van toelichting in het Staatsblad zal worden geplaatst.</al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>Wassenaar</plaats>
+      <datum isodatum="2015-04-23">23 april 2015</datum>
+    </dagtekening>
+    <koning>Willem-Alexander</koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Minister van Sociale Zaken en Werkgelegenheid, </functie>
+    <naam>
+      <voornaam>L.F.</voornaam>
+      <achternaam>Asscher</achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="2015-05-11">de <nadruk type="cur">elfde</nadruk> mei 2015</datum>
+    <ondertekening>
+      <functie>De Minister van Veiligheid en Justitie, </functie>
+      <naam>
+        <voornaam>G.A. van der</voornaam>
+        <achternaam>Steur</achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2015-171"><publicatiejaar>2015</publicatiejaar><publicatienr>171</publicatienr><uitgiftedatum isodatum="2015-05-11">11-05-2015</uitgiftedatum><ondertekeningsdatum isodatum="2015-04-23">23-04-2015</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0036594&amp;g=2020-07-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0036594"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0036594&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0036594"/></jcis></meta-data></wetgeving></toestand>

@@ -1,0 +1,36 @@
+# CHARTER OF FUNDAMENTAL RIGHTS OF THE EUROPEAN UNION
+
+EU · 12012P/TXT · 12012P/TXT · EN
+
+Data dokumentu (work_date_document): 2012-10-26
+Data konsolidacji (CELEX): niepotwierdzona (unknown)
+Data publikacji (metadane publikacji): niepotwierdzona (unknown)
+
+Kontekst strukturalny: 26.10.2012 EN Official Journal of the European Union C 326/391 CHARTER OF FUNDAMENTAL RIGHTS OF THE EUROPEAN UNION 2012/C 326/02 PREAMBLE TITLE I DIGNITY TITLE II FREEDOMS TITLE III EQUALITY TITLE IV SOLIDARITY TITLE V CITIZENS' RIGHTS TITL → TITLE VI
+
+Źródło: https://publications.europa.eu/resource/cellar/20e2519e-c2d9-4b23-86ed-7b65a7dd81ec.0020.03/DOC_1
+
+<!-- legal-structure-v1 body -->
+<!-- legal-unit:lu_17532e936e23b66bd5a2df5bd5a76221 --><a id="lu_17532e936e23b66bd5a2df5bd5a76221"></a><!-- legal-unit:lu_462aad14df6e7d36b908fe412f29afd7 --><a id="lu_462aad14df6e7d36b908fe412f29afd7"></a><p id="d1e689-393-1" class="ti-section-1">TITLE VI</p><!-- /legal-unit:lu_462aad14df6e7d36b908fe412f29afd7 -->
+      <!-- legal-unit:lu_68f84ce329bb0a4ae4b3c6c754a23c19 --><a id="lu_68f84ce329bb0a4ae4b3c6c754a23c19"></a><p id="C_2012326EN.01039301-d-006" class="ti-section-2">
+         <span class="bold">JUSTICE</span>
+</p><!-- /legal-unit:lu_68f84ce329bb0a4ae4b3c6c754a23c19 -->
+      <!-- legal-unit:lu_9ebe137b0b380f0a3e8c9465362d0585 --><a id="lu_9ebe137b0b380f0a3e8c9465362d0585"></a><!-- legal-unit:lu_bb84a58e5a4f00401c12eebda551c3f7 --><a id="lu_bb84a58e5a4f00401c12eebda551c3f7"></a><p id="d1e697-393-1" class="ti-art">Article 47</p><!-- /legal-unit:lu_bb84a58e5a4f00401c12eebda551c3f7 -->
+      <!-- legal-unit:lu_70f48b114bbd760869f2d52c557d60cb --><a id="lu_70f48b114bbd760869f2d52c557d60cb"></a><p class="sti-art">Right to an effective remedy and to a fair trial</p><!-- /legal-unit:lu_70f48b114bbd760869f2d52c557d60cb -->
+      <!-- legal-unit:lu_88474329691e1b92e3774bb41494bbe6 --><a id="lu_88474329691e1b92e3774bb41494bbe6"></a><p class="normal">Everyone whose rights and freedoms guaranteed by the law of the Union are violated has the right to an effective remedy before a tribunal in compliance with the conditions laid down in this Article.</p><!-- /legal-unit:lu_88474329691e1b92e3774bb41494bbe6 -->
+      <!-- legal-unit:lu_554ca505ee4f25101abadbe0c3d5e290 --><a id="lu_554ca505ee4f25101abadbe0c3d5e290"></a><p class="normal">Everyone is entitled to a fair and public hearing within a reasonable time by an independent and impartial tribunal previously established by law. Everyone shall have the possibility of being advised, defended and represented.</p><!-- /legal-unit:lu_554ca505ee4f25101abadbe0c3d5e290 -->
+      <!-- legal-unit:lu_1ce06efdd6875def8ca29ff9608a6643 --><a id="lu_1ce06efdd6875def8ca29ff9608a6643"></a><p class="normal">Legal aid shall be made available to those who lack sufficient resources in so far as such aid is necessary to ensure effective access to justice.</p><!-- /legal-unit:lu_1ce06efdd6875def8ca29ff9608a6643 -->
+      <!-- /legal-unit:lu_9ebe137b0b380f0a3e8c9465362d0585 --><!-- legal-unit:lu_cf98fd2d2d491ea11f0dc0030dc74357 --><a id="lu_cf98fd2d2d491ea11f0dc0030dc74357"></a><!-- legal-unit:lu_7a293b5e8acdb67d00e11fe12ab15835 --><a id="lu_7a293b5e8acdb67d00e11fe12ab15835"></a><p id="d1e708-393-1" class="ti-art">Article 48</p><!-- /legal-unit:lu_7a293b5e8acdb67d00e11fe12ab15835 -->
+      <!-- legal-unit:lu_86d83b7a09a48300c0b2e0260f264d52 --><a id="lu_86d83b7a09a48300c0b2e0260f264d52"></a><p class="sti-art">Presumption of innocence and right of defence</p><!-- /legal-unit:lu_86d83b7a09a48300c0b2e0260f264d52 -->
+      <!-- legal-unit:lu_d92d1f6914502949d4764b9590ecb910 --><a id="lu_d92d1f6914502949d4764b9590ecb910"></a><p class="normal">1.   Everyone who has been charged shall be presumed innocent until proved guilty according to law.</p><!-- /legal-unit:lu_d92d1f6914502949d4764b9590ecb910 -->
+      <!-- legal-unit:lu_9d666d1ed0474f80f81dcf422f58b6fc --><a id="lu_9d666d1ed0474f80f81dcf422f58b6fc"></a><p class="normal">2.   Respect for the rights of the defence of anyone who has been charged shall be guaranteed.</p><!-- /legal-unit:lu_9d666d1ed0474f80f81dcf422f58b6fc -->
+      <!-- /legal-unit:lu_cf98fd2d2d491ea11f0dc0030dc74357 --><!-- legal-unit:lu_c7a690dd4348d648fda0428b0dbdb041 --><a id="lu_c7a690dd4348d648fda0428b0dbdb041"></a><!-- legal-unit:lu_7009ee37821f4a80ae3a53874ca32896 --><a id="lu_7009ee37821f4a80ae3a53874ca32896"></a><p id="d1e723-393-1" class="ti-art">Article 49</p><!-- /legal-unit:lu_7009ee37821f4a80ae3a53874ca32896 -->
+      <!-- legal-unit:lu_898fca8db456a8bf94a3e1da3844fb04 --><a id="lu_898fca8db456a8bf94a3e1da3844fb04"></a><p class="sti-art">Principles of legality and proportionality of criminal offences and penalties</p><!-- /legal-unit:lu_898fca8db456a8bf94a3e1da3844fb04 -->
+      <!-- legal-unit:lu_072e05689330908be78c96bd83852015 --><a id="lu_072e05689330908be78c96bd83852015"></a><p class="normal">1.   No one shall be held guilty of any criminal offence on account of any act or omission which did not constitute a criminal offence under national law or international law at the time when it was committed. Nor shall a heavier penalty be imposed than the one that was applicable at the time the criminal offence was committed. If, subsequent to the commission of a criminal offence, the law provides for a lighter penalty, that penalty shall be applicable.</p><!-- /legal-unit:lu_072e05689330908be78c96bd83852015 -->
+      <!-- legal-unit:lu_167790f37cd621b8e374a2972fe334e8 --><a id="lu_167790f37cd621b8e374a2972fe334e8"></a><p class="normal">2.   This Article shall not prejudice the trial and punishment of any person for any act or omission which, at the time when it was committed, was criminal according to the general principles recognised by the community of nations.</p><!-- /legal-unit:lu_167790f37cd621b8e374a2972fe334e8 -->
+      <!-- legal-unit:lu_0b91e1c95b3edadf129ccbbf2e0ddd1b --><a id="lu_0b91e1c95b3edadf129ccbbf2e0ddd1b"></a><p class="normal">3.   The severity of penalties must not be disproportionate to the criminal offence.</p><!-- /legal-unit:lu_0b91e1c95b3edadf129ccbbf2e0ddd1b -->
+      <!-- /legal-unit:lu_c7a690dd4348d648fda0428b0dbdb041 --><!-- legal-unit:lu_31b2b7121f67f57fe9765334e4403bc5 --><a id="lu_31b2b7121f67f57fe9765334e4403bc5"></a><!-- legal-unit:lu_492126ae3dcc7e04047cb7a9cc8c1b9f --><a id="lu_492126ae3dcc7e04047cb7a9cc8c1b9f"></a><p id="d1e743-393-1" class="ti-art">Article 50</p><!-- /legal-unit:lu_492126ae3dcc7e04047cb7a9cc8c1b9f -->
+      <!-- legal-unit:lu_147785e774ae6c4551b086f8044c02ae --><a id="lu_147785e774ae6c4551b086f8044c02ae"></a><p class="sti-art">Right not to be tried or punished twice in criminal proceedings for the same criminal offence</p><!-- /legal-unit:lu_147785e774ae6c4551b086f8044c02ae -->
+      <!-- legal-unit:lu_d1135cae254b461c72a308f2cd9b1b78 --><a id="lu_d1135cae254b461c72a308f2cd9b1b78"></a><p class="normal">No one shall be liable to be tried or punished again in criminal proceedings for an offence for which he or she has already been finally acquitted or convicted within the Union in accordance with the law.</p><!-- /legal-unit:lu_d1135cae254b461c72a308f2cd9b1b78 -->
+      <!-- /legal-unit:lu_31b2b7121f67f57fe9765334e4403bc5 --><!-- /legal-unit:lu_17532e936e23b66bd5a2df5bd5a76221 -->
+<!-- /legal-structure-v1 body -->

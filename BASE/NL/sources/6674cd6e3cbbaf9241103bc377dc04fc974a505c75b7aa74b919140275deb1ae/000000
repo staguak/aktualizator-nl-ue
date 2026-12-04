@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wetstechnische-informatie xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:overheid="http://standaarden.overheid.nl/owms/terms/" xmlns:owms="http://standaarden.overheid.nl/bwb/owms/" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-WTI/2016-1/xsd/wti_2016-1.xsd" bwb-id="BWBR0036594">
+  <algemene-informatie gegenereerd="2023-01-15T07:11:44">
+    <eerstverantwoordelijke>Sociale Zaken en Werkgelegenheid</eerstverantwoordelijke>
+    <citeertitel status="officieel">Besluit voorwaarden in mindering brengen kosten op transitievergoeding</citeertitel>
+    <citeertitels>
+      <citeertitel status="officieel" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">Besluit voorwaarden in mindering brengen kosten op transitievergoeding</citeertitel>
+    </citeertitels>
+    <soort-regeling>AMvB</soort-regeling>
+    <identificatienummer>BWBR0036594</identificatienummer>
+    <rechtsgebieden>
+      <rechtsgebied>
+        <hoofdgebied>Contracten, schade en aansprakelijkheid</hoofdgebied>
+        <specifiekgebied>Verbintenissenrecht</specifiekgebied>
+      </rechtsgebied>
+    </rechtsgebieden>
+    <overheidsdomeinen>
+      <overheidsdomein>Economie en ondernemen</overheidsdomein>
+    </overheidsdomeinen>
+  </algemene-informatie>
+  <gerelateerde-regelgeving gegenereerd="2023-01-15T07:11:44">
+    <regeling>
+      <grondslagen>
+        <grondslag bwb-id="BWBR0005290" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+          <extref label="Burgerlijk Wetboek Boek 7" groep="artikel" doc="jci1.3:c:BWBR0005290&amp;artikel=673" bwb-id="BWBR0005290" verwijzing-id="2702444">Artikel 673, zesde lid</extref>, Burgerlijk Wetboek Boek 7</grondslag>
+      </grondslagen>
+      <wetsfamilie>
+        <gerelateerde-regeling bwb-id="BWBR0036594" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+          <extref doc="jci1.3:c:BWBR0036594" bwb-id="BWBR0036594">Besluit voorwaarden in mindering brengen kosten op transitievergoeding</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0005290" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+          <extref doc="jci1.3:c:BWBR0005290" bwb-id="BWBR0005290">Burgerlijk Wetboek Boek 7</extref>
+        </gerelateerde-regeling>
+      </wetsfamilie>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="13119924" groep="artikel" label="Artikel 2">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0036594" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+            <extref label="Besluit voorwaarden in mindering brengen kosten op transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0036594&amp;artikel=5" bwb-id="BWBR0036594" label-id="13119954">5</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0036594" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+            <extref label="Besluit voorwaarden in mindering brengen kosten op transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0036594&amp;artikel=4" bwb-id="BWBR0036594" label-id="13119944">4</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="13119934" groep="artikel" label="Artikel 3">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0036594" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+            <extref label="Besluit voorwaarden in mindering brengen kosten op transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0036594&amp;artikel=4" bwb-id="BWBR0036594" label-id="13119944">4</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+    </regelingelementen>
+  </gerelateerde-regelgeving>
+  <wijzigingen gegenereerd="2023-01-15T07:11:57">
+    <regeling>
+      <datum waarde="2020-07-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2020-06-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                <publicatiedatum>2020-06-23</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>188</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2020-06-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                <publicatiedatum>2020-06-23</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>188</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2020-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2015-04-23</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                <publicatiedatum>2015-05-11</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>171</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2015-04-23</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                <publicatiedatum>2015-05-11</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>171</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2015-07-01">
+        <details>
+          <betreft>nieuwe-regeling</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2015-04-23</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                <publicatiedatum>2015-05-11</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>171</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2015-04-23</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                <publicatiedatum>2015-05-11</publicatiedatum>
+                <publicatiejaar>2015</publicatiejaar>
+                <publicatienummer>171</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="13119884">
+        <datum waarde="2015-07-01" versie-id="22416772">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119894">
+        <datum waarde="2015-07-01" versie-id="22416782">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119904">
+        <datum waarde="2015-07-01" versie-id="22416792">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119914">
+        <datum waarde="2020-01-01" label="Artikel 1" versie-id="22419762">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-07-01" label="Artikel 1" versie-id="22416802">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119924">
+        <datum waarde="2015-07-01" label="Artikel 2" versie-id="22416812">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119934">
+        <datum waarde="2020-07-01" label="Artikel 3" versie-id="26810172">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2020-06-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                  <publicatiedatum>2020-06-23</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>188</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2020-06-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                  <publicatiedatum>2020-06-23</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>188</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-07-01" label="Artikel 3" versie-id="22416822">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119944">
+        <datum waarde="2015-07-01" label="Artikel 4" versie-id="22416832">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119954">
+        <datum waarde="2015-07-01" label="Artikel 5" versie-id="22416842">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119964">
+        <datum waarde="2015-07-01" label="Artikel 6" versie-id="22416852">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119974">
+        <datum waarde="2015-07-01" label="Artikel 7" versie-id="22416862">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119984">
+        <datum waarde="2015-07-01" label="Artikel 8" versie-id="22416872">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13119994">
+        <datum waarde="2015-07-01" versie-id="22416882">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="13120004">
+        <datum waarde="2015-07-01" versie-id="22416892">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2015-04-23</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2015-171">
+                  <publicatiedatum>2015-05-11</publicatiedatum>
+                  <publicatiejaar>2015</publicatiejaar>
+                  <publicatienummer>171</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+    </regelingelementen>
+  </wijzigingen>
+  <owms:meta owms-version="4.0">
+    <owms:kern>
+      <dcterms:identifier>BWBR0036594</dcterms:identifier>
+      <dcterms:title xml:lang="nl">Besluit voorwaarden in mindering brengen kosten op transitievergoeding</dcterms:title>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:type>AMvB</dcterms:type>
+      <dcterms:modified>2023-01-15</dcterms:modified>
+      <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+    </owms:kern>
+  </owms:meta>
+</wetstechnische-informatie>

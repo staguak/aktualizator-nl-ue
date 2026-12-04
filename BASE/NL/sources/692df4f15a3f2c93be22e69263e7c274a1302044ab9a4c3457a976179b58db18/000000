@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wetstechnische-informatie xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:overheid="http://standaarden.overheid.nl/owms/terms/" xmlns:owms="http://standaarden.overheid.nl/bwb/owms/" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-WTI/2016-1/xsd/wti_2016-1.xsd" bwb-id="BWBR0035998">
+  <algemene-informatie gegenereerd="2021-01-16T10:21:58">
+    <eerstverantwoordelijke>Sociale Zaken en Werkgelegenheid</eerstverantwoordelijke>
+    <citeertitel status="officieel">Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</citeertitel>
+    <citeertitels>
+      <citeertitel status="officieel" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</citeertitel>
+    </citeertitels>
+    <soort-regeling>AMvB</soort-regeling>
+    <identificatienummer>BWBR0035998</identificatienummer>
+    <rechtsgebieden>
+      <rechtsgebied>
+        <hoofdgebied>Contracten, schade en aansprakelijkheid</hoofdgebied>
+        <specifiekgebied>Verbintenissenrecht</specifiekgebied>
+      </rechtsgebied>
+    </rechtsgebieden>
+    <overheidsdomeinen>
+      <overheidsdomein>Economie en ondernemen</overheidsdomein>
+    </overheidsdomeinen>
+  </algemene-informatie>
+  <gerelateerde-regelgeving gegenereerd="2021-01-16T10:21:58">
+    <regeling>
+      <grondslagen>
+        <grondslag bwb-id="BWBR0005290" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref label="Burgerlijk Wetboek Boek 7" groep="artikel" doc="jci1.3:c:BWBR0005290&amp;artikel=668" bwb-id="BWBR0005290" verwijzing-id="2675567">Artikelen 668, zesde lid</extref>, en <extref label="Burgerlijk Wetboek Boek 7" groep="artikel" doc="jci1.3:c:BWBR0005290&amp;artikel=673" bwb-id="BWBR0005290" verwijzing-id="2675568">673, tiende lid</extref>, Burgerlijk Wetboek Boek 7</grondslag>
+      </grondslagen>
+      <wetsfamilie>
+        <gerelateerde-regeling bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref doc="jci1.3:c:BWBR0035998" bwb-id="BWBR0035998">Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0005290" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref doc="jci1.3:c:BWBR0005290" bwb-id="BWBR0005290">Burgerlijk Wetboek Boek 7</extref>
+        </gerelateerde-regeling>
+      </wetsfamilie>
+      <grondslag-voor>
+        <gerelateerde-regeling bwb-id="BWBR0035984" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+          <extref doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984">Regeling looncomponenten en arbeidsduur</extref>
+        </gerelateerde-regeling>
+        <gerelateerde-regeling bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+          <extref doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984">Regeling looncomponenten en arbeidsduur</extref>
+        </gerelateerde-regeling>
+      </grondslag-voor>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="12871084" groep="artikel" label="Artikel 1">
+        <grondslag-voor>
+          <gerelateerde-regeling bwb-id="BWBR0035984" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984">Regeling looncomponenten en arbeidsduur</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+            <extref doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984">Regeling looncomponenten en arbeidsduur</extref>
+          </gerelateerde-regeling>
+        </grondslag-voor>
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="aanhef" doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984" label-id="12869634">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=6" bwb-id="BWBR0035998" label-id="12871134">6</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="2020-01-01" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=4" bwb-id="BWBR0035998" label-id="12871114">4</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="12871094" groep="artikel" label="Artikel 2">
+        <grondslag-voor>
+          <gerelateerde-regeling bwb-id="BWBR0035984" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984">Regeling looncomponenten en arbeidsduur</extref>
+          </gerelateerde-regeling>
+          <gerelateerde-regeling bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+            <extref doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984">Regeling looncomponenten en arbeidsduur</extref>
+          </gerelateerde-regeling>
+        </grondslag-voor>
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="aanhef" doc="jci1.3:c:BWBR0035984" bwb-id="BWBR0035984" label-id="12869634">aanhef</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="2020-07-01" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="artikel" doc="jci1.3:c:BWBR0035984&amp;artikel=3" bwb-id="BWBR0035984" label-id="12869664">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035984" geldig-tot="9999-12-31" geldig-van="2020-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-07-01">
+            <extref label="Regeling looncomponenten en arbeidsduur" groep="artikel" doc="jci1.3:c:BWBR0035984&amp;artikel=3" bwb-id="BWBR0035984" label-id="12869664">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=3" bwb-id="BWBR0035998" label-id="12871104">3</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="2020-01-01" geldig-van="2015-07-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-07-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=4" bwb-id="BWBR0035998" label-id="12871114">4</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2020-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-01-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=4" bwb-id="BWBR0035998" label-id="12871114">4</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="12871104" groep="artikel" label="Artikel 3">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=6" bwb-id="BWBR0035998" label-id="12871134">6</extref>
+          </gerelateerd-regelingelement>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2020-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2020-01-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=4" bwb-id="BWBR0035998" label-id="12871114">4</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+      <regelingelement label-id="12871114" groep="artikel" label="Artikel 4">
+        <verwijzing-door>
+          <gerelateerd-regelingelement bwb-id="BWBR0035998" geldig-tot="9999-12-31" geldig-van="2015-01-01" zichtbaar-tot="9999-12-31" zichtbaar-van="2015-01-01">
+            <extref label="Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding" groep="artikel" doc="jci1.3:c:BWBR0035998&amp;artikel=6" bwb-id="BWBR0035998" label-id="12871134">6</extref>
+          </gerelateerd-regelingelement>
+        </verwijzing-door>
+      </regelingelement>
+    </regelingelementen>
+  </gerelateerde-regelgeving>
+  <wijzigingen gegenereerd="2021-01-16T10:22:10">
+    <regeling>
+      <datum waarde="2020-07-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2020-06-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                <publicatiedatum>2020-06-23</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>188</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2020-06-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                <publicatiedatum>2020-06-23</publicatiedatum>
+                <publicatiejaar>2020</publicatiejaar>
+                <publicatienummer>188</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2020-01-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2019-08-30</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2019-298">
+                <publicatiedatum>2019-09-20</publicatiedatum>
+                <publicatiejaar>2019</publicatiejaar>
+                <publicatienummer>298</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2019-08-30</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2019-298">
+                <publicatiedatum>2019-09-20</publicatiedatum>
+                <publicatiejaar>2019</publicatiejaar>
+                <publicatienummer>298</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2015-07-01">
+        <details>
+          <betreft>wijziging</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2014-12-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>538</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2014-12-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>538</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+        <details>
+          <betreft>nieuwe-regeling</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2014-12-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>538</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2014-12-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>538</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+      <datum waarde="2015-01-01">
+        <details>
+          <betreft>nieuwe-regeling</betreft>
+          <ontstaansbron>
+            <bron type="oorspronkelijk">
+              <ondertekening>2014-12-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>538</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </ontstaansbron>
+          <inwerkingtreding>
+            <bron xsi:type="bron_groot" type="oorspronkelijk">
+              <ondertekening>2014-12-11</ondertekening>
+              <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                <publicatiedatum>2014-12-22</publicatiedatum>
+                <publicatiejaar>2014</publicatiejaar>
+                <publicatienummer>538</publicatienummer>
+              </bekendmaking>
+            </bron>
+          </inwerkingtreding>
+        </details>
+      </datum>
+    </regeling>
+    <regelingelementen>
+      <regelingelement label-id="12871054">
+        <datum waarde="2015-01-01" versie-id="21954242">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871064">
+        <datum waarde="2015-01-01" versie-id="21954252">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871074">
+        <datum waarde="2015-01-01" versie-id="21954262">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871084">
+        <datum waarde="2015-07-01" label="Artikel 1" versie-id="21955072">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-01-01" label="Artikel 1" versie-id="21954272">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871094">
+        <datum waarde="2020-07-01" label="Artikel 2" versie-id="26810182">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2020-06-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                  <publicatiedatum>2020-06-23</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>188</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2020-06-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2020-188">
+                  <publicatiedatum>2020-06-23</publicatiedatum>
+                  <publicatiejaar>2020</publicatiejaar>
+                  <publicatienummer>188</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-07-01" label="Artikel 2" versie-id="21955102">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-01-01" label="Artikel 2" versie-id="21954282">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871104">
+        <datum waarde="2015-07-01" label="Artikel 3" versie-id="21954292">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871114">
+        <datum waarde="2020-01-01" label="Artikel 4" versie-id="26002282">
+          <details isvoorafgaand="false">
+            <betreft>wijziging</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2019-08-30</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2019-298">
+                  <publicatiedatum>2019-09-20</publicatiedatum>
+                  <publicatiejaar>2019</publicatiejaar>
+                  <publicatienummer>298</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2019-08-30</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2019-298">
+                  <publicatiedatum>2019-09-20</publicatiedatum>
+                  <publicatiejaar>2019</publicatiejaar>
+                  <publicatienummer>298</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+        <datum waarde="2015-07-01" label="Artikel 4" versie-id="21954302">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871124">
+        <datum waarde="2015-01-01" label="Artikel 5" versie-id="21954312">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871134">
+        <datum waarde="2015-01-01" label="Artikel 6" versie-id="21954322">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871144">
+        <datum waarde="2015-01-01" versie-id="21954332">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+      <regelingelement label-id="12871154">
+        <datum waarde="2015-01-01" versie-id="21954342">
+          <details isvoorafgaand="false">
+            <betreft>nieuwe-regeling</betreft>
+            <ontstaansbron>
+              <bron type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </ontstaansbron>
+            <inwerkingtreding>
+              <bron xsi:type="bron_groot" type="oorspronkelijk">
+                <ondertekening>2014-12-11</ondertekening>
+                <bekendmaking soort="Stb" urlidentifier="stb-2014-538">
+                  <publicatiedatum>2014-12-22</publicatiedatum>
+                  <publicatiejaar>2014</publicatiejaar>
+                  <publicatienummer>538</publicatienummer>
+                </bekendmaking>
+              </bron>
+            </inwerkingtreding>
+          </details>
+        </datum>
+      </regelingelement>
+    </regelingelementen>
+  </wijzigingen>
+  <owms:meta owms-version="4.0">
+    <owms:kern>
+      <dcterms:identifier>BWBR0035998</dcterms:identifier>
+      <dcterms:title xml:lang="nl">Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding</dcterms:title>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:type>AMvB</dcterms:type>
+      <dcterms:modified>2021-01-16</dcterms:modified>
+      <overheid:authority>Sociale Zaken en Werkgelegenheid</overheid:authority>
+    </owms:kern>
+  </owms:meta>
+</wetstechnische-informatie>

@@ -1,0 +1,1068 @@
+{
+  "dateSemantics": "Official state/layer dates are not individual provision entry-into-force or applicability dates.",
+  "discovery": {
+    "limit": 10000,
+    "protocol": "CELLAR-SPARQL",
+    "rowCount": 114,
+    "scope": "Configured CELEX family, relations and required pins; completed bounded query."
+  },
+  "entries": [
+    {
+      "cacheHint": {
+        "etag": null,
+        "headers": {"Accept":"application/sparql-results+json"},
+        "lastModified": null,
+        "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fid+%3Fp+%3Fv+%3Frelation+%3Fw+WHERE+%7B%0A++%7B+SELECT+DISTINCT+%3Fw+%3Fid+%3Frelation+WHERE+%7B%0A++++%7B+VALUES+%3Fid+%7B+%2231997L0081%22%5E%5Exsd%3Astring+%2201997L0081-19980525%22%5E%5Exsd%3Astring+%7D+%3Fw+cdm%3Aresource_legal_id_celex+%3Fid+.+%7D%0A++++UNION+%7B%0A++++++%3Fbase+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++++++%3Fw+%28cdm%3Aact_consolidated_based_on_resource_legal%7Ccdm%3Aact_consolidated_consolidates_resource_legal%29+%3Fbase+%3B+cdm%3Aresource_legal_id_celex+%3Fid+.%0A++++++FILTER%28STRSTARTS%28str%28%3Fid%29%2C+%2201997L0081-%22%29%29%0A++++%7D%0A++++UNION+%7B%0A++++++%3Fbase+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++++++VALUES+%3Frelation+%7B+cdm%3Aresource_legal_amends_resource_legal+cdm%3Alegislation_secondary_modifies_legislation_secondary+cdm%3Aresource_legal_corrects_resource_legal+cdm%3Aresource_legal_repeals_resource_legal+cdm%3Acase-law_annuls_resource_legal+%7D%0A++++++%3Fw+%3Frelation+%3Fbase+%3B+cdm%3Aresource_legal_id_celex+%3Fid+.%0A++++%7D%0A++%7D+%7D%0A++%7B+%3Fw+%3Fp+%3Fv+.%0A++FILTER%28STRSTARTS%28str%28%3Fp%29%2C+%22http%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%22%29+%26%26%0A++++%28regex%28str%28%3Fp%29%2C+%22date%7Cin-force%7Cecli%7Cversion%7Cinformation_miscellaneous%7Cconsolidat%7Camend%7Cmodif%7Ccorrect%7Crepeal%7Cannul%7Caddress%7Cterritor%7Capplicab%7Cperiod%22%29%0A++++++%7C%7C+%3Fp+%3D+cdm%3Aresource_legal_id_celex%29%29+%7D%0A++UNION+%7B%0A++++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++++BIND%28cdm%3Aavailable_language+AS+%3Fp%29+BIND%28%3Flanguage+AS+%3Fv%29%0A++%7D%0A%7D+ORDER+BY+%3Fid+%3Fp+%3Fv+LIMIT+10000&format=application%2Fsparql-results%2Bjson"
+      },
+      "contentType": "application/sparql-results+json",
+      "httpObservation": {"checkedAt":"2026-12-03T07:28:04.089Z", "method":"downloaded", "retrievedAt":"2026-12-03T07:28:04.089Z", "status":200},
+      "kind": "CELLAR-SPARQL",
+      "md5": "2b75a8c9dd6703db979b250980efa423",
+      "metadata": null,
+      "name": "discovery.json",
+      "requestedUrl": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fid+%3Fp+%3Fv+%3Frelation+%3Fw+WHERE+%7B%0A++%7B+SELECT+DISTINCT+%3Fw+%3Fid+%3Frelation+WHERE+%7B%0A++++%7B+VALUES+%3Fid+%7B+%2231997L0081%22%5E%5Exsd%3Astring+%2201997L0081-19980525%22%5E%5Exsd%3Astring+%7D+%3Fw+cdm%3Aresource_legal_id_celex+%3Fid+.+%7D%0A++++UNION+%7B%0A++++++%3Fbase+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++++++%3Fw+%28cdm%3Aact_consolidated_based_on_resource_legal%7Ccdm%3Aact_consolidated_consolidates_resource_legal%29+%3Fbase+%3B+cdm%3Aresource_legal_id_celex+%3Fid+.%0A++++++FILTER%28STRSTARTS%28str%28%3Fid%29%2C+%2201997L0081-%22%29%29%0A++++%7D%0A++++UNION+%7B%0A++++++%3Fbase+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++++++VALUES+%3Frelation+%7B+cdm%3Aresource_legal_amends_resource_legal+cdm%3Alegislation_secondary_modifies_legislation_secondary+cdm%3Aresource_legal_corrects_resource_legal+cdm%3Aresource_legal_repeals_resource_legal+cdm%3Acase-law_annuls_resource_legal+%7D%0A++++++%3Fw+%3Frelation+%3Fbase+%3B+cdm%3Aresource_legal_id_celex+%3Fid+.%0A++++%7D%0A++%7D+%7D%0A++%7B+%3Fw+%3Fp+%3Fv+.%0A++FILTER%28STRSTARTS%28str%28%3Fp%29%2C+%22http%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%22%29+%26%26%0A++++%28regex%28str%28%3Fp%29%2C+%22date%7Cin-force%7Cecli%7Cversion%7Cinformation_miscellaneous%7Cconsolidat%7Camend%7Cmodif%7Ccorrect%7Crepeal%7Cannul%7Caddress%7Cterritor%7Capplicab%7Cperiod%22%29%0A++++++%7C%7C+%3Fp+%3D+cdm%3Aresource_legal_id_celex%29%29+%7D%0A++UNION+%7B%0A++++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++++BIND%28cdm%3Aavailable_language+AS+%3Fp%29+BIND%28%3Flanguage+AS+%3Fv%29%0A++%7D%0A%7D+ORDER+BY+%3Fid+%3Fp+%3Fv+LIMIT+10000&format=application%2Fsparql-results%2Bjson",
+      "sha256": "1b6a527bd30a8099ec228271cb7028357fa572ebcb4d08e2abc9da98a331c1f8",
+      "size": 56412,
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fid+%3Fp+%3Fv+%3Frelation+%3Fw+WHERE+%7B%0A++%7B+SELECT+DISTINCT+%3Fw+%3Fid+%3Frelation+WHERE+%7B%0A++++%7B+VALUES+%3Fid+%7B+%2231997L0081%22%5E%5Exsd%3Astring+%2201997L0081-19980525%22%5E%5Exsd%3Astring+%7D+%3Fw+cdm%3Aresource_legal_id_celex+%3Fid+.+%7D%0A++++UNION+%7B%0A++++++%3Fbase+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++++++%3Fw+%28cdm%3Aact_consolidated_based_on_resource_legal%7Ccdm%3Aact_consolidated_consolidates_resource_legal%29+%3Fbase+%3B+cdm%3Aresource_legal_id_celex+%3Fid+.%0A++++++FILTER%28STRSTARTS%28str%28%3Fid%29%2C+%2201997L0081-%22%29%29%0A++++%7D%0A++++UNION+%7B%0A++++++%3Fbase+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++++++VALUES+%3Frelation+%7B+cdm%3Aresource_legal_amends_resource_legal+cdm%3Alegislation_secondary_modifies_legislation_secondary+cdm%3Aresource_legal_corrects_resource_legal+cdm%3Aresource_legal_repeals_resource_legal+cdm%3Acase-law_annuls_resource_legal+%7D%0A++++++%3Fw+%3Frelation+%3Fbase+%3B+cdm%3Aresource_legal_id_celex+%3Fid+.%0A++++%7D%0A++%7D+%7D%0A++%7B+%3Fw+%3Fp+%3Fv+.%0A++FILTER%28STRSTARTS%28str%28%3Fp%29%2C+%22http%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%22%29+%26%26%0A++++%28regex%28str%28%3Fp%29%2C+%22date%7Cin-force%7Cecli%7Cversion%7Cinformation_miscellaneous%7Cconsolidat%7Camend%7Cmodif%7Ccorrect%7Crepeal%7Cannul%7Caddress%7Cterritor%7Capplicab%7Cperiod%22%29%0A++++++%7C%7C+%3Fp+%3D+cdm%3Aresource_legal_id_celex%29%29+%7D%0A++UNION+%7B%0A++++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++++BIND%28cdm%3Aavailable_language+AS+%3Fp%29+BIND%28%3Flanguage+AS+%3Fv%29%0A++%7D%0A%7D+ORDER+BY+%3Fid+%3Fp+%3Fv+LIMIT+10000&format=application%2Fsparql-results%2Bjson"
+    },
+    {
+      "cacheHint": {
+        "etag": null,
+        "headers": {"Accept":"application/sparql-results+json"},
+        "lastModified": null,
+        "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+      },
+      "contentType": "application/sparql-results+json",
+      "httpObservation": {"checkedAt":"2026-12-03T07:28:43.460Z", "method":"downloaded", "retrievedAt":"2026-12-03T07:28:43.460Z", "status":200},
+      "kind": "CELLAR-WEMI-index",
+      "md5": "0c62516005fd6e0ef6d2202bed61b021",
+      "metadata": {
+        "celex": "01997L0081-19980525",
+        "language": "EN",
+        "rows": [
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016",
+            "format": "html",
+            "item": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016.02/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016.02",
+            "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016",
+            "format": "pdf",
+            "item": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016.01/DOC_3",
+            "manifestation": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016.01",
+            "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+          }
+        ],
+        "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+      },
+      "name": "documents/01997L0081-19980525.formats.json",
+      "requestedUrl": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson",
+      "sha256": "2c06604548ad8626bf21080ed4a7f8c8482653568877a41a3c2d2a63eea05710",
+      "size": 1678,
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+    },
+    {
+      "cacheHint": {
+        "etag": null,
+        "headers": {"Accept":"application/sparql-results+json"},
+        "lastModified": null,
+        "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FFRA%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+      },
+      "contentType": "application/sparql-results+json",
+      "httpObservation": {"checkedAt":"2026-12-03T07:28:44.494Z", "method":"downloaded", "retrievedAt":"2026-12-03T07:28:44.494Z", "status":200},
+      "kind": "CELLAR-WEMI-index",
+      "md5": "527ebcac9a8c85a60f2931cd08be79df",
+      "metadata": {
+        "celex": "01997L0081-19980525",
+        "language": "FR",
+        "rows": [
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0019",
+            "format": "html",
+            "item": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0019.02/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0019.02",
+            "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0019",
+            "format": "pdf",
+            "item": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0019.01/DOC_3",
+            "manifestation": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0019.01",
+            "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+          }
+        ],
+        "supplemental": true,
+        "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+      },
+      "name": "documents/01997L0081-19980525.FR.formats.json",
+      "requestedUrl": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FFRA%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson",
+      "sha256": "1e623f92fb87c34e38afb7aca35ba2ad77940e16c9d0d5d85d2841ba238841f9",
+      "size": 1678,
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FFRA%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+    },
+    {
+      "cacheHint": {
+        "etag": null,
+        "headers": {"Accept":"application/sparql-results+json"},
+        "lastModified": null,
+        "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FNLD%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+      },
+      "contentType": "application/sparql-results+json",
+      "httpObservation": {"checkedAt":"2026-12-03T07:28:44.637Z", "method":"downloaded", "retrievedAt":"2026-12-03T07:28:44.637Z", "status":200},
+      "kind": "CELLAR-WEMI-index",
+      "md5": "63cd4ac87fc823dad606cdb52e45a4d4",
+      "metadata": {
+        "celex": "01997L0081-19980525",
+        "language": "NL",
+        "rows": [
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0021",
+            "format": "html",
+            "item": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0021.02/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0021.02",
+            "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0021",
+            "format": "pdf",
+            "item": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0021.01/DOC_3",
+            "manifestation": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0021.01",
+            "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+          }
+        ],
+        "supplemental": true,
+        "work": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"
+      },
+      "name": "documents/01997L0081-19980525.NL.formats.json",
+      "requestedUrl": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FNLD%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson",
+      "sha256": "7fe613ddec2b9f42613b780fb6dbbf1618bcf6d1179869da970d603fd9de53f9",
+      "size": 1678,
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2201997L0081-19980525%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FNLD%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+    },
+    {
+      "cacheHint": {"etag":"\"RTW-20230102180311820\"", "headers":{"Accept":"application/rdf+xml;notice=tree"}, "lastModified":"Mon, 02 Jan 2023 17:03:11 GMT", "url":"https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82"},
+      "contentType": "application/rdf+xml;charset=UTF-8",
+      "httpObservation": {
+        "checkedAt": "2026-12-03T07:28:43.743Z",
+        "method": "downloaded",
+        "redirects": [
+          {
+            "from": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82",
+            "location": "http://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82/rdf/tree/full",
+            "requested": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82/rdf/tree/full",
+            "status": 303
+          }
+        ],
+        "retrievedAt": "2026-12-03T07:28:43.743Z",
+        "status": 200
+      },
+      "kind": "CELLAR-RDF-tree",
+      "md5": "cd98908b5325fa5c96d56c412e8f1912",
+      "metadata": {
+        "celex": "01997L0081-19980525",
+        "language": "EN",
+        "xmlValidation": {
+          "kind": "CELLAR-RDF-tree",
+          "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "profile": "official-xml-v3-formex1-rdf3:5db257ffd0b6142e0913a6037081a3e7c0d4c675f70375bcb90a63efb51203d1",
+          "rdfGraph": {
+            "facts": [
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_date",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_date",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_document",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_document",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_entry-into-force",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_entry-into-force",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_date_entry-into-force",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_date_entry-into-force",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#work_date_document",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#work_date_document",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2002-11-11"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2002-11-11"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_creation_legacy",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2002-11-11"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#work_date_creation_legacy",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2014-07-04"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_creation",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2014-07-04"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#work_date_creation",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"001"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_layer",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"001"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_layer",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"01997L0081-19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#id_celex",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"01997L0081-19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#id_celex",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"01997L0081-19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_id_celex",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"01997L0081-19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_id_celex",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"1997L0081/19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_number",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"1997L0081/19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_number",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_based_on_resource_legal",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_based_on_resource_legal",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_consolidates_resource_legal",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_consolidates_resource_legal",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {"classification":"OFFICIAL_VALUE", "locator":"RDF subject/predicate/object", "object":{"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"}, "predicate":"http://publications.europa.eu/ontology/cdm#consolidates", "subject":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidates",
+                "subject": "http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081R%2801%29"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_consolidates_resource_legal",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081R%2801%29"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidates",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31998L0023"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_consolidates_resource_legal",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              },
+              {"classification":"OFFICIAL_VALUE", "locator":"RDF subject/predicate/object", "object":{"type":"uri", "value":"http://publications.europa.eu/resource/celex/31998L0023"}, "predicate":"http://publications.europa.eu/ontology/cdm#consolidates", "subject":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/legissum/c10416"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_summarized_by_summary_legislation_eu",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525"
+              }
+            ],
+            "identity": "CONFIRMED",
+            "identityScope": "Returned resource and explicit owl:sameAs aliases; no legal-effect inference",
+            "multipleValues": [
+              {
+                "predicate": "http://publications.europa.eu/ontology/cdm#act_consolidated_consolidates_resource_legal",
+                "status": "MULTIPLE_VALUES_UNRESOLVED",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525",
+                "values": [
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081R%2801%29"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31998L0023"}
+                ]
+              },
+              {
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidates",
+                "status": "MULTIPLE_VALUES_UNRESOLVED",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525",
+                "values": [
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31997L0081R%2801%29"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/31998L0023"}
+                ]
+              },
+              {
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "status": "MULTIPLE_VALUES_UNRESOLVED",
+                "subject": "http://publications.europa.eu/resource/celex/01997L0081-19980525",
+                "values": [
+                  {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-05-25"},
+                  {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2002-11-11"}
+                ]
+              }
+            ],
+            "opaqueAssertions": 0,
+            "opaqueUnrelatedCelexSubjects": 0,
+            "profile": "cellar-rdf-graph-v2:rdflib-7.6.0",
+            "requestedCelex": "01997L0081-19980525",
+            "scope": "RDF grammar, typed literals and direct selected-work/explicit-alias CDM assertions; no ontology closure, inferred legal effects or complete legal history",
+            "status": "PASS",
+            "storage": "SQLITE_STREAMING_FILE",
+            "triples": 2049,
+            "unrelatedCelexSubjects": []
+          },
+          "root": "RDF",
+          "schema": null,
+          "schemaBundleSha256": "39b1bc4ebad89b86462c4d1a17da274f0d5ff0e0847f5447d6411b269f89b49f",
+          "sourceBytes": 277118,
+          "sourceSha256": "c5be1dfa6b733a6cf5e4afbccef98e8e948a09b5450dd6e34cf6899135934d43",
+          "status": "NO_PINNED_SCHEMA",
+          "validationMode": "STREAMING_FILE"
+        }
+      },
+      "name": "documents/01997L0081-19980525.rdf.xml",
+      "requestedUrl": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82",
+      "sha256": "c5be1dfa6b733a6cf5e4afbccef98e8e948a09b5450dd6e34cf6899135934d43",
+      "size": 277118,
+      "url": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82/rdf/tree/full"
+    },
+    {
+      "cacheHint": {"etag":"W/\"Con-20190720111556000\"", "headers":{"Accept":"application/xhtml+xml,text/html;q=0.9", "Accept-Language":"eng"}, "lastModified":"Sat, 20 Jul 2019 09:15:56 GMT", "url":"https://publications.europa.eu/resource/celex/01997L0081-19980525"},
+      "contentType": "text/html;charset=UTF-8",
+      "httpObservation": {
+        "checkedAt": "2026-12-03T07:28:43.248Z",
+        "method": "downloaded",
+        "redirects": [
+          {"from":"https://publications.europa.eu/resource/celex/01997L0081-19980525", "location":"http://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016.02/DOC_1", "requested":"https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016.02/DOC_1", "status":303}
+        ],
+        "retrievedAt": "2026-12-03T07:28:43.248Z",
+        "status": 200
+      },
+      "kind": "CELLAR-XHTML",
+      "md5": "f58a30fc89413b4002267cdc973fea74",
+      "metadata": {"celex":"01997L0081-19980525", "include":"full-document", "language":"EN"},
+      "name": "documents/01997L0081-19980525.xhtml",
+      "requestedUrl": "https://publications.europa.eu/resource/celex/01997L0081-19980525",
+      "sha256": "77df3dc2b51f420dfd81837d82fb645cf7071cbdfa60f060f88c06abe1999041",
+      "size": 57080,
+      "url": "https://publications.europa.eu/resource/cellar/b64abac0-fa3f-4fad-b4a0-56f59af76e82.0016.02/DOC_1"
+    },
+    {
+      "cacheHint": {
+        "etag": null,
+        "headers": {"Accept":"application/sparql-results+json"},
+        "lastModified": null,
+        "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+      },
+      "contentType": "application/sparql-results+json",
+      "httpObservation": {"checkedAt":"2026-12-03T07:28:45.571Z", "method":"downloaded", "retrievedAt":"2026-12-03T07:28:45.571Z", "status":200},
+      "kind": "CELLAR-WEMI-index",
+      "md5": "f219f47d759b502e9c2d711b83dc86f3",
+      "metadata": {
+        "celex": "31997L0081",
+        "language": "EN",
+        "rows": [
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008",
+            "format": "html",
+            "item": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.01/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.01",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008",
+            "format": "pdf",
+            "item": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.02/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.02",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008",
+            "format": "print",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.03",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          }
+        ],
+        "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+      },
+      "name": "documents/31997L0081.formats.json",
+      "requestedUrl": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson",
+      "sha256": "7fde22729e516ddf9f3fc841c922bf26088246e0044d641111d2dac0cc074925",
+      "size": 2294,
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+    },
+    {
+      "cacheHint": {
+        "etag": null,
+        "headers": {"Accept":"application/sparql-results+json"},
+        "lastModified": null,
+        "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FFRA%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+      },
+      "contentType": "application/sparql-results+json",
+      "httpObservation": {"checkedAt":"2026-12-03T07:28:59.524Z", "method":"downloaded", "retrievedAt":"2026-12-03T07:28:59.524Z", "status":200},
+      "kind": "CELLAR-WEMI-index",
+      "md5": "7fa14a85439e6a94acb1f715f0113f7c",
+      "metadata": {
+        "celex": "31997L0081",
+        "language": "FR",
+        "rows": [
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003",
+            "format": "html",
+            "item": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003.01/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003.01",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003",
+            "format": "pdf",
+            "item": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003.02/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003.02",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003",
+            "format": "print",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0003.03",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          }
+        ],
+        "supplemental": true,
+        "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+      },
+      "name": "documents/31997L0081.FR.formats.json",
+      "requestedUrl": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FFRA%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson",
+      "sha256": "631dee3ddc017cb8af25605611209634d4a99f22f7c4b0b6f65bb44aac643d8e",
+      "size": 2294,
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FFRA%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+    },
+    {
+      "cacheHint": {
+        "etag": null,
+        "headers": {"Accept":"application/sparql-results+json"},
+        "lastModified": null,
+        "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FNLD%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+      },
+      "contentType": "application/sparql-results+json",
+      "httpObservation": {"checkedAt":"2026-12-03T07:28:59.671Z", "method":"downloaded", "retrievedAt":"2026-12-03T07:28:59.671Z", "status":200},
+      "kind": "CELLAR-WEMI-index",
+      "md5": "f427e510307158802d64da6a889eedaf",
+      "metadata": {
+        "celex": "31997L0081",
+        "language": "NL",
+        "rows": [
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006",
+            "format": "html",
+            "item": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006.01/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006.01",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006",
+            "format": "pdf",
+            "item": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006.02/DOC_1",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006.02",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          },
+          {
+            "expression": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006",
+            "format": "print",
+            "manifestation": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0006.03",
+            "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+          }
+        ],
+        "supplemental": true,
+        "work": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"
+      },
+      "name": "documents/31997L0081.NL.formats.json",
+      "requestedUrl": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FNLD%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson",
+      "sha256": "469e3f61de4480c3c479806269c5006cf2df65f24738ff51e58f17429c4460ae",
+      "size": 2294,
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0ASELECT+DISTINCT+%3Fwork+%3Fexpression+%3Flanguage+%3Fmanifestation+%3Fformat+%3Fitem+WHERE+%7B%0A++%3Fwork+cdm%3Aresource_legal_id_celex+%2231997L0081%22%5E%5Exsd%3Astring+.%0A++%3Fexpression+cdm%3Aexpression_belongs_to_work+%3Fwork+%3B+cdm%3Aexpression_uses_language+%3Flanguage+.%0A++FILTER%28%3Flanguage+%3D+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FNLD%3E%29%0A++%3Fmanifestation+cdm%3Amanifestation_manifests_expression+%3Fexpression+%3B+cdm%3Amanifestation_type+%3Fformat+.%0A++OPTIONAL+%7B+%3Fitem+cdm%3Aitem_belongs_to_manifestation+%3Fmanifestation+.+%7D%0A%7D+ORDER+BY+%3Fformat+%3Fitem+LIMIT+1000&format=application%2Fsparql-results%2Bjson"
+    },
+    {
+      "cacheHint": {"etag":"\"RTW-20241231184914082\"", "headers":{"Accept":"application/rdf+xml;notice=tree"}, "lastModified":"Tue, 31 Dec 2024 17:49:14 GMT", "url":"https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca"},
+      "contentType": "application/rdf+xml;charset=UTF-8",
+      "httpObservation": {
+        "checkedAt": "2026-12-03T07:28:54.971Z",
+        "method": "downloaded",
+        "redirects": [
+          {
+            "from": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca",
+            "location": "http://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca/rdf/tree/full",
+            "requested": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca/rdf/tree/full",
+            "status": 303
+          }
+        ],
+        "retrievedAt": "2026-12-03T07:28:54.971Z",
+        "status": 200
+      },
+      "kind": "CELLAR-RDF-tree",
+      "md5": "4ee437a948593d3c2fb993f5696ebedc",
+      "metadata": {
+        "celex": "31997L0081",
+        "language": "EN",
+        "xmlValidation": {
+          "kind": "CELLAR-RDF-tree",
+          "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "profile": "official-xml-v3-formex1-rdf3:5db257ffd0b6142e0913a6037081a3e7c0d4c675f70375bcb90a63efb51203d1",
+          "rdfGraph": {
+            "facts": [
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#boolean", "language":null, "type":"literal", "value":"true"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#in-force",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#boolean", "language":null, "type":"literal", "value":"true"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_in-force",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1997-12-15"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1997-12-15"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_document",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1997-12-15"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#work_date_document",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-20"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-20"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_entry-into-force",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-20"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_date_entry-into-force",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-21"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-21"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_creation_legacy",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-21"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#work_date_creation_legacy",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2000-01-20"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2000-01-20"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_transposition",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2000-01-20"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#directive_date_transposition",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2015-04-24"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_creation",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2015-04-24"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#work_date_creation",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"9999-12-31"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"9999-12-31"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#date_end-of-validity",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"9999-12-31"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_date_end-of-validity",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"31997L0081"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#id_celex",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"datatype":"http://www.w3.org/2001/XMLSchema#string", "language":null, "type":"literal", "value":"31997L0081"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_id_celex",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidated_by",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_basis_for_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_consolidated_by_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidated_by",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_basis_for_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_consolidated_by_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010010"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidated_by",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010010"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_basis_for_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010010"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_consolidated_by_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010020"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidated_by",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010020"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_basis_for_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010020"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_consolidated_by_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010030"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidated_by",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010030"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_basis_for_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010030"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_consolidated_by_act_consolidated",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/oj/JOC_1998_123_R_0013_01"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#amendment_proposed_by",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/oj/JOC_1998_123_R_0013_01"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_amendment_proposed_by_resource_legal",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/oj/JOL_1998_128_R_0071_026_CORR"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#corrected_by",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/oj/JOL_1998_128_R_0071_026_CORR"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_corrected_by_resource_legal",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              },
+              {"classification":"OFFICIAL_VALUE", "locator":"RDF subject/predicate/object", "object":{"type":"uri", "value":"http://publications.europa.eu/resource/oj/JOL_1998_131_R_0010_005"}, "predicate":"http://publications.europa.eu/ontology/cdm#amended_by", "subject":"http://publications.europa.eu/resource/celex/31997L0081"},
+              {
+                "classification": "OFFICIAL_VALUE",
+                "locator": "RDF subject/predicate/object",
+                "object": {"type":"uri", "value":"http://publications.europa.eu/resource/oj/JOL_1998_131_R_0010_005"},
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_amended_by_resource_legal",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081"
+              }
+            ],
+            "identity": "CONFIRMED",
+            "identityScope": "Returned resource and explicit owl:sameAs aliases; no legal-effect inference",
+            "multipleValues": [
+              {
+                "predicate": "http://publications.europa.eu/ontology/cdm#consolidated_by",
+                "status": "MULTIPLE_VALUES_UNRESOLVED",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081",
+                "values": [
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010010"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010020"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010030"}
+                ]
+              },
+              {
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_basis_for_act_consolidated",
+                "status": "MULTIPLE_VALUES_UNRESOLVED",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081",
+                "values": [
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010010"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010020"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010030"}
+                ]
+              },
+              {
+                "predicate": "http://publications.europa.eu/ontology/cdm#resource_legal_consolidated_by_act_consolidated",
+                "status": "MULTIPLE_VALUES_UNRESOLVED",
+                "subject": "http://publications.europa.eu/resource/celex/31997L0081",
+                "values": [
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/celex/01997L0081-19980525"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010010"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010020"},
+                  {"type":"uri", "value":"http://publications.europa.eu/resource/consolidation/1997L0081%2F19980525_0010030"}
+                ]
+              },
+              {
+                "predicate": "http://publications.europa.eu/ontology/cdm#date",
+                "status": "MULTIPLE_VALUES_UNRESOLVED",
+                "subject": "http://publications.europa.eu/resource/oj/JOL_1998_014_R_0009_005",
+                "values": [
+                  {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1997-12-15"},
+                  {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-20"},
+                  {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"1998-01-21"},
+                  {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"2000-01-20"},
+                  {"datatype":"http://www.w3.org/2001/XMLSchema#date", "language":null, "type":"literal", "value":"9999-12-31"}
+                ]
+              }
+            ],
+            "opaqueAssertions": 0,
+            "opaqueUnrelatedCelexSubjects": 0,
+            "profile": "cellar-rdf-graph-v2:rdflib-7.6.0",
+            "requestedCelex": "31997L0081",
+            "scope": "RDF grammar, typed literals and direct selected-work/explicit-alias CDM assertions; no ontology closure, inferred legal effects or complete legal history",
+            "status": "PASS",
+            "storage": "SQLITE_STREAMING_FILE",
+            "triples": 65152,
+            "unrelatedCelexSubjects": []
+          },
+          "root": "RDF",
+          "schema": null,
+          "schemaBundleSha256": "39b1bc4ebad89b86462c4d1a17da274f0d5ff0e0847f5447d6411b269f89b49f",
+          "sourceBytes": 8320410,
+          "sourceSha256": "1f7b31fa215e2e5e75b77ab05c61dc6cd3d7b51541a11eaa954c4950644f4d45",
+          "status": "NO_PINNED_SCHEMA",
+          "validationMode": "STREAMING_FILE"
+        }
+      },
+      "name": "documents/31997L0081.rdf.xml",
+      "requestedUrl": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca",
+      "sha256": "1f7b31fa215e2e5e75b77ab05c61dc6cd3d7b51541a11eaa954c4950644f4d45",
+      "size": 8320410,
+      "url": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca/rdf/tree/full"
+    },
+    {
+      "cacheHint": {"etag":"W/\"Con-20190722162806000\"", "headers":{"Accept":"application/xhtml+xml,text/html;q=0.9", "Accept-Language":"eng"}, "lastModified":"Mon, 22 Jul 2019 14:28:06 GMT", "url":"https://publications.europa.eu/resource/celex/31997L0081"},
+      "contentType": "text/html;charset=UTF-8",
+      "httpObservation": {
+        "checkedAt": "2026-12-03T07:28:45.372Z",
+        "method": "downloaded",
+        "redirects": [
+          {"from":"https://publications.europa.eu/resource/celex/31997L0081", "location":"http://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.01/DOC_1", "requested":"https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.01/DOC_1", "status":303}
+        ],
+        "retrievedAt": "2026-12-03T07:28:45.372Z",
+        "status": 200
+      },
+      "kind": "CELLAR-XHTML",
+      "md5": "ff816f760b6ed8926d0abbca9865ed51",
+      "metadata": {"celex":"31997L0081", "include":"full-document", "language":"EN"},
+      "name": "documents/31997L0081.xhtml",
+      "requestedUrl": "https://publications.europa.eu/resource/celex/31997L0081",
+      "sha256": "882c212b35266b5fda221b226621a716c21479f6147b12ae12ff9ce5370dc008",
+      "size": 25017,
+      "url": "https://publications.europa.eu/resource/cellar/c607b332-258a-48bb-b2aa-ca85757454ca.0008.01/DOC_1"
+    }
+  ],
+  "identifier": "31997L0081",
+  "jurisdiction": "EU",
+  "range": {
+    "from": "2025-01-01",
+    "observedOn": "2026-12-03",
+    "to": "2025-01-01"
+  },
+  "schemaVersion": 1,
+  "sourceIssueProfile": "source-issues-v1",
+  "sourceIssues": [
+    {
+      "classification": "NOT_OBSERVED",
+      "code": "FORMEX_NOT_PUBLISHED",
+      "documentId": "01997L0081-19980525",
+      "message": "01997L0081-19980525 Formex: no fmx4 manifestation found in the successfully queried official WEMI indexes (EN, FR, NL); unchanged EN XHTML retained. This is an observed empty search result, not a missing source.",
+      "representation": "Formex"
+    },
+    {
+      "classification": "NOT_OBSERVED",
+      "code": "FORMEX_NOT_PUBLISHED",
+      "documentId": "31997L0081",
+      "message": "31997L0081 Formex: no fmx4 manifestation found in the successfully queried official WEMI indexes (EN, FR, NL); unchanged EN XHTML retained. This is an observed empty search result, not a missing source.",
+      "representation": "Formex"
+    }
+  ],
+  "warnings": ["01997L0081-19980525 Formex: no fmx4 manifestation found in the successfully queried official WEMI indexes (EN, FR, NL); unchanged EN XHTML retained. This is an observed empty search result, not a missing source.", "31997L0081 Formex: no fmx4 manifestation found in the successfully queried official WEMI indexes (EN, FR, NL); unchanged EN XHTML retained. This is an observed empty search result, not a missing source."]
+}

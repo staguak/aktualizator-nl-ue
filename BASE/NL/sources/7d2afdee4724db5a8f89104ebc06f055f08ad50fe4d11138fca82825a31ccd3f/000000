@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0001937/2007-01-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0001937" inwerkingtreding="2007-01-01"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties><redactionele-correctie label-id="2031334" oud-revisie-id="24309871" nieuw-revisie-id="41470271"/><redactionele-correctie label-id="2031314" oud-revisie-id="3123811" nieuw-revisie-id="36219771"/><redactionele-correctie label-id="2031274" oud-revisie-id="16540021" nieuw-revisie-id="36219731"/><redactionele-correctie label-id="2031284" oud-revisie-id="3123571" nieuw-revisie-id="36219741"/></redactionele-correcties><wetgeving dtdversie="2.0" soort="wet" xml:lang="nl" stam-id="2083163" versie-id="3123772" id="C3123771" label-id="2031484" inwerkingtredingsdatum="1928-09-01">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="2083183" versie-id="3123432" id="C3123431" label-id="2031164" inwerking="1928-09-01" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">Wet van 24 december 1927, houdende nadere regeling van de Collectieve Arbeidsovereenkomst <meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="2083193" versie-id="3123442" id="C3123441" label-id="2031174" inwerking="1928-09-01" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24">Wet op de collectieve arbeidsovereenkomst <meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="2083203" versie-id="3123452" id="C3123451" label-id="2031184" inwerking="1928-09-01" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <wij>Wij WILHELMINA, bij de gratie Gods, Koningin der Nederlanden, Prinses van Oranje-Nassau, enz., enz., enz. </wij>
+  <considerans>
+    <considerans.al>Allen, die deze zullen zien of hooren lezen, salut! doen te weten: </considerans.al>
+    <considerans.al>Alzoo Wij in overweging genomen hebben, dat het wenschelijk is nadere regelen te stellen betreffende de collectieve arbeidsovereenkomst; </considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Zoo is het, dat Wij, den Raad van State gehoord, en met gemeen overleg der Staten-Generaal, hebben goedgevonden en verstaan, gelijk Wij goedvinden en verstaan bij deze: </al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <artikel bwb-ng-variabel-deel="/Artikel1" code="a-1" stam-id="2083213" versie-id="10351472" id="C16539941" label-id="2031194" inwerking="2004-05-01" label="Artikel 1" bron="Stb.2004-104" effect="wijziging" ondertekening_bron="2004-03-04" publicatie_bron="2004-03-25" publicatie_iwt="2004-04-29" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>1</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel1/Lid1" label-id="2031194L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Onder collectieve arbeidsovereenkomst wordt verstaan de overeenkomst, aangegaan door een of meer werkgevers of een of meer verenigingen met volledige rechtsbevoegdheid van werkgevers en een of meer verenigingen met volledige rechtsbevoegdheid van werknemers, waarbij voornamelijk of uitsluitend worden geregeld arbeidsvoorwaarden, bij arbeidsovereenkomsten in acht te nemen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=1&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel1/Lid2" label-id="2031194L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>Zij kan ook betreffen aannemingen van werk en overeenkomsten van opdracht. Hetgeen in deze wet omtrent arbeidsovereenkomsten, werkgevers en werknemers is bepaald, vindt dan overeenkomstige toepassing. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=1&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel1/Lid3" label-id="2031194L3">
+    <lidnr status="redactioneel">3</lidnr>
+    <al>Nietig is het beding, waarbij een werkgever verplicht wordt arbeiders van een bepaald ras of met een bepaalde godsdienst, levensbeschouwelijke of politieke overtuiging of leden van een bepaalde vereniging in dienst te nemen of waarbij hij zich verplicht, te weigeren hen in dienst te nemen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=1&amp;lid=3&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2004-104"><publicatiejaar>2004</publicatiejaar><publicatienr>104</publicatienr><uitgiftedatum isodatum="2004-03-25">25-03-2004</uitgiftedatum><ondertekeningsdatum isodatum="2004-03-04">04-03-2004</ondertekeningsdatum><dossierref dossier="28986">28986</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2004-182"><publicatiejaar>2004</publicatiejaar><publicatienr>182</publicatienr><uitgiftedatum isodatum="2004-04-29">29-04-2004</uitgiftedatum><ondertekeningsdatum isodatum="2004-04-15">15-04-2004</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2004-05-01">01-05-2004</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=1&amp;g=2007-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=1"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2" code="a-2" stam-id="2083223" versie-id="3123792" id="C24309771" label-id="2031204" inwerking="1997-04-01" label="Artikel 2" bron="Stb.1996-562" effect="wijziging" ondertekening_bron="1996-11-14" publicatie_bron="1996-11-26" publicatie_iwt="1997-02-06" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2</nr>
+  </kop>
+  <al>Eene vereeniging van werkgevers of van werknemers is slechts bevoegd tot het aangaan van collectieve arbeidsovereenkomsten, indien de statuten der vereeniging deze bevoegdheid met name noemen. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1996-562"><publicatiejaar>1996</publicatiejaar><publicatienr>562</publicatienr><uitgiftedatum isodatum="1996-11-26">26-11-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-11-14">14-11-1996</ondertekeningsdatum><dossierref dossier="24770">24770</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-37"><publicatiejaar>1997</publicatiejaar><publicatienr>37</publicatienr><uitgiftedatum isodatum="1997-02-06">06-02-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-01-10">10-01-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1997-04-01">01-04-1997</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=2&amp;g=2007-01-01" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=2"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel3" code="a-3" stam-id="2083233" versie-id="3123502" id="C24309781" label-id="2031214" inwerking="1928-09-01" label="Artikel 3" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">3</nr>
+  </kop>
+  <al>Eene collectieve arbeidsovereenkomst kan slechts worden aangegaan bij eene authentieke of onderhandsche akte. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=3&amp;g=2007-01-01" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=3&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=3"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel4" code="a-4" stam-id="2083243" versie-id="3123512" id="C24309791" label-id="2031224" inwerking="1928-09-01" label="Artikel 4" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">4</nr>
+  </kop>
+  <al>Eene vereeniging, welke eene collectieve arbeidsovereenkomst heeft aangegaan, draagt zorg dat ieder harer leden, die bij de overeenkomst betrokken is, zoo spoedig mogelijk den woordelijken inhoud der overeenkomst in zijn bezit heeft. Indien door de partijen eene toelichting op de collectieve arbeidsovereenkomst is opgesteld, geldt deze verplichting ook ten aanzien van de toelichting. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=4&amp;g=2007-01-01" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=4&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=4"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel5" code="a-5" stam-id="2083253" versie-id="3123522" id="C24309801" label-id="2031234" inwerking="1928-09-01" label="Artikel 5" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5</nr>
+  </kop>
+  <al>In geval van wijziging van de collectieve arbeidsovereenkomst en van uitdrukkelijke verlenging van haren duur vinden de bepalingen van de twee voorgaande artikelen overeenkomstige toepassing. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=5&amp;g=2007-01-01" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=5&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=5"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel6" code="a-6" stam-id="2083263" versie-id="3123532" id="C24309811" label-id="2031244" inwerking="1928-09-01" label="Artikel 6" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6</nr>
+  </kop>
+  <al>Eene wijziging van bepalingen in de statuten eener vereeniging, welke het nakomen, het wijzigen, het verlengen of het opzeggen van collectieve arbeidsovereenkomsten betreffen, werkt niet ten aanzien van eene vóór de statutenwijziging door de vereeniging aangegane collectieve arbeidsovereenkomst, tenzij de andere partijen bij die overeenkomst daarin toestemmen. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=6&amp;g=2007-01-01" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=6&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=6"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel7" code="a-7" stam-id="2083273" versie-id="3123542" id="C24309821" label-id="2031254" inwerking="1928-09-01" label="Artikel 7" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">7</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel7/Lid1" label-id="2031254L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Wanneer het tijdstip, waarop de werking der collectieve arbeidsovereenkomst aanvangt, niet bij de overeenkomst zelve is bepaald, vangt die werking aan met ingang van den vijftienden dag, volgende op dien, waarop de overeenkomst is aangegaan. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=7&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel7/Lid2" label-id="2031254L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>Wanneer bij de collectieve arbeidsovereenkomst niet anders is bepaald, strekt hare werking zich, van het tijdstip waarop deze aanvangt, mede uit over op dat tijdstip reeds aangegane arbeidsovereenkomsten. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=7&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=7&amp;g=2007-01-01" onderdeel="artikel=7" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=7"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=7&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=7" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=7"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel8" code="a-8" stam-id="2083283" versie-id="3123552" id="C24309841" label-id="2031264" inwerking="1928-09-01" label="Artikel 8" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">8</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel8/Lid1" label-id="2031264L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Eene vereeniging, welke eene collectieve arbeidsovereenkomst heeft aangegaan, is gehouden te bevorderen, in de mate als de goede trouw medebrengt, dat hare leden de daarbij te hunnen aanzien gestelde bepalingen nakomen. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=8&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel8/Lid2" label-id="2031264L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>De vereeniging staat voor hare leden slechts in, voor zooverre zulks in de overeenkomst is bepaald. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=8&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=8&amp;g=2007-01-01" onderdeel="artikel=8" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=8"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=8&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=8" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=8"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel9" stam-id="2083293" versie-id="3123562" id="C36219731" label-id="2031274" inwerking="1928-09-01" label="Artikel 9" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">9</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel9/Lid1" label-id="2031274L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Allen, die tijdens den duur der collectieve arbeidsovereenkomst, te rekenen van het tijdstip waarop zij is aangegaan, lid zijn of worden eener vereeniging, welke de overeenkomst heeft aangegaan, en bij de overeenkomst zijn betrokken, zijn door die overeenkomst gebonden. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=9&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel9/Lid2" label-id="2031274L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>Zij zijn tegenover elk der partijen bij de collectieve arbeidsovereenkomst gehouden al datgene, wat te hunnen aanzien bij die overeenkomst is bepaald, te goeder trouw ten uitvoer te brengen, als hadden zij zelve zich daartoe verbonden. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=9&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=9&amp;g=2007-01-01" onderdeel="artikel=9" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=9"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=9&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=9" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=9"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel10" stam-id="2083303" versie-id="3123572" id="C36219741" label-id="2031284" inwerking="1928-09-01" label="Artikel 10" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">10</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel10/Lid1" label-id="2031284L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>De leden eener vereeniging, die door eene collectieve arbeidsovereenkomst gebonden zijn, blijven ook na het verlies van het lidmaatschap door die overeenkomst gebonden. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=10&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel10/Lid2" label-id="2031284L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>Die gebondenheid eindigt, wanneer de overeenkomst na het verlies van het lidmaatschap wordt gewijzigd. In geval van verlenging van de overeenkomst na het verlies van het lidmaatschap duurt de gebondenheid voort tot het tijdstip, waarop de overeenkomst zonder deze verlenging zou zijn geëindigd. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=10&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=10&amp;g=2007-01-01" onderdeel="artikel=10" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=10"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=10&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=10" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=10"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel11" code="a-11" stam-id="2083313" versie-id="3123582" id="C24309851" label-id="2031294" inwerking="1928-09-01" label="Artikel 11" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">11</nr>
+  </kop>
+  <al>Ontbinding eener vereeniging, welke eene collectieve arbeidsovereenkomst heeft aangegaan, heeft geen invloed op de rechten en verplichtingen, welke uit die overeenkomst voortvloeien. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=11&amp;g=2007-01-01" onderdeel="artikel=11" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=11"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=11&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=11" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=11"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel12" code="a-12" stam-id="2083323" versie-id="3123802" id="C3123801" label-id="2031304" inwerking="1997-04-01" label="Artikel 12" bron="Stb.1996-562" effect="wijziging" ondertekening_bron="1996-11-14" publicatie_bron="1996-11-26" publicatie_iwt="1997-02-06" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>12</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel12/Lid1" label-id="2031304L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Elk beding tusschen een werkgever en een werknemer, strijdig met eene collectieve arbeidsovereenkomst door welke zij beiden gebonden zijn, is nietig; in plaats van zoodanig beding gelden de bepalingen der collectieve arbeidsovereenkomst. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=12&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel12/Lid2" label-id="2031304L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>De nietigheid kan steeds worden ingeroepen door elk der partijen bij de collectieve arbeidsovereenkomst. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=12&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1996-562"><publicatiejaar>1996</publicatiejaar><publicatienr>562</publicatienr><uitgiftedatum isodatum="1996-11-26">26-11-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-11-14">14-11-1996</ondertekeningsdatum><dossierref dossier="24770">24770</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-37"><publicatiejaar>1997</publicatiejaar><publicatienr>37</publicatienr><uitgiftedatum isodatum="1997-02-06">06-02-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-01-10">10-01-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1997-04-01">01-04-1997</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=12&amp;g=2007-01-01" onderdeel="artikel=12" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=12"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=12&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=12" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=12"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel13" stam-id="2083333" versie-id="3123812" id="C36219771" label-id="2031314" inwerking="1997-04-01" label="Artikel 13" bron="Stb.1996-562" effect="wijziging" ondertekening_bron="1996-11-14" publicatie_bron="1996-11-26" publicatie_iwt="1997-02-06" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">13</nr>
+  </kop>
+  <al>Bij gebreke van bepalingen in eene arbeidsovereenkomst omtrent aangelegenheden, geregeld in eene collectieve arbeidsovereenkomst door welke zoowel de werkgever als de werknemer gebonden zijn, gelden de bepalingen der collectieve arbeidsovereenkomst. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1996-562"><publicatiejaar>1996</publicatiejaar><publicatienr>562</publicatienr><uitgiftedatum isodatum="1996-11-26">26-11-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-11-14">14-11-1996</ondertekeningsdatum><dossierref dossier="24770">24770</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-37"><publicatiejaar>1997</publicatiejaar><publicatienr>37</publicatienr><uitgiftedatum isodatum="1997-02-06">06-02-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-01-10">10-01-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1997-04-01">01-04-1997</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=13&amp;g=2007-01-01" onderdeel="artikel=13" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=13"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=13&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=13" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=13"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel14" code="a-14" stam-id="2083343" versie-id="3123822" id="C24309831" label-id="2031324" inwerking="1997-04-01" label="Artikel 14" bron="Stb.1996-562" effect="wijziging" ondertekening_bron="1996-11-14" publicatie_bron="1996-11-26" publicatie_iwt="1997-02-06" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">14</nr>
+  </kop>
+  <al>Wanneer bij de collectieve arbeidsovereenkomst niet anders is bepaald, is de werkgever, die door die overeenkomst gebonden is, verplicht, tijdens den duur dier overeenkomst hare bepalingen omtrent arbeidsvoorwaarden ook na te komen bij de arbeidsovereenkomsten, als in de collectieve arbeidsovereenkomst bedoeld, welke hij aangaat met werknemers, die door de collectieve arbeidsovereenkomst niet gebonden zijn. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1996-562"><publicatiejaar>1996</publicatiejaar><publicatienr>562</publicatienr><uitgiftedatum isodatum="1996-11-26">26-11-1996</uitgiftedatum><ondertekeningsdatum isodatum="1996-11-14">14-11-1996</ondertekeningsdatum><dossierref dossier="24770">24770</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-1997-37"><publicatiejaar>1997</publicatiejaar><publicatienr>37</publicatienr><uitgiftedatum isodatum="1997-02-06">06-02-1997</uitgiftedatum><ondertekeningsdatum isodatum="1997-01-10">10-01-1997</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1997-04-01">01-04-1997</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=14&amp;g=2007-01-01" onderdeel="artikel=14" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=14"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=14&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=14" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=14"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel14a" stam-id="2083353" versie-id="14011492" id="C41470271" label-id="2031334" inwerking="2007-01-01" label="Artikel 14a" bron="Stb.2006-706" effect="wijziging" ondertekening_bron="2006-12-07" publicatie_bron="2006-12-22" publicatie_iwt="2006-12-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">14a</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel14a/Lid1" label-id="2031334L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Door de overgang van een onderneming, als bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=662" label-id="2914144" verwijzing-id="2109505" bwb-id="BWBR0005290">artikel 662 van Boek 7 van het Burgerlijk Wetboek</extref>, gaan de rechten en verplichtingen welke op dat tijdstip voor de werkgever in die onderneming ten aanzien van daar werkzame werknemers voortvloeien uit bepalingen omtrent arbeidsvoorwaarden van een collectieve arbeidsovereenkomst waaraan hij gebonden is, van rechtswege over op de verkrijger van de onderneming. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=14a&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel14a/Lid2" label-id="2031334L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>De rechten en verplichtingen die ingevolge het eerste lid overgaan, eindigen op het tijdstip waarop de verkrijger ten aanzien van de arbeid, verricht door de in het eerste lid bedoelde werknemers, gebonden wordt aan een na de overgang van de onderneming tot stand gekomen collectieve arbeidsovereenkomst dan wel op het tijdstip waarop de verkrijger ten aanzien van die arbeid krachtens een na de overgang genomen besluit tot verbindendverklaring op grond van <extref doc="jci1.3:c:BWBR0001987&amp;artikel=2" label-id="1359814" verwijzing-id="794965" bwb-id="BWBR0001987">artikel 2 van de Wet op het algemeen verbindend en het onverbindend verklaren van bepalingen van collectieve arbeidsovereenkomsten</extref> verplicht wordt bepalingen na te komen van een collectieve arbeidsovereenkomst. De rechten en verplichtingen eindigen voorts zodra de op het tijdstip van de overgang lopende geldingsduur van de collectieve arbeidsovereenkomst verstrijkt. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=14a&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel14a/Lid3" label-id="2031334L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>In afwijking van het eerste en het tweede lid zijn op de rechten en verplichtingen van de werkgever die voortvloeien uit een bepaling in een collectieve arbeidsovereenkomst, die betrekking heeft op een pensioenregeling als bedoeld in <extref doc="jci1.3:c:BWBR0020809&amp;artikel=1" label-id="8800594" verwijzing-id="2109506" bwb-id="BWBR0020809">artikel 1 van de Pensioenwet</extref>, dan wel een spaarregeling als bedoeld in <extref doc="jci1.3:c:BWBR0002089&amp;artikel=3" label-id="2655454" verwijzing-id="2109507" bwb-id="BWBR0002089">artikel 3 van de Pensioen- en spaarfondsenwet</extref> zoals dat artikel luidde op de dag voorafgaand aan de inwerkingtreding van de <extref doc="jci1.3:c:BWBR0020809" label-id="8803184" verwijzing-id="2109508" bwb-id="BWBR0020809">Pensioenwet</extref>, de <extref doc="jci1.3:c:BWBR0005290&amp;artikel=663" label-id="2914154" verwijzing-id="2109509" bwb-id="BWBR0005290">artikelen 663</extref> en <extref doc="jci1.3:c:BWBR0005290&amp;artikel=664" label-id="2914164" verwijzing-id="2109510" bwb-id="BWBR0005290">664 van Boek 7 van het Burgerlijk Wetboek</extref> van toepassing.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=14a&amp;lid=3&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2006-706"><publicatiejaar>2006</publicatiejaar><publicatienr>706</publicatienr><uitgiftedatum isodatum="2006-12-22">22-12-2006</uitgiftedatum><ondertekeningsdatum isodatum="2006-12-07">07-12-2006</ondertekeningsdatum><dossierref dossier="30655">30655</dossierref></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2006-707"><publicatiejaar>2006</publicatiejaar><publicatienr>707</publicatienr><uitgiftedatum isodatum="2006-12-22">22-12-2006</uitgiftedatum><ondertekeningsdatum isodatum="2006-12-18">18-12-2006</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2007-01-01">01-01-2007</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=14a&amp;g=2007-01-01" onderdeel="artikel=14a" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=14a"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=14a&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=14a" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=14a"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel15" code="a-15" stam-id="2083363" versie-id="3123632" id="C24309611" label-id="2031344" inwerking="1928-09-01" label="Artikel 15" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">15</nr>
+  </kop>
+  <al>Eene vereeniging, welke eene collectieve arbeidsovereenkomst heeft aangegaan, kan, indien eene der andere partijen bij die overeenkomst of een der leden van dezen handelt in strijd met eene harer of zijner verplichtingen, vergoeding vorderen niet alleen voor de schade, welke zij zelve dientengevolge lijdt, doch ook voor die, welke hare leden lijden. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=15&amp;g=2007-01-01" onderdeel="artikel=15" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=15"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=15&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=15" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=15"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel16" code="a-16" stam-id="2083373" versie-id="3123642" id="C24309621" label-id="2031354" inwerking="1992-01-01" label="Artikel 16" bron="Stb.1989-490" effect="nieuw" ondertekening_bron="1989-10-25" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">16</nr>
+  </kop>
+  <al>Voor zover de schade in ander nadeel dan vermogensschade bestaat, zal als vergoeding een naar billijkheid te bepalen bedrag verschuldigd zijn. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuw" soort="Stb" urlidentifier=""><publicatiejaar>1989</publicatiejaar><publicatienr>490</publicatienr><ondertekeningsdatum isodatum="1989-10-25">25-10-1989</ondertekeningsdatum><dossierref dossier="19077">19077</dossierref></publicatie><juncto><publicatie soort="Stb" urlidentifier=""><publicatiejaar>1991</publicatiejaar><publicatienr>607</publicatienr><ondertekeningsdatum isodatum="1991-12-03">03-12-1991</ondertekeningsdatum></publicatie></juncto></oorspronkelijk><inwerkingtreding><publicatie effect="nieuw" soort="Stb" urlidentifier=""><publicatiejaar>1990</publicatiejaar><publicatienr>90</publicatienr><ondertekeningsdatum isodatum="1990-02-20">20-02-1990</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1992-01-01">01-01-1992</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=16&amp;g=2007-01-01" onderdeel="artikel=16" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=16"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=16&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=16" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=16"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel17" code="a-17" stam-id="2083383" versie-id="3123652" id="C16540111" label-id="2031364" inwerking="1928-09-01" label="Artikel 17" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>17</nr>
+  </kop>
+  <al>Bij de collectieve arbeidsovereenkomst kan met betrekking tot de schadevergoeding eene voorziening worden getroffen, welke afwijkt van het bepaalde bij de twee voorgaande artikelen. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=17&amp;g=2007-01-01" onderdeel="artikel=17" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=17"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=17&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=17" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=17"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel18" code="a-18" stam-id="2083393" versie-id="3123662" id="C24309641" label-id="2031374" inwerking="1928-09-01" label="Artikel 18" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">18</nr>
+  </kop>
+  <al>Eene collectieve arbeidsovereenkomst kan niet voor langeren tijd dan vijf jaren worden aangegaan; behoudens verlenging, zoodanig dat de partijen nimmer langer verbonden zijn dan vijf achtereenvolgende jaren, te rekenen van het tijdstip waarop de verlenging wordt overeengekomen. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=18&amp;g=2007-01-01" onderdeel="artikel=18" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=18"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=18&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=18" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=18"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel19" code="a-19" stam-id="2083403" versie-id="3123672" id="C24309661" label-id="2031384" inwerking="1928-09-01" label="Artikel 19" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">19</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel19/Lid1" label-id="2031384L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Wanneer eene collectieve arbeidsovereenkomst voor een bepaalden tijd is aangegaan, wordt zij, zoo niet bij de overeenkomst anders is bepaald, geacht telkens voor gelijken tijd, doch ten hoogste voor een jaar, te zijn verlengd, behoudens opzegging; de termijn van opzegging is, tenzij bij de overeenkomst anders is bepaald, een twaalfde gedeelte van den tijd, waarvoor zij oorspronkelijk is aangegaan. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=19&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel19/Lid2" label-id="2031384L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>Wanneer de tijd, waarvoor eene collectieve arbeidsovereenkomst wordt aangegaan, niet bij de overeenkomst is bepaald, wordt zij geacht te zijn aangegaan voor een jaar met verlenging telkens voor gelijken tijd, behoudens opzegging tenminste eene maand vóór het einde van het jaar. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=19&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=19&amp;g=2007-01-01" onderdeel="artikel=19" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=19"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=19&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=19" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=19"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel20" code="a-20" stam-id="2083413" versie-id="3123682" id="C24309601" label-id="2031394" inwerking="1928-09-01" label="Artikel 20" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">20</nr>
+  </kop>
+  <al>De opzegging van eene collectieve arbeidsovereenkomst moet worden gedaan aan alle partijen bij die overeenkomst. Zij kan slechts geschieden bij aangeteekenden brief of bij deurwaardersexploit. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=20&amp;g=2007-01-01" onderdeel="artikel=20" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=20"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=20&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=20" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=20"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel21" code="a-21" stam-id="2083423" versie-id="3123692" id="C24309671" label-id="2031404" inwerking="1928-09-01" label="Artikel 21" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">21</nr>
+  </kop>
+  <al>Wanneer bij de collectieve arbeidsovereenkomst niet anders is bepaald, heeft eene opzegging door eene der partijen ten gevolge dat de overeenkomst voor alle partijen eindigt. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=21&amp;g=2007-01-01" onderdeel="artikel=21" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=21"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=21&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=21" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=21"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel22" code="a-22" stam-id="2083433" versie-id="3123702" id="C3123701" label-id="2031414" inwerking="1928-09-01" label="Artikel 22" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>22</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=22&amp;g=2007-01-01" onderdeel="artikel=22" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=22"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=22&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=22" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=22"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel23" code="a-23" stam-id="2083443" versie-id="3123712" id="C3123711" label-id="2031424" inwerking="1928-09-01" label="Artikel 23" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>23</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=23&amp;g=2007-01-01" onderdeel="artikel=23" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=23"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=23&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=23" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=23"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel24" code="a-24" stam-id="2083453" versie-id="3123722" id="C3123721" label-id="2031434" inwerking="1928-09-01" label="Artikel 24" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>24</nr>
+  </kop>
+  <al>
+    <redactie type="vervanging">Bevat wijzigingen in andere regelgeving.</redactie>
+  </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=24&amp;g=2007-01-01" onderdeel="artikel=24" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=24"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=24&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=24" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=24"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel25" code="a-25" stam-id="2083463" versie-id="3123732" id="C16540161" label-id="2031444" inwerking="1928-09-01" label="Artikel 25" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>25</nr>
+  </kop>
+  <al>De gevolgen van eene collectieve arbeidsovereenkomst, van kracht bij de inwerkingtreding van deze wet, worden beoordeeld naar het voordien geldende recht, totdat na die inwerkingtreding de overeenkomst wordt gewijzigd of haar duur uitdrukkelijk wordt verlengd, in welk geval voor het vervolg de bepalingen van deze wet toepassing vinden. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=25&amp;g=2007-01-01" onderdeel="artikel=25" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=25"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=25&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=25" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=25"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel26" code="a-26" stam-id="2083473" versie-id="3123742" id="C16575131" label-id="2031454" inwerking="1928-09-01" label="Artikel 26" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">26</nr>
+  </kop>
+  <al>Ten aanzien van vereenigingen, welke op het tijdstip van de inwerkingtreding dezer wet partij zijn of in de twee daaraan voorafgaande jaren partij geweest zijn bij eene collectieve arbeidsovereenkomst, vindt <intref verwijzing-id="1632882" doc="jci1.3:c:BWBR0001937&amp;artikel=2&amp;z=2007-01-01&amp;g=2007-01-01" bwb-id="BWBR0001937" label-id="2031204" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref> eerst twee jaren na die inwerkingtreding toepassing. </al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=26&amp;g=2007-01-01" onderdeel="artikel=26" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=26"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=26&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=26" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=26"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel27" code="a-27" stam-id="2083483" versie-id="3123752" id="C14381671" label-id="2031464" inwerking="1928-09-01" label="Artikel 27" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr>27</nr>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel27/Lid1" label-id="2031464L1">
+    <lidnr status="redactioneel">1</lidnr>
+    <al>Deze wet treedt in werking op een door Ons te bepalen tijdstip. </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=27&amp;lid=1&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel27/Lid2" label-id="2031464L2">
+    <lidnr status="redactioneel">2</lidnr>
+    <al>Zij kan worden aangehaald onder den titel: "Wet op de collectieve arbeidsovereenkomst". </al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=27&amp;lid=2&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;artikel=27&amp;g=2007-01-01" onderdeel="artikel=27" korte-verwijzing="1.0:c:BWBR0001937&amp;artikel=27"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;artikel=27&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="artikel=27" korte-verwijzing="jci1.3:c:BWBR0001937&amp;artikel=27"/></jcis></meta-data></artikel>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="2083493" versie-id="3123762" id="C3123761" label-id="2031474" inwerking="1928-09-01" bron="Stb.1927-415" effect="nieuwe-regeling" ondertekening_bron="1927-12-24" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen, dat deze in het <nadruk type="cur">Staatsblad</nadruk> zal worden geplaatst, en dat alle Ministerieele Departementen, Autoriteiten, Colleges en Ambtenaren, wie zulks aangaat, aan de nauwkeurige uitvoering de hand zullen houden. </al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>Gegeven te 's-Gravenhage </plaats>
+      <datum isodatum="">den 24sten December 1927 </datum>
+    </dagtekening>
+    <koning>WILHELMINA. </koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Minister van Justitie, </functie>
+    <naam>
+      <achternaam>J. DONNER. </achternaam>
+    </naam>
+  </ondertekening>
+  <ondertekening>
+    <functie>De Minister van Arbeid, Handel en Nijverheid, </functie>
+    <naam>
+      <achternaam>J. R. SLOTEMAKER DE BRUINE. </achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="">den dertigsten December 1927. </datum>
+    <ondertekening>
+      <functie>De Minister van Justitie, </functie>
+      <naam>
+        <achternaam>J. DONNER. </achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1927</publicatiejaar><publicatienr>415</publicatienr><ondertekeningsdatum isodatum="1927-12-24">24-12-1927</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier=""><publicatiejaar>1928</publicatiejaar><publicatienr>19</publicatienr><ondertekeningsdatum isodatum="1928-02-07">07-02-1928</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="1928-09-01">01-09-1928</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0001937&amp;g=2007-01-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0001937"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0001937&amp;z=2007-01-01&amp;g=2007-01-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0001937"/></jcis></meta-data></wetgeving></toestand>

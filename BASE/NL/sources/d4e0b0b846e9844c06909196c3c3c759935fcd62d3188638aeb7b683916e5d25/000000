@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?><toestand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" bwb-ng-vast-deel="http://wetten.overheid.nl/id/BWBR0035998/2020-07-01/0" xsi:noNamespaceSchemaLocation="https://repository.officiele-overheidspublicaties.nl/Schema/BWB-toestand/2016-1/xsd/toestand_2016-1.xsd" bwb-id="BWBR0035998" inwerkingtreding="2020-07-01"><bwb-inputbestand/><bwb-wijzigingen/><redactionele-correcties><redactionele-correctie label-id="12871094" oud-revisie-id="37987241" nieuw-revisie-id="38674311"/><redactionele-correctie label-id="12871094" oud-revisie-id="38674311" nieuw-revisie-id="38709671"/></redactionele-correcties><wetgeving dtdversie="2.0" soort="AMvB" stam-id="12901833" versie-id="21954342" id="C31495671" label-id="12871154" inwerkingtredingsdatum="2015-01-01">
+  <intitule bwb-ng-variabel-deel="/Intitule" stam-id="12901863" versie-id="21954242" id="C31495571" label-id="12871054" inwerking="2015-01-01" bron="Stb.2014-538" effect="nieuwe-regeling" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22" status="goed">Besluit van 11 december 2014 tot vaststelling van regels over de inhoud van het begrip loon in het kader van de berekening van de hoogte van de vergoedingen, bedoeld in de artikelen 668, derde lid, en 673 van Boek 7 van het Burgerlijk Wetboek (Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding)<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></intitule>
+  <citeertitel bwb-ng-variabel-deel="/Citeertitel" status="officieel" stam-id="12901873" versie-id="21954252" id="C31495581" label-id="12871064" inwerking="2015-01-01" bron="Stb.2014-538" effect="nieuwe-regeling" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22">Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></citeertitel>
+  <wet-besluit>
+    <aanhef bwb-ng-variabel-deel="/Aanhef" stam-id="12901883" versie-id="21954262" id="C31495591" label-id="12871074" inwerking="2015-01-01" bron="Stb.2014-538" effect="nieuwe-regeling" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22" status="goed">
+  <wij>Wij Willem-Alexander, bij de gratie Gods, Koning der Nederlanden, Prins van Oranje-Nassau, enz. enz. enz.</wij>
+  <considerans>
+    <considerans.al bevat="voordracht">Op de voordracht van Onze Minister van Sociale Zaken en Werkgelegenheid van 3 november 2014, nr. 2014-0000162309;</considerans.al>
+    <considerans.al bevat="grondslag">Gelet op de <extref doc="jci1.3:c:BWBR0005290&amp;artikel=668" label-id="2914214" verwijzing-id="2675569" bwb-id="BWBR0005290">artikelen 668, zesde lid</extref>, en <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2675570" bwb-id="BWBR0005290">673, tiende lid, van Boek 7 van het Burgerlijk Wetboek</extref>;</considerans.al>
+    <considerans.al bevat="gehoord">De Afdeling advisering van de Raad van State gehoord (advies van 26 november 2014, nr. W12.14.0400/III);</considerans.al>
+    <considerans.al bevat="gezien">Gezien het nader rapport van Onze Minister van Sociale Zaken en Werkgelegenheid van 8 december 2014, nr. 2014-0000179626;</considerans.al>
+  </considerans>
+  <afkondiging>
+    <al>Hebben goedgevonden en verstaan:</al>
+  </afkondiging>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></aanhef>
+    <wettekst>
+      <artikel bwb-ng-variabel-deel="/Artikel1" stam-id="12901893" versie-id="21955072" id="C32206211" label-id="12871084" inwerking="2015-07-01" label="Artikel 1" bron="Stb.2014-538" effect="wijziging" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+    <titel status="officieel">Begripsbepaling</titel>
+  </kop>
+  <al>In dit besluit en de daarop berustende bepalingen wordt verstaan onder:</al>
+  <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeela">
+      <li.nr>a.</li.nr>
+      <al>
+        <nadruk type="cur">vergoeding:</nadruk> de door de werkgever aan de werknemer verschuldigde vergoeding, op grond van <extref doc="jci1.3:c:BWBR0005290&amp;artikel=668" label-id="2914214" verwijzing-id="2675624" bwb-id="BWBR0005290">artikel 668, derde lid, van Boek 7 van het Burgerlijk Wetboek</extref> of de transitievergoeding, bedoeld in <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2675627" bwb-id="BWBR0005290">artikel 673 van Boek 7 van het Burgerlijk Wetboek</extref>;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=1&amp;o=a&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=a"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeelb">
+      <li.nr>b.</li.nr>
+      <al>
+        <nadruk type="cur">vaste looncomponenten:</nadruk> bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid aangewezen looncomponenten, waarvan de hoogte niet bepaald wordt door het functioneren van de werknemer of de resultaten van de onderneming;</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=1&amp;o=b&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=b"/></jcis></meta-data></li>
+    <li bwb-ng-variabel-deel="/Artikel1/Onderdeelc">
+      <li.nr>c.</li.nr>
+      <al>
+        <nadruk type="cur">variabele looncomponenten:</nadruk> bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid aangewezen looncomponenten, waarvan de hoogte bepaald wordt door het functioneren van de werknemer of de resultaten van de onderneming.</al>
+    <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=1&amp;o=c&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=c"/></jcis></meta-data></li>
+  </lijst>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035998&amp;artikel=1&amp;g=2020-07-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0035998&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=1&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0035998&amp;artikel=1"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel2" stam-id="12901903" versie-id="26810182" id="C38709671" label-id="12871094" inwerking="2020-07-01" label="Artikel 2" bron="Stb.2020-188" effect="wijziging" ondertekening_bron="2020-06-11" publicatie_bron="2020-06-23" publicatie_iwt="2020-06-23" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">2</nr>
+    <titel status="officieel">Loon</titel>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid1" label-id="12871094L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Voor de toepassing van <extref doc="jci1.3:c:BWBR0005290&amp;artikel=668" label-id="2914214" verwijzing-id="2675572" bwb-id="BWBR0005290">artikel 668, derde lid</extref>, en <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2675629" bwb-id="BWBR0005290">artikel 673, tweede lid, van Boek 7 van het Burgerlijk Wetboek</extref> wordt onder loon verstaan: het bruto uurloon vermenigvuldigd met de overeengekomen arbeidsduur per maand, of, indien geen of een wisselende arbeidsduur is overeengekomen, het bruto uurloon vermenigvuldigd met het gemiddelde aantal gewerkte uren per maand:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>in de twaalf maanden voorafgaand aan het moment waarop de arbeidsovereenkomst eindigt; of</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;lid=1&amp;o=a&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel2/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>indien de duur van de arbeidsovereenkomst korter was dan twaalf maanden, gedurende de duur van de arbeidsovereenkomst.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;lid=1&amp;o=b&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=b"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;lid=1&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid2" label-id="12871094L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>De duur van de arbeidsovereenkomst, bedoeld in het eerste lid, wordt berekend overeenkomstig <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="3006977" bwb-id="BWBR0005290">artikel 673, vierde lid, onderdeel b, van Boek 7 van het Burgerlijk Wetboek</extref>.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;lid=2&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid3" label-id="12871094L3">
+    <lidnr status="officieel">3</lidnr>
+    <al>Indien het loon geheel of gedeeltelijk bestaat uit provisie of afhankelijk is van de uitkomsten van de verrichte arbeid, wordt onder loon tevens verstaan: het bruto loon verschuldigd in de twaalf maanden voorafgaand aan het moment waarop de arbeidsovereenkomst eindigt, voor zover dit bestond uit provisie of afhankelijk was van de uitkomsten van de verrichte arbeid, gedeeld door twaalf.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;lid=3&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=3"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid4" label-id="12871094L4">
+    <lidnr status="officieel">4</lidnr>
+    <al>Indien de duur van de arbeidsovereenkomst korter was dan twaalf maanden wordt het getal waardoor het bedrag, bedoeld in het tweede lid, wordt gedeeld, naar rato aangepast.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;lid=4&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=4"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel2/Lid5" label-id="12871094L5">
+    <lidnr status="officieel">5</lidnr>
+    <al>Bij regeling van Onze Minister van Sociale Zaken en Werkgelegenheid kan worden bepaald dat voor de berekening van de arbeidsduur, bedoeld in het eerste lid, en het loon, bedoeld in het tweede en derde lid, een andere periode, dan de periode, bedoeld in het eerste lid, onderdelen a en b, en het derde lid, in aanmerking wordt genomen.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;lid=5&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=5"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-188"><publicatiejaar>2020</publicatiejaar><publicatienr>188</publicatienr><uitgiftedatum isodatum="2020-06-23">23-06-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-06-11">11-06-2020</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2020-188"><publicatiejaar>2020</publicatiejaar><publicatienr>188</publicatienr><uitgiftedatum isodatum="2020-06-23">23-06-2020</uitgiftedatum><ondertekeningsdatum isodatum="2020-06-11">11-06-2020</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-07-01">01-07-2020</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035998&amp;artikel=2&amp;g=2020-07-01" onderdeel="artikel=2" korte-verwijzing="1.0:c:BWBR0035998&amp;artikel=2"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=2" korte-verwijzing="jci1.3:c:BWBR0035998&amp;artikel=2"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel3" stam-id="12901913" versie-id="21954292" id="C32206241" label-id="12871104" inwerking="2015-07-01" label="Artikel 3" bron="Stb.2014-538" effect="nieuwe-regeling" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">3</nr>
+    <titel status="officieel">Uitbreiding loon transitievergoeding</titel>
+  </kop>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid1" label-id="12871104L1">
+    <lidnr status="officieel">1</lidnr>
+    <al>Het loon, bedoeld in <intref doc="jci1.3:c:BWBR0035998&amp;artikel=2&amp;z=2020-07-01&amp;g=2020-07-01" label-id="12871094" verwijzing-id="2675574" bwb-id="BWBR0035998" bwb-ng-variabel-deel="/Artikel2">artikel 2</intref>, wordt voor de toepassing van <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2675573" bwb-id="BWBR0005290">artikel 673, tweede lid, van Boek 7 van het Burgerlijk Wetboek</extref> vermeerderd met:</al>
+    <lijst level="single" nr-sluiting="." start="1" type="expliciet">
+      <li bwb-ng-variabel-deel="/Artikel3/Lid1/Onderdeela">
+        <li.nr>a.</li.nr>
+        <al>de vakantiebijslag en de vaste eindejaarsuitkering waar de werknemer binnen twaalf maanden aanspraak op zou hebben bij voortzetting van de arbeidsovereenkomst, gedeeld door twaalf;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=3&amp;lid=1&amp;o=a&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=a"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel3/Lid1/Onderdeelb">
+        <li.nr>b.</li.nr>
+        <al>de overeengekomen vaste looncomponenten verschuldigd in de twaalf maanden voorafgaand aan het moment waarop de arbeidsovereenkomst eindigt, gedeeld door twaalf;</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=3&amp;lid=1&amp;o=b&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=b"/></jcis></meta-data></li>
+      <li bwb-ng-variabel-deel="/Artikel3/Lid1/Onderdeelc">
+        <li.nr>c.</li.nr>
+        <al>de overeengekomen variabele looncomponenten verschuldigd in de drie kalenderjaren voorafgaande aan het jaar waarin de arbeidsovereenkomst eindigt, gedeeld door zesendertig.</al>
+      <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=3&amp;lid=1&amp;o=c&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="o=c"/></jcis></meta-data></li>
+    </lijst>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=3&amp;lid=1&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=1"/></jcis></meta-data></lid>
+  <lid bwb-ng-variabel-deel="/Artikel3/Lid2" label-id="12871104L2">
+    <lidnr status="officieel">2</lidnr>
+    <al>Het getal, waardoor het bedrag aan verschuldigde looncomponenten, bedoeld in het eerste lid, wordt gedeeld, wordt naar rato aangepast indien de duur van de arbeidsovereenkomst korter was dan de periode, bedoeld in het eerste lid, onderdeel a, b of c.</al>
+  <meta-data><jcis><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=3&amp;lid=2&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="lid=2"/></jcis></meta-data></lid>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-07-01">01-07-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035998&amp;artikel=3&amp;g=2020-07-01" onderdeel="artikel=3" korte-verwijzing="1.0:c:BWBR0035998&amp;artikel=3"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=3&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=3" korte-verwijzing="jci1.3:c:BWBR0035998&amp;artikel=3"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel4" stam-id="12901923" versie-id="26002282" id="C37535341" label-id="12871114" inwerking="2020-01-01" label="Artikel 4" bron="Stb.2019-298" effect="wijziging" ondertekening_bron="2019-08-30" publicatie_bron="2019-09-20" publicatie_iwt="2019-09-20" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">4</nr>
+    <titel status="officieel">Loon bij arbeidsovereenkomst korter dan een maand</titel>
+  </kop>
+  <al>Indien de duur van de arbeidsovereenkomst korter was dan een maand, wordt, in afwijking van de <intref doc="jci1.3:c:BWBR0035998&amp;artikel=2&amp;z=2020-07-01&amp;g=2020-07-01" label-id="12871094" verwijzing-id="2959906" bwb-id="BWBR0035998" bwb-ng-variabel-deel="/Artikel2">artikelen 2</intref> en <intref doc="jci1.3:c:BWBR0035998&amp;artikel=3&amp;z=2020-07-01&amp;g=2020-07-01" label-id="12871104" verwijzing-id="2959907" bwb-id="BWBR0035998" bwb-ng-variabel-deel="/Artikel3">3</intref>, voor de toepassing van <extref doc="jci1.3:c:BWBR0005290&amp;artikel=673" label-id="2914264" verwijzing-id="2959908" bwb-id="BWBR0005290">artikel 673, tweede lid, van Boek 7 van het Burgerlijk Wetboek</extref> onder loon verstaan: het bedrag aan bruto loon en looncomponenten als bedoeld in artikel 3, eerste lid, dat voor de duur van de arbeidsovereenkomst aan de werknemer verschuldigd was.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2019-298"><publicatiejaar>2019</publicatiejaar><publicatienr>298</publicatienr><uitgiftedatum isodatum="2019-09-20">20-09-2019</uitgiftedatum><ondertekeningsdatum isodatum="2019-08-30">30-08-2019</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2019-298"><publicatiejaar>2019</publicatiejaar><publicatienr>298</publicatienr><uitgiftedatum isodatum="2019-09-20">20-09-2019</uitgiftedatum><ondertekeningsdatum isodatum="2019-08-30">30-08-2019</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2020-01-01">01-01-2020</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035998&amp;artikel=4&amp;g=2020-07-01" onderdeel="artikel=4" korte-verwijzing="1.0:c:BWBR0035998&amp;artikel=4"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=4&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=4" korte-verwijzing="jci1.3:c:BWBR0035998&amp;artikel=4"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel5" stam-id="12901933" versie-id="21954312" id="C32206271" label-id="12871124" inwerking="2015-01-01" label="Artikel 5" bron="Stb.2014-538" effect="nieuwe-regeling" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">5</nr>
+    <titel status="officieel">Citeertitel</titel>
+  </kop>
+  <al>Dit besluit wordt aangehaald als: Besluit loonbegrip vergoeding aanzegtermijn en transitievergoeding.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035998&amp;artikel=5&amp;g=2020-07-01" onderdeel="artikel=5" korte-verwijzing="1.0:c:BWBR0035998&amp;artikel=5"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=5&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=5" korte-verwijzing="jci1.3:c:BWBR0035998&amp;artikel=5"/></jcis></meta-data></artikel>
+      <artikel bwb-ng-variabel-deel="/Artikel6" stam-id="12901943" versie-id="21954322" id="C32206281" label-id="12871134" inwerking="2015-01-01" label="Artikel 6" bron="Stb.2014-538" effect="nieuwe-regeling" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">6</nr>
+    <titel status="officieel">Inwerkingtreding</titel>
+  </kop>
+  <al>Dit besluit treedt in werking met ingang van 1 januari 2015, met uitzondering van de <intref doc="jci1.3:c:BWBR0035998&amp;artikel=1&amp;z=2020-07-01&amp;g=2020-07-01" label-id="12871084" verwijzing-id="2675575" bwb-id="BWBR0035998" bwb-ng-variabel-deel="/Artikel1">artikelen 1, onderdelen b en c</intref>, <intref doc="jci1.3:c:BWBR0035998&amp;artikel=3&amp;z=2020-07-01&amp;g=2020-07-01" label-id="12871104" verwijzing-id="2675576" bwb-id="BWBR0035998" bwb-ng-variabel-deel="/Artikel3">3</intref> en <intref doc="jci1.3:c:BWBR0035998&amp;artikel=4&amp;z=2020-07-01&amp;g=2020-07-01" label-id="12871114" verwijzing-id="2675577" bwb-id="BWBR0035998" bwb-ng-variabel-deel="/Artikel4">4</intref>, die met ingang van 1 juli 2015 in werking treden.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035998&amp;artikel=6&amp;g=2020-07-01" onderdeel="artikel=6" korte-verwijzing="1.0:c:BWBR0035998&amp;artikel=6"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;artikel=6&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="artikel=6" korte-verwijzing="jci1.3:c:BWBR0035998&amp;artikel=6"/></jcis></meta-data></artikel>
+    </wettekst>
+    <wetsluiting bwb-ng-variabel-deel="/SlotformulierEnOndertekening" stam-id="12901953" versie-id="21954332" id="C31495661" label-id="12871144" inwerking="2015-01-01" bron="Stb.2014-538" effect="nieuwe-regeling" ondertekening_bron="2014-12-11" publicatie_bron="2014-12-22" publicatie_iwt="2014-12-22" status="goed">
+  <slotformulering>
+    <al>Lasten en bevelen dat dit besluit met de daarbij behorende nota van toelichting in het Staatsblad zal worden geplaatst.</al>
+  </slotformulering>
+  <gegeven>
+    <dagtekening>
+      <plaats>Wassenaar</plaats>
+      <datum isodatum="2014-12-11">11 december 2014</datum>
+    </dagtekening>
+    <koning>Willem-Alexander</koning>
+  </gegeven>
+  <ondertekening>
+    <functie>De Minister van Sociale Zaken en Werkgelegenheid, </functie>
+    <naam>
+      <voornaam>L.F.</voornaam>
+      <achternaam>Asscher</achternaam>
+    </naam>
+  </ondertekening>
+  <uitgifte>
+    <datum isodatum="2014-12-22">de <nadruk type="cur">tweeëntwintigste</nadruk> december 2014</datum>
+    <ondertekening>
+      <functie>De Minister van Veiligheid en Justitie, </functie>
+      <naam>
+        <voornaam>I.W.</voornaam>
+        <achternaam>Opstelten</achternaam>
+      </naam>
+    </ondertekening>
+  </uitgifte>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata></meta-data></wetsluiting>
+  </wet-besluit>
+<meta-data><brondata><oorspronkelijk><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="nieuwe-regeling" soort="Stb" urlidentifier="stb-2014-538"><publicatiejaar>2014</publicatiejaar><publicatienr>538</publicatienr><uitgiftedatum isodatum="2014-12-22">22-12-2014</uitgiftedatum><ondertekeningsdatum isodatum="2014-12-11">11-12-2014</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2015-01-01">01-01-2015</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0035998&amp;g=2020-07-01" onderdeel="wetgeving" korte-verwijzing="1.0:c:BWBR0035998"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0035998&amp;z=2020-07-01&amp;g=2020-07-01" onderdeel="wetgeving" korte-verwijzing="jci1.3:c:BWBR0035998"/></jcis></meta-data></wetgeving></toestand>
