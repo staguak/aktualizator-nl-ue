@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import {fetchSourceFile,sourceBlob} from './source-cache.js';
+import {prepareSvgImage} from './svg-image-source.js';
 import {publicPreflight,verifyUnchangedSources} from './public-preflight.js';
 
 test('preflight requires a verified prior blob and falls back for an unverified full response or remote failure',async()=>{
@@ -182,6 +183,25 @@ test('preflight verifies direct graphics and needs exact evidence for language f
     };
     assert.deepEqual(await publicPreflight(state,cache,range,revalidate),{status:'NO_CHANGE',checked:5});
     fs.unlinkSync(path.join(state,'preflight.json'));
+    const svgUrl='https://publications.europa.eu/root.svg';
+    const leafUrl='https://publications.europa.eu/leaf.svg';
+    const leaf=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"><path d="M0 0L1 1"/></svg>');
+    const root=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"><image href="leaf.svg"/></svg>');
+    const contentType='image/svg+xml';
+    for(const [url,bytes] of [[svgUrl,root],[leafUrl,leaf]] as const){
+      await fetchSourceFile(url,{Accept:contentType},{cacheDir:cache,fetcher:async()=>new Response(new Uint8Array(bytes),{headers:{ETag:'"prior"'}})});
+    }
+    const derived=await prepareSvgImage({bytes:root,url:svgUrl,contentType},svgUrl,svgUrl,
+      async url=>({bytes:leaf,url,contentType}));
+    const svgSource={requestUrl:svgUrl,responseUrl:svgUrl,sha256:createHash('sha256').update(derived.bytes).digest('hex'),derivation:derived.derivation};
+    write('prior/UE/IMAGE_INDEX.json',{...imageIndex,sources:[svgSource]});
+    assert.deepEqual(await publicPreflight(state,cache,range,revalidate),{status:'NO_CHANGE',checked:6});
+    fs.unlinkSync(path.join(state,'preflight.json'));
+    assert.equal((await publicPreflight(state,cache,range,async(url,options)=>url===leafUrl
+      ?new Response('updated leaf'):revalidate(url,options)))?.status,'UNKNOWN');
+    write('prior/UE/IMAGE_INDEX.json',{...imageIndex,sources:[{...svgSource,sha256:'0'.repeat(64)}]});
+    assert.equal(await publicPreflight(state,cache,range,async()=>assert.fail('invalid derivative')),undefined);
+    write('prior/UE/IMAGE_INDEX.json',imageIndex);
     const nextDay='2026-11-20';
     for(const later of [{...range,observedOn:nextDay},{...range,observedOn:nextDay,rangeTo:nextDay}]){
       assert.equal(await publicPreflight(state,cache,later,async()=>assert.fail('a calendar change requires a full audit')),undefined);
