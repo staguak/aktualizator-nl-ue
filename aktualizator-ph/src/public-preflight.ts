@@ -6,6 +6,10 @@ import {sourceAuditMode} from './source-audit.js';
 import {operationMetrics} from './operation-metrics.js';
 import {officialImageRequest} from './official-image-source.js';
 import type {LegalImageIndex} from './legal-images.js';
+import {decodeEmbeddedImage} from './eu-assets.js';
+import {svgDerivative} from './svg-image-source.js';
+import {hash} from './release-store.js';
+import type {SvgDerivation} from './image-retrieval.js';
 import {validImageDocumentRequest} from './image-retrieval.js';
 
 const hosts=['publications.europa.eu','eur-lex.europa.eu','repository.officiele-overheidspublicaties.nl','zoekservice.overheid.nl'];
@@ -14,7 +18,7 @@ const maxSruCatalogBytes=4_000_000;
 const maxCellarCatalogBytes=16_000_000;
 const cellarCatalogKinds=new Set(['CELLAR-SPARQL','CELLAR-WEMI-index','CELLAR-WEMI-empty-index','CELLAR-case-catalog']);
 type Result={status:'NO_CHANGE'|'CHANGED'|'UNKNOWN';checked:number};
-interface ObservedRequest {requestedUrl:string;sha256:string;kind:string;verificationRequest?:{headers:Record<string,string>}|null}
+interface ObservedRequest {requestedUrl:string;sha256:string;kind:string;responseUrl?:string;verificationRequest?:{headers:Record<string,string>}|null}
 class SourceChanged extends Error {}
 
 function requestIdentity(entry:ObservedRequest):string|undefined{
@@ -62,8 +66,8 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
     const key=requestIdentity(request);
     if(key===undefined)return {status:'UNKNOWN',checked:0};
     const previous=unique.get(key);
-    if(previous&&(previous.sha256!==request.sha256||previous.kind!==request.kind))return {status:'UNKNOWN',checked:0};
-    unique.set(key,request);
+    if(previous&&(previous.sha256!==request.sha256||previous.kind!==request.kind||previous.responseUrl&&request.responseUrl&&previous.responseUrl!==request.responseUrl))return {status:'UNKNOWN',checked:0};
+    if(!previous?.responseUrl)unique.set(key,request);
   }
   const entries=[...unique.values()].map(entry=>({entry,catalogLimit:catalogByteLimit(entry)}));
   if(entries.some(({entry,catalogLimit})=>!catalogLimit&&!hasVerifiedSourceValidator(cache,entry.requestedUrl,entry.verificationRequest!.headers,entry.sha256)))
@@ -89,7 +93,8 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
         }
       });
       const downloadedCatalog=catalogLimit!==undefined&&source.observation?.status===200;
-      if(downloadedCatalog&&source.sha256!==entry.sha256)changed=true;
+      if(entry.responseUrl&&entry.responseUrl!==source.url)unknown=true;
+      else if(downloadedCatalog&&source.sha256!==entry.sha256)changed=true;
       else if(source.sha256!==entry.sha256||!downloadedCatalog&&source.observation?.status!==304)unknown=true;
       else checked++;
     }catch{unknown=true;}
@@ -97,12 +102,25 @@ export async function verifyUnchangedSources(requests:ObservedRequest[],cache:st
   return {status:unknown?'UNKNOWN':changed?'CHANGED':'NO_CHANGE',checked};
 }
 
+function collectSvgRequests(requests:ObservedRequest[],requestedUrl:string,responseUrl:string,sha256:string,proof?:SvgDerivation){
+  const digest=proof?.originalSha256??sha256;
+  const embedded=decodeEmbeddedImage(requestedUrl);
+  if(embedded){
+    if(hash(Buffer.from(embedded.bytes))!==digest)throw new Error('Embedded SVG resource digest mismatch.');
+  }else{
+    const {url,headers}=officialImageRequest(requestedUrl);
+    requests.push({requestedUrl:url,responseUrl,sha256:digest,kind:'direct-image',verificationRequest:{headers}});
+  }
+  for(const child of proof?.resources??[]){
+    collectSvgRequests(requests,child.requestUrl,child.responseUrl,child.sha256,child.derivation);
+  }
+}
+
 function imageRequests(index:LegalImageIndex){
   if(index.profile!=='legal-images-v2'||!Array.isArray(index.sources)||index.unavailableImages?.length)return;
   const requests:ObservedRequest[]=[];
   const missing=new Set<string>();
   for(const source of index.sources){
-    if(source.derivation)return;
     try{
       let selected=source.requestUrl;
       if(source.resolution){
@@ -116,6 +134,12 @@ function imageRequests(index:LegalImageIndex){
         missing.add(original.url);
         selected=attempts[1].url;
         requests.push({requestedUrl:sourceRequest.url,sha256:sourceSha256,kind:'CELLAR-XHTML',verificationRequest:{headers:sourceRequest.headers}});
+      }
+      if(source.derivation){
+        if(source.derivation.requestUrl!==selected||source.derivation.responseUrl!==source.responseUrl||
+          hash(svgDerivative(source.derivation))!==source.sha256)return;
+        collectSvgRequests(requests,selected,source.responseUrl,source.sha256,source.derivation);
+        continue;
       }
       const {url,headers,host}=officialImageRequest(selected);
       if(!hosts.includes(host)||!/^[a-f0-9]{64}$/.test(source.sha256))return;
