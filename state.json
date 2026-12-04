@@ -1,0 +1,13 @@
+{
+  "profile": "public-updater-admission-v1",
+  "repository": "staguak/aktualizator-nl-ue",
+  "status": "IDLE",
+  "runId": "47323875306",
+  "attempt": 1,
+  "revision": "049f348463df2c84068e64ee1eff7348bcba3e8d",
+  "nonce": "fa8919084800418680eddc8e7f88c7ea",
+  "requestedAt": "2026-12-04T11:17:31+00:00",
+  "startedAt": "2026-12-04T11:17:56.091652+00:00",
+  "finishedAt": "2026-12-04T11:35:33.499176+00:00",
+  "lastResult": "PUBLISHED"
+}
