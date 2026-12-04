@@ -48,4 +48,12 @@ jobs:
       - run: python3 -m unittest discover -s tests -p test_sonar_security.py
       - run: python3 -m unittest discover -s tests -p test_official_audit.py
       - name: Verify public publication, admission, diagnostics and notification boundaries
+        env:
+          PUBLIC_FIXTURE_WAIT_PATH: ${{ runner.temp }}/wait.md
         run: python3 -m unittest discover -s tests -p 'test_public_*.py'
+      - name: Upload isolated NO_CHANGE acceptance proof
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: isolated-no-change-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/wait.md
+          if-no-files-found: error

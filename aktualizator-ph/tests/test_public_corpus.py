@@ -2,6 +2,7 @@
 from datetime import date
 from pathlib import Path
 import hashlib
+import os
 import shutil
 import sys
 import tempfile
@@ -101,7 +102,7 @@ class FileBasedPublicationTests(unittest.TestCase):
                 for module in ('NL', 'UE'):
                     self.assertTrue((state / 'restored/BASE' / module / 'law.md').is_file())
                 self.assertFalse((state / 'restored/AKTUALNE').exists())
-                blob.unlink()
+                shutil.rmtree(app / '.source-cache')
                 public.seed()
                 self.assertEqual(blob.read_bytes(), body)
                 pair(app, TO, 'current', state / 'build/verified.json')
@@ -112,12 +113,32 @@ class FileBasedPublicationTests(unittest.TestCase):
                 shutil.rmtree(state / 'snapshot')
                 pair(app, TO, 'current', state / 'build/verified.json')
                 public.publish()
-                _, current = public.restore_previous(str(remote), state / 'complete')
+                current_sha, current = public.restore_previous(str(remote), state / 'prior')
                 self.assertEqual([r for r in current['files'] if r['name'].startswith('BASE/')],
                                  [r for r in base['files'] if r['name'].startswith('BASE/')])
-                self.assertIn('current', (state / 'complete/AKTUALNE/UE/law.md').read_text())
+                self.assertIn('current', (state / 'prior/AKTUALNE/UE/law.md').read_text())
                 request = corpus.json_file(state / 'request.json')
-                request.update(baseModules=['NL'], baseSnapshot='complete',
+                request.update(initialize=False, previousSha=current_sha, baseSnapshot='prior',
+                               priorDirectory='prior/AKTUALNE')
+                dump(state / 'request.json', request)
+                dump(state / 'previous-publication.json', current)
+                # The next attempt has a fresh control directory and identical verified inputs.
+                for name in ('publication.json', 'publication-attempt.json'):
+                    (control / name).unlink()
+                shutil.rmtree(state / 'snapshot')
+                pair(app, TO, 'current', state / 'build/verified.json')
+                public.publish()
+                with patch.dict(os.environ, GITHUB_OUTPUT=str(root / 'result-output'),
+                                GITHUB_STEP_SUMMARY=str(root / 'summary')):
+                    public.report()
+                self.assertEqual((root / 'result-output').read_text().strip(), 'result=NO_CHANGE')
+                self.assertEqual(public.git(remote, 'rev-parse', 'dane').stdout.decode().strip(), current_sha)
+                wait = state / 'wait.md'
+                self.assertIn('# NO_CHANGE', wait.read_text())
+                self.assertIn(current_sha, wait.read_text())
+                if os.environ.get('PUBLIC_FIXTURE_WAIT_PATH'):
+                    shutil.copyfile(wait, os.environ['PUBLIC_FIXTURE_WAIT_PATH'])
+                request.update(baseModules=['NL'], baseSnapshot='prior',
                                previousSha=public.git(remote, 'rev-parse', 'dane').stdout.decode().strip())
                 dump(state / 'request.json', request)
                 dump(state / 'previous-publication.json', current)
