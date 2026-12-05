@@ -31,6 +31,7 @@ export interface EuAct {
   outputProfile?:'legal-structure-v1';
 }
 export interface EuDocument {
+  officialDateProfile?:'cdm-date-fields-v2';
   officialDates?:EuDateObservation[];
   territorialObservations?:TerritorialObservation[];
   applicability?:ReturnType<typeof import('./eu-applicability.js').assessPublicEuDocument>;

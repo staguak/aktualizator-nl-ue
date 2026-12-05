@@ -110,6 +110,7 @@ def verify_eu_catalog_evidence(act, index, source, preference):
     if preference not in (['EN', 'FR'], ['EN', 'FR', 'NL']):
         raise ValueError('Invalid public corpus language preference')
     date_rows = set()
+    legacy_date_rows = set()
     territory_rows = set()
     languages_by_id = {}
     for entry in index['entries']:
@@ -140,8 +141,12 @@ def verify_eu_catalog_evidence(act, index, source, preference):
             if re.search('date|period|duration', predicate, re.IGNORECASE) or re.search(
                 r'#(?:date|dateTime|gYear|gYearMonth|duration)$', spec.get('datatype', '')
             ):
-                date_rows.add((identifier, predicate, spec['value'], spec.get('type', 'unspecified'),
-                               spec.get('datatype'), spec.get('xml:lang'), work, entry['url'], source_sha))
+                row_identity = (identifier, predicate, spec['value'], spec.get('type', 'unspecified'),
+                               spec.get('datatype'), spec.get('xml:lang'), work, entry['url'], source_sha)
+                legacy_date_rows.add(row_identity)
+                if (re.search(r'(?:^|[#_/-])(?:date(?:time)?|period|duration)(?:$|[_/-])', predicate, re.I)
+                        or re.search(r'#(?:date|dateTime|gYear|gYearMonth|duration)$', spec.get('datatype', ''))):
+                    date_rows.add(row_identity)
     supported = {LANGUAGES[lang][0] for lang in preference}
     skipped = set()
     for exclusion in act.get('excludedDocuments', []):
@@ -166,7 +171,11 @@ def verify_eu_catalog_evidence(act, index, source, preference):
             dates.add((scope['celex'], observation['predicate'], observation['originalValue'], observation['type'],
                        observation.get('datatype'), observation.get('language'), scope.get('work'),
                        observation['sourceUrl'], observation['sourceSha256']))
-        if dates != {row for row in date_rows if row[0] == document['celex']} or len(dates) != len(document.get('officialDates', [])):
+        profile = document.get('officialDateProfile')
+        if profile not in (None, 'cdm-date-fields-v2'):
+            raise ValueError('Unknown official date profile')
+        expected_dates = date_rows if profile else legacy_date_rows
+        if dates != {row for row in expected_dates if row[0] == document['celex']} or len(dates) != len(document.get('officialDates', [])):
             raise ValueError('EU date observations differ from original queries')
         applicability = document.get('applicability', {})
         target_countries = ['NL'] if 'NL' in preference else []

@@ -28,7 +28,7 @@ export interface EuDateObservation {
 
 export function officialDateObservation(predicate:string,value:BindingValue,scope:EuDateObservation['scope'],
   sourceUrl:string,sourceSha256:string):EuDateObservation|undefined{
-  if(!/date|period|duration/i.test(predicate)&&!/#(?:date|dateTime|gYear|gYearMonth|duration)$/.test(value.datatype??''))return;
+  if(!/(?:^|[#_/-])(?:date(?:time)?|period|duration)(?:$|[_/-])/i.test(predicate)&&!/#(?:date|dateTime|gYear|gYearMonth|duration)$/.test(value.datatype??''))return;
   return {predicate,originalValue:value.value,type:value.type??'unspecified',
     ...value.datatype?{datatype:value.datatype}:{},
     ...value['xml:lang']?{language:value['xml:lang']}:{},

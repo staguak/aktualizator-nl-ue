@@ -1,0 +1,56 @@
+name: Verify published data with an empty cache
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/verify-published-data.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: aktualizator-ph
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Install pinned audit dependencies
+        run: python -m pip install --require-hashes --only-binary=:all: -r scripts/xml-requirements.txt -r scripts/image-requirements.txt
+      - name: Read and verify the published snapshot, then seed an empty cache
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json
+          from pathlib import Path
+          import public_github as updater
+
+          updater.STATE.mkdir()
+          sha, publication = updater.restore_previous(updater.data_remote(), updater.STATE / 'prior')
+          if not publication or publication['profile'] != updater.layers.PROFILE:
+              raise RuntimeError('Expected a published layered snapshot')
+          for module in updater.layers.MODULES:
+              manifest = updater.STATE / 'prior' / 'AKTUALNE' / module / 'manifest.json'
+              data = json.loads(manifest.read_bytes())
+              if not data['acts'] or (data['rangeFrom'], data['rangeTo']) != (publication['rangeFrom'], publication['rangeTo']):
+                  raise ValueError(f'Unexpected published range for {module}')
+          if (updater.APP / '.source-cache').exists():
+              raise RuntimeError('Expected an empty source cache')
+          (updater.STATE / 'request.json').write_text('{}')
+          updater.seed()
+          print(f"Restored BASE from dane at {sha}; verified AKTUALNE for NL and UE.")
+          PY
+      - name: Independently audit both restored BASE modules
+        env:
+          LAW_SOURCE_CACHE_DIR: .source-cache
+        run: |
+          python scripts/verify_official_output.py NL EU > "$RUNNER_TEMP/base-audit.json"
+          jq -e '.status == "PASS" and ([.results[].jurisdiction] | sort == ["EU", "NL"]) and all(.results[]; .completeness == "COMPLETE")' "$RUNNER_TEMP/base-audit.json"
+          jq -c '.results[] | {jurisdiction, acts, range, completeness}' "$RUNNER_TEMP/base-audit.json"

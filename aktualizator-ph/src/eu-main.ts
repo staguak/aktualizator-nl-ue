@@ -175,7 +175,10 @@ async function main(): Promise<void> {
           availableLanguages:doc.metadata.available_language,checkedLanguages:[...languages]});
         continue;
       }
-      if(modules)doc.applicability=assessPublicEuDocument(doc.celex,modules.map(id=>EU_COUNTRY_MODULES[id].countryISO),doc.territorialObservations);
+      if(modules){
+        doc.officialDateProfile='cdm-date-fields-v2';
+        doc.applicability=assessPublicEuDocument(doc.celex,modules.map(id=>EU_COUNTRY_MODULES[id].countryISO),doc.territorialObservations);
+      }
       setErrorPhase('SOURCE_BUILD');
       stage=`source ${doc.celex}`;
       let source;
