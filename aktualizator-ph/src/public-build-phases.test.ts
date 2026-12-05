@@ -76,6 +76,17 @@ test('official notification date retains its predicate and literal type without 
 });
 
 
+test('consolidation links and layer numbers are not date predicates',()=>{
+  const observe=(field:string,type:string,value:string,datatype?:string)=>officialDateObservation(
+    'http://publications.europa.eu/ontology/cdm#'+field,{type,value,datatype},{celex:'32004R0883'},
+    'https://publications.europa.eu/webapi/rdf/sparql','a'.repeat(64));
+  assert.equal(observe('act_consolidated_based_on_resource_legal','uri','https://publications.europa.eu/resource/cellar/work'),undefined);
+  assert.equal(observe('act_consolidated_layer','literal','0001'),undefined);
+  assert.equal(observe('act_consolidated_date','literal','2026-11-01')?.normalizedValue,'2026-11-01');
+  assert.equal(observe('datetime_negotiation','literal','2025-02')?.originalValue,'2025-02');
+  assert.equal(observe('term','literal','P1M','http://www.w3.org/2001/XMLSchema#duration')?.originalValue,'P1M');
+});
+
 test('public selection retains the configured original alongside the older and new consolidations',async()=>{
   const {selectEuDocuments}=await import('./eu-provider.js');
   const celex='32006L0054';

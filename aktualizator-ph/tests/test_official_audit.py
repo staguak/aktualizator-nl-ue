@@ -31,6 +31,30 @@ class OfficialAudit(unittest.TestCase):
         self.assertEqual(summary['unresolvedSources'], 11)
         self.assertEqual(len(summary['unresolvedSourceExamples']), 10)
 
+    def test_date_profile_checks_current_and_legacy_consolidation_evidence(self):
+        identifier = '32004R0883'
+        predicate = audit.CDM + 'act_consolidated_layer'
+        body = json.dumps({'results': {'bindings': [{
+            'id': {'value': identifier}, 'p': {'value': predicate}, 'v': {'type': 'literal', 'value': '0001'}
+        }]}}).encode()
+        url = 'https://publications.europa.eu/webapi/rdf/sparql'
+        entry = dict(kind='CELLAR-SPARQL', name='discovery.json', url=url)
+        observation = dict(scope={'celex': identifier}, predicate=predicate, originalValue='0001',
+                           type='literal', sourceUrl=url, sourceSha256=hashlib.sha256(body).hexdigest())
+        document = dict(celex=identifier, language='EN', officialDates=[observation], applicability=dict(
+            checkedScope=[], addressedTo=[], sourceEvidence=[], status='APPLICABILITY_UNKNOWN',
+            legalEffectScope='UNDETERMINED', unitApplicability='APPLICABILITY_UNKNOWN'))
+        with tempfile.TemporaryFile() as temp, zipfile.ZipFile(temp, 'w') as archive:
+            archive.writestr(entry['name'], body)
+            def verify():
+                audit.verify_eu_catalog_evidence({'documents': [document]}, {'entries': [entry]}, archive, ['EN', 'FR'])
+            verify()
+            document['officialDateProfile'] = 'cdm-date-fields-v2'
+            with self.assertRaisesRegex(ValueError, 'date observations'):
+                verify()
+            document['officialDates'] = []
+            verify()
+
     def test_addressee_cannot_establish_unit_applicability(self):
         scope = dict(status='APPLICABILITY_UNKNOWN', checkedScope=['NL'], addressedTo=[], sourceEvidence=[],
                      legalEffectScope='UNDETERMINED', unitApplicability='APPLICABILITY_UNKNOWN')
