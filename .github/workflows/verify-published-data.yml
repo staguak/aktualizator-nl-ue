@@ -24,7 +24,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install pinned audit dependencies
-        run: python -m pip install --require-hashes --only-binary=:all: -r scripts/xml-requirements.txt -r scripts/image-requirements.txt
+        run: |
+          python -m pip install --require-hashes --only-binary=:all: -r scripts/xml-requirements.txt -r scripts/image-requirements.txt
       - name: Read and verify the published snapshot, then seed an empty cache
         run: |
           PYTHONPATH=scripts python - <<'PY'
